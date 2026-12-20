@@ -1,0 +1,4384 @@
+{
+  "id": "test_1797777343685_6agri",
+  "subject": "Азербайджанский Язык",
+  "title": "Азербайджанский Язык",
+  "type": "closed",
+  "closedVariant": "A",
+  "openVariant": null,
+  "pointsPerQuestion": 1,
+  "questionsPerTicket": 5,
+  "questions": [
+    {
+      "id": "q_1",
+      "number": 1,
+      "text": "Dil haqqında verilən fikirlərdən hansı biri yanlışdır?",
+      "textHtml": "Dil haqqında verilən fikirlərdən hansı biri yanlışdır?",
+      "images": [],
+      "options": [
+        "Dil bioloji hadisədir.",
+        "Dil cəmiyyətə məxsusdur.",
+        "Dil ünsiyyət vasitəsidir.",
+        "Dil tarixi səciyyə daşıyır.",
+        "Dil ümumidir."
+      ],
+      "optionsHtml": [
+        "Dil bioloji hadisədir.",
+        "Dil cəmiyyətə məxsusdur.",
+        "Dil ünsiyyət vasitəsidir.",
+        "Dil tarixi səciyyə daşıyır.",
+        "Dil ümumidir."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_2",
+      "number": 2,
+      "text": "Dilə aid xüsusiyyətlər hansıdır?",
+      "textHtml": "Dilə aid xüsusiyyətlər hansıdır?",
+      "images": [],
+      "options": [
+        "Dil tarixi səciyyə daşıyır, nitq dil normalarına əsaslanır",
+        "Dil fərdidir, nitq aktıdır, ünsiyyətin özüdür",
+        "Ünsiyyət vasitəsidir, dil tarixdən kənardadır.",
+        "Dildə səhv ola bilər, dil nitqin dinamik hissəsidir",
+        "Dil nitqdir, mədəniyyətdir."
+      ],
+      "optionsHtml": [
+        "Dil tarixi səciyyə daşıyır, nitq dil normalarına əsaslanır",
+        "Dil fərdidir, nitq aktıdır, ünsiyyətin özüdür",
+        "Ünsiyyət vasitəsidir, dil tarixdən kənardadır.",
+        "Dildə səhv ola bilər, dil nitqin dinamik hissəsidir",
+        "Dil nitqdir, mədəniyyətdir."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_3",
+      "number": 3,
+      "text": "Nitqə aid xüsusiyyətlər hansılardır?",
+      "textHtml": "Nitqə aid xüsusiyyətlər hansılardır?",
+      "images": [],
+      "options": [
+        "Nitq ünsiyyətin özüdür, təfəkkürün formasıdır.",
+        "Nitq ünsiyyət vasitəsidir, nitq tarixdən kənardadır.",
+        "Nitq tarixi səciyyə daşımır, nitq dinamikdir",
+        "Nitq poeziyadır, qrammatikadır",
+        "Nitq tarixi səciyyə daşımır, nitq mütəhərrik deyil"
+      ],
+      "optionsHtml": [
+        "Nitq ünsiyyətin özüdür, təfəkkürün formasıdır.",
+        "Nitq ünsiyyət vasitəsidir, nitq tarixdən kənardadır.",
+        "Nitq tarixi səciyyə daşımır, nitq dinamikdir",
+        "Nitq poeziyadır, qrammatikadır",
+        "Nitq tarixi səciyyə daşımır, nitq mütəhərrik deyil"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_4",
+      "number": 4,
+      "text": "Aşağıdakılardan hansı nitqin funksiyalarına aiddir?",
+      "textHtml": "Aşağıdakılardan hansı nitqin funksiyalarına aiddir?",
+      "images": [],
+      "options": [
+        "Nitqin ekspressivliyi, estetikliyi, ifadəliliyi",
+        "Dil və nitq bir-biri ilə bağlılığı",
+        "Nitqin ictimai hadisəliyi, fərdiliyi",
+        "Nitqin ictimai- tarixiliyi",
+        "Dilin fərdi- psixoloji hadisəliyi."
+      ],
+      "optionsHtml": [
+        "Nitqin ekspressivliyi, estetikliyi, ifadəliliyi",
+        "Dil və nitq bir-biri ilə bağlılığı",
+        "Nitqin ictimai hadisəliyi, fərdiliyi",
+        "Nitqin ictimai- tarixiliyi",
+        "Dilin fərdi- psixoloji hadisəliyi."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_5",
+      "number": 5,
+      "text": "Morfoloji quruluşuna görə Azərbaycan dili hansı dil tipinə aiddir?",
+      "textHtml": "Morfoloji quruluşuna görə Azərbaycan dili hansı dil tipinə aiddir?",
+      "images": [],
+      "options": [
+        "İltisaqi",
+        "Flektiv",
+        "Kök dillər",
+        "Həm iltisaqi, həm flektiv",
+        "Həm flektiv, həm kök dillər."
+      ],
+      "optionsHtml": [
+        "İltisaqi",
+        "Flektiv",
+        "Kök dillər",
+        "Həm iltisaqi, həm flektiv",
+        "Həm flektiv, həm kök dillər."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_6",
+      "number": 6,
+      "text": "Aşağıdakılardan hansı morfoloji quruluşuna görə iltisaqi dil tipinə aid deyil?",
+      "textHtml": "Aşağıdakılardan hansı morfoloji quruluşuna görə iltisaqi dil tipinə aid deyil?",
+      "images": [],
+      "options": [
+        "Fars dili",
+        "Azərbaycan dili",
+        "Özbək dili",
+        "Türkmən dili",
+        "Türk dili"
+      ],
+      "optionsHtml": [
+        "Fars dili",
+        "Azərbaycan dili",
+        "Özbək dili",
+        "Türkmən dili",
+        "Türk dili"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_7",
+      "number": 7,
+      "text": "Türk dilləri hansı dil ailəsinə mənsubdur?",
+      "textHtml": "Türk dilləri hansı dil ailəsinə mənsubdur?",
+      "images": [],
+      "options": [
+        "Altay dilləri",
+        "Hind-Avropa dilləri",
+        "Kvartel dili",
+        "German dilləri",
+        "Roman dilləri"
+      ],
+      "optionsHtml": [
+        "Altay dilləri",
+        "Hind-Avropa dilləri",
+        "Kvartel dili",
+        "German dilləri",
+        "Roman dilləri"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_8",
+      "number": 8,
+      "text": "Nitq mədəniyyətinin üslubiyyatla əlaqəsi hansı bənddə göstərilmişdir?",
+      "textHtml": "Nitq mədəniyyətinin üslubiyyatla əlaqəsi hansı bənddə göstərilmişdir?",
+      "images": [],
+      "options": [
+        "Nitqin bütün məna çalarlarını, fonetik, leksik, qrammatik cəhətlərini əhatə edir. Üslubiyyat dilin təzahürü olan nitqi hərtərəfli öyrənib tədqiq edir.",
+        "Bədii əsərlərin dilinin tədqiqində dilçi dil vahidlərini təhlil edərkən yazıçının nitq qabiliyyətini, dildən istifadə yollarını aydınlaşdırmağa çalışır.",
+        "Natiq nitqini şərh edərkən, ona psixoloji cəhətdən tam hazır olmalıdır. Onun nitqinin gözəl olması üçün psixoloji hazırlıq olduqca faydalı və məqsədəuyğundur.",
+        "Natiqlik sənətinin əsas prinsiplərinin, mənbələrdən düzgün istifadə olunmasında natiqə istiqamət verməklə təlim-tərbiyə prosesində, həm də tədqiqat işinin aparılmasında.",
+        "Faktlarla, mülahizələrlə, sübutlarla, dəlillərlə, əşyalarla edilən şərhlər nitq mədəniyyətinin əsas prinsiplərini müəyyənləşdirir."
+      ],
+      "optionsHtml": [
+        "Nitqin bütün məna çalarlarını, fonetik, leksik, qrammatik cəhətlərini əhatə edir. Üslubiyyat dilin təzahürü olan nitqi hərtərəfli öyrənib tədqiq edir.",
+        "Bədii əsərlərin dilinin tədqiqində dilçi dil vahidlərini təhlil edərkən yazıçının nitq qabiliyyətini, dildən istifadə yollarını aydınlaşdırmağa çalışır.",
+        "Natiq nitqini şərh edərkən, ona psixoloji cəhətdən tam hazır olmalıdır. Onun nitqinin gözəl olması üçün psixoloji hazırlıq olduqca faydalı və məqsədəuyğundur.",
+        "Natiqlik sənətinin əsas prinsiplərinin, mənbələrdən düzgün istifadə olunmasında natiqə istiqamət verməklə təlim-tərbiyə prosesində, həm də tədqiqat işinin aparılmasında.",
+        "Faktlarla, mülahizələrlə, sübutlarla, dəlillərlə, əşyalarla edilən şərhlər nitq mədəniyyətinin əsas prinsiplərini müəyyənləşdirir.<br>"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_9",
+      "number": 9,
+      "text": "İnformasiya mübadiləsi zamanı insanlar bir-birlərində aşkarladığı fikirlərdən biri yalnışdır",
+      "textHtml": "İnformasiya mübadiləsi zamanı insanlar bir-birlərində aşkarladığı fikirlərdən biri yalnışdır",
+      "images": [],
+      "options": [
+        "Həyat tərzləri",
+        "Fikirləri",
+        "İdeyaları",
+        "Arzuları",
+        "Hissləri"
+      ],
+      "optionsHtml": [
+        "Həyat tərzləri",
+        "Fikirləri",
+        "İdeyaları",
+        "Arzuları",
+        "Hissləri"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_10",
+      "number": 10,
+      "text": "Şifahi ədəbi dil aşağıdakılardan hansına tabedir?",
+      "textHtml": "Şifahi ədəbi dil aşağıdakılardan hansına tabedir?",
+      "images": [],
+      "options": [
+        "Orfoepiya qaydalarına",
+        "Orfoqrafiya qaydalarına",
+        "Dialekt və şivələrə",
+        "Ədəbi dil leksikasına",
+        "Ünsiyyət formalarının cəminə"
+      ],
+      "optionsHtml": [
+        "Orfoepiya qaydalarına",
+        "Orfoqrafiya qaydalarına",
+        "Dialekt və şivələrə",
+        "Ədəbi dil leksikasına",
+        "Ünsiyyət formalarının cəminə"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_11",
+      "number": 11,
+      "text": "Aristotelə görə nitqin ilkin şərti hansıdır?",
+      "textHtml": "Aristotelə görə nitqin ilkin şərti hansıdır?",
+      "images": [],
+      "options": [
+        "Aydınlığıdır",
+        "Təmizliyidir",
+        "Rabitəliliyidir",
+        "Düzgünlüyüdür",
+        "Təmizliyidir."
+      ],
+      "optionsHtml": [
+        "Aydınlığıdır",
+        "Təmizliyidir",
+        "Rabitəliliyidir",
+        "Düzgünlüyüdür",
+        "Təmizliyidir."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_12",
+      "number": 12,
+      "text": "Dialekt və şivələrin işlənməsi nitqin hansı şərtinin pozulmasına səbəb olur ?",
+      "textHtml": "Dialekt və şivələrin işlənməsi nitqin hansı şərtinin pozulmasına səbəb olur ?",
+      "images": [],
+      "options": [
+        "Təmizliyinin",
+        "Sadəliyin",
+        "Orijinallığın",
+        "Zənginliyinin",
+        "Rabitəliliyinin"
+      ],
+      "optionsHtml": [
+        "Təmizliyinin",
+        "Sadəliyin",
+        "Orijinallığın",
+        "Zənginliyinin",
+        "Rabitəliliyinin"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_13",
+      "number": 13,
+      "text": "Dil, söz haqqında aşağıdakı şeiri hansı söz ustası söyləyib?\nNədir dil ağızda, ey ağlı olan? Hünər xəzinəsinə açardır –inan!",
+      "textHtml": "Dil, söz haqqında aşağıdakı şeiri hansı söz ustası söyləyib?<br>Nədir dil ağızda, ey ağlı olan? Hünər xəzinəsinə açardır –inan!",
+      "images": [],
+      "options": [
+        "Sədi Şirazi",
+        "Şəms Təbrizi",
+        "Əlişir Nəvai",
+        "Nizami Gəncəvi",
+        "Əbülqasim Firdövsi"
+      ],
+      "optionsHtml": [
+        "Sədi Şirazi",
+        "Şəms Təbrizi",
+        "Əlişir Nəvai",
+        "Nizami Gəncəvi",
+        "Əbülqasim Firdövsi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_14",
+      "number": 14,
+      "text": "Qədim Yunanıstanda natiqlik sənətinin inkişafına güclü təsir göstərən hansı qanunlardır?",
+      "textHtml": "<b>Q</b><b>ə</b><b>dim</b><b> </b><b>Yunan</b><b>ı</b><b>standa</b><b> </b><b>natiqlik</b><b> </b><b>s</b><b>ə</b><b>n</b><b>ə</b><b>tinin</b><b> </b><b>inki</b><b>ş</b><b>af</b><b>ı</b><b>na</b><b> </b><b>g</b><b>ü</b><b>cl</b><b>ü </b><b>t</b><b>ə</b><b>sir</b><b> </b><b>g</b><b>ö</b><b>st</b><b>ə</b><b>r</b><b>ə</b><b>n</b><b> </b><b>hans</b><b>ı </b><b>qanunlard</b><b>ı</b><b>r</b><b>?</b>",
+      "images": [],
+      "options": [
+        "Solon qanunları",
+        "Dini qanunlar",
+        "Məhkəmə qanunları",
+        "Hüquq qanunları",
+        "Dövlət qanunları"
+      ],
+      "optionsHtml": [
+        "Solon qanunları",
+        "Dini qanunlar",
+        "Məhkəmə qanunları",
+        "Hüquq qanunları",
+        "Dövlət qanunları"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_15",
+      "number": 15,
+      "text": "Hansı cərgə yunan natiqlərinə aiddir?",
+      "textHtml": "Hansı cərgə yunan natiqlərinə aiddir?",
+      "images": [],
+      "options": [
+        "Demosfen, Aristotel, Andokin",
+        "Katon, Çexov, Esxin",
+        "Sokrat, Yuli Sezar, Brut",
+        "Likurd, Antoni Mark, Kvintilian",
+        "Çexov, Siseron, Lisi"
+      ],
+      "optionsHtml": [
+        "Demosfen, Aristotel, Andokin",
+        "Katon, Çexov, Esxin",
+        "Sokrat, Yuli Sezar, Brut",
+        "Likurd, Antoni Mark, Kvintilian",
+        "Çexov, Siseron, Lisi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_16",
+      "number": 16,
+      "text": "- Danışan bəhs etdiyi məsələdən uzaqlaşdıqda.\nMəlum olan əşya və hadisə barədə danışıldıqda.\nBəhs olunan məsələ ilə bağlı dolaşıqlığa yol verildikdə.\nMüsahibin fikrini təsdiq etməyə ehtiyac duyulduqda.\nGöstərilən hallar nə zaman istifadə oluna bilər?\nDram əsərlərini dinlədikdə\nMüsahibə götürənin nitqinə müdaxilə zamanı",
+      "textHtml": "- Danışan bəhs etdiyi məsələdən uzaqlaşdıqda.<br>Məlum olan əşya və hadisə barədə danışıldıqda.<br>Bəhs olunan məsələ ilə bağlı dolaşıqlığa yol verildikdə.<br>Müsahibin fikrini təsdiq etməyə ehtiyac duyulduqda.<br>Göstərilən hallar nə zaman istifadə oluna bilər?<br>Dram əsərlərini dinlədikdə<br>Müsahibə götürənin nitqinə müdaxilə zamanı",
+      "images": [],
+      "options": [
+        "Mühazirədə müsahibin nitqinə müdaxilə zamanı",
+        "Ekran verilişlərinin nümayişi zamanı",
+        "Dram əsərlərini dinlədikdə",
+        "Müsahibə götürənin nitqinə müdaxilə zamanı",
+        "Bədii əsərlərin oxunması zamanı"
+      ],
+      "optionsHtml": [
+        "Mühazirədə müsahibin nitqinə müdaxilə zamanı",
+        "Ekran verilişlərinin nümayişi zamanı",
+        "Dram əsərlərini dinlədikdə",
+        "Müsahibə götürənin nitqinə müdaxilə zamanı",
+        "Bədii əsərlərin oxunması zamanı"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_17",
+      "number": 17,
+      "text": "Diskussiya mədəniyyəti neçə hissədən ibarətdir?",
+      "textHtml": "Diskussiya mədəniyyəti neçə hissədən ibarətdir?",
+      "images": [],
+      "options": [
+        "2 hissədən",
+        "3 hissədən",
+        "4 hissədən",
+        "5 hissədən",
+        "1 hissədən"
+      ],
+      "optionsHtml": [
+        "2 hissədən",
+        "3 hissədən",
+        "4 hissədən",
+        "5 hissədən",
+        "1 hissədən"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_18",
+      "number": 18,
+      "text": "Söhbətəqoşulma və cavabvermə hansı bəndə aiddir?",
+      "textHtml": "Söhbətəqoşulma və cavabvermə hansı bəndə aiddir?",
+      "images": [],
+      "options": [
+        "Diskussiya mədəniyyətinə",
+        "Nitqi dinləmə bacarığına",
+        "Monoloji nitqə",
+        "Şifahi nitqə",
+        "Yazılı nitqə"
+      ],
+      "optionsHtml": [
+        "Diskussiya mədəniyyətinə",
+        "Nitqi dinləmə bacarığına",
+        "Monoloji nitqə",
+        "Şifahi nitqə",
+        "Yazılı nitqə"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_19",
+      "number": 19,
+      "text": "Aşağıdakı sıralardan hansı səhv fikir ifadə edir?",
+      "textHtml": "Aşağıdakı sıralardan hansı səhv fikir ifadə edir?",
+      "images": [],
+      "options": [
+        "Dil mədəniyyəti tarixi səciyyə daşımır.",
+        "Dil mədəniyyəti anlayışı ümumidir.",
+        "Dil mədəniyyəti tarixi səciyyə daşıyır.",
+        "Dil mədəniyyəti anlayışı genişdir.",
+        "Dil mədəniyyəti nəzakətli ünsiyyətlə bağlıdır."
+      ],
+      "optionsHtml": [
+        "Dil mədəniyyəti tarixi səciyyə daşımır.",
+        "Dil mədəniyyəti anlayışı ümumidir.",
+        "Dil mədəniyyəti tarixi səciyyə daşıyır.",
+        "Dil mədəniyyəti anlayışı genişdir.",
+        "Dil mədəniyyəti nəzakətli ünsiyyətlə bağlıdır."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_20",
+      "number": 20,
+      "text": "Diskussiya prosesində nələrə əməl olunmalıdır?",
+      "textHtml": "Diskussiya prosesində nələrə əməl olunmalıdır?",
+      "images": [],
+      "options": [
+        "Danışan dinlənilməli sonra söhbətə qoşulmalı",
+        "Öz fikrini sübut etmək üçün digərinə imkan verməmək",
+        "İctimai yerlərdə yüksək tonla danışmaq",
+        "Auditoriyada alçaq tonla mühazirə demək",
+        "Müsahibin intelektini nəzərə almamaq"
+      ],
+      "optionsHtml": [
+        "Danışan dinlənilməli sonra söhbətə qoşulmalı",
+        "Öz fikrini sübut etmək üçün digərinə imkan verməmək",
+        "İctimai yerlərdə yüksək tonla danışmaq",
+        "Auditoriyada alçaq tonla mühazirə demək",
+        "Müsahibin intelektini nəzərə almamaq"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_21",
+      "number": 21,
+      "text": "Aşağıdakı cümlələrdən hansı səhv fikir ifadə edir?",
+      "textHtml": "Aşağıdakı cümlələrdən hansı səhv fikir ifadə edir?",
+      "images": [],
+      "options": [
+        "Nitq mədəniyyətini natiqliklə eyniləşdirmək olar.",
+        "Kamil nitqə malik olmaq mədəni nitqin əsas əlamətidir.",
+        "Nitq milli mədəniyyətin göstəricilərindən biridir.",
+        "Natiq dil normasına əməl etdikdə nitqi effektli ola bilər .",
+        "Nitq mədəniyyəti Yunanıstanda yaranmışdır."
+      ],
+      "optionsHtml": [
+        "Nitq mədəniyyətini natiqliklə eyniləşdirmək olar.",
+        "Kamil nitqə malik olmaq mədəni nitqin əsas əlamətidir.",
+        "Nitq milli mədəniyyətin göstəricilərindən biridir.",
+        "Natiq dil normasına əməl etdikdə nitqi effektli ola bilər .",
+        "Nitq mədəniyyəti Yunanıstanda yaranmışdır."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_22",
+      "number": 22,
+      "text": "Nitqin düzgünlüyünə aid əsas xüsusiyyətlər hansılardır?",
+      "textHtml": "Nitqin düzgünlüyünə aid əsas xüsusiyyətlər hansılardır?",
+      "images": [],
+      "options": [
+        "Fonetik, leksik, qrammatik qayda-qanunlara əməl olunması.",
+        "Nitqdə reallıqdan qaçma hallarının olması.",
+        "Danışıq dilinin bir sıra xüsusiyyətlərinə əməl olunması.",
+        "Nitqdə reallığın gözlənilməməsi.",
+        "Fikrin həqiqiliyinin qorunmaması."
+      ],
+      "optionsHtml": [
+        "Fonetik, leksik, qrammatik qayda-qanunlara əməl olunması.",
+        "Nitqdə reallıqdan qaçma hallarının olması.",
+        "Danışıq dilinin bir sıra xüsusiyyətlərinə əməl olunması.",
+        "Nitqdə reallığın gözlənilməməsi.",
+        "Fikrin həqiqiliyinin qorunmaması."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_23",
+      "number": 23,
+      "text": "Nitqin yığcamlığına aid əsas xüsusiyyətlər hansılardır ? (Tam cavabı işərələyin)",
+      "textHtml": "Nitqin yığcamlığına aid əsas xüsusiyyətlər hansılardır ? (Tam cavabı işərələyin)",
+      "images": [],
+      "options": [
+        "Müxtəsərlik , fikrin qısa və aydın ifadə olunması",
+        "Konkretliyə əməl olunması",
+        "Sözçülüyə qarşı qoyulan anlayış",
+        "Nitqdə mətləbin ümumişlək sözlə çatdıırılmasıdır.",
+        "Nitqin müxtəsərliyi"
+      ],
+      "optionsHtml": [
+        "Müxtəsərlik , fikrin qısa və aydın ifadə olunması",
+        "Konkretliyə əməl olunması",
+        "Sözçülüyə qarşı qoyulan anlayış",
+        "Nitqdə mətləbin ümumişlək sözlə çatdıırılmasıdır.",
+        "Nitqin müxtəsərliyi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_24",
+      "number": 24,
+      "text": "Nitqin münasibliyinə aid xüsusiyyətlər hansılardır?",
+      "textHtml": "Nitqin münasibliyinə aid xüsusiyyətlər hansılardır?",
+      "images": [],
+      "options": [
+        "Natiq nitqində şəraitə uyğunluğu gözləməli, dinləyənin kimliyini, təhsilini, savadını nəzərə almalıdır.",
+        "Qarşıya qoyulan məqsəddən və dinləyicilərin səviyyəsindən asılı olmayaraq nitqdəki sözlər müxtəlif olur.",
+        "Natiq nitqində görkəmli şəxslərin, şair və yazıçıların, dövlət xadimlərinin çıxışlarındakı ifadələrdən sitatlar gətirdikdən sonra çıxışa başlayır.",
+        "Nitqdə məhəlli dialektlərə, yerli şivələrə məxsus danışıq tərzinə yol verilməməlidir.",
+        "Müxtəsərlik, fikrin qısa və aydın ifadə olunması nəzərdə tutulur."
+      ],
+      "optionsHtml": [
+        "Natiq nitqində şəraitə uyğunluğu gözləməli, dinləyənin kimliyini, təhsilini, savadını nəzərə almalıdır.",
+        "Qarşıya qoyulan məqsəddən və dinləyicilərin səviyyəsindən asılı olmayaraq nitqdəki sözlər müxtəlif olur.",
+        "Natiq nitqində görkəmli şəxslərin, şair və yazıçıların, dövlət xadimlərinin çıxışlarındakı ifadələrdən sitatlar gətirdikdən sonra çıxışa başlayır.",
+        "Nitqdə məhəlli dialektlərə, yerli şivələrə məxsus danışıq tərzinə yol verilməməlidir.",
+        "Müxtəsərlik, fikrin qısa və aydın ifadə olunması nəzərdə tutulur."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_25",
+      "number": 25,
+      "text": "Düzgün diksiyaya malik olmaqla mədəni nitqin hansı keyfiyyətini yerinə yetirmiş olarıq?",
+      "textHtml": "Düzgün diksiyaya malik olmaqla mədəni nitqin hansı keyfiyyətini yerinə yetirmiş olarıq?",
+      "images": [],
+      "options": [
+        "Nitqin aydınlığı",
+        "Nitqin zənginliyi",
+        "Nitqin orijinallığı",
+        "Nitqin münasibliyi",
+        "Nitqin təmizliyi"
+      ],
+      "optionsHtml": [
+        "Nitqin aydınlığı",
+        "Nitqin zənginliyi",
+        "Nitqin orijinallığı",
+        "Nitqin münasibliyi",
+        "Nitqin təmizliyi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_26",
+      "number": 26,
+      "text": "Düzgün diksiyanı pozan xüsusiyyətlərə aid deyil.",
+      "textHtml": "Düzgün diksiyanı pozan xüsusiyyətlərə aid deyil.",
+      "images": [],
+      "options": [
+        "Tələsmədən, aramla danışmaq",
+        "Üst qabaq dişlərin olmaması və ya seyrəkliyi",
+        "Tələsərək tələffüz etmək",
+        "Danışıq zamanı nəfəsin düzgün tənzim olunmaması",
+        "Oxu zamanı nəfəsin düzgün tənzim olunmaması"
+      ],
+      "optionsHtml": [
+        "Tələsmədən, aramla danışmaq",
+        "Üst qabaq dişlərin olmaması və ya seyrəkliyi",
+        "Tələsərək tələffüz etmək",
+        "Danışıq zamanı nəfəsin düzgün tənzim olunmaması",
+        "Oxu zamanı nəfəsin düzgün tənzim olunmaması"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_27",
+      "number": 27,
+      "text": "Verilmişlərdən biri nitqin zənginliyinə aid xüsusiyyət deyil.",
+      "textHtml": "Verilmişlərdən biri nitqin zənginliyinə aid xüsusiyyət deyil.",
+      "images": [],
+      "options": [
+        "Reklamların izlənilməsi",
+        "Diktor, aktyor, söz ustalarının çıxışlarına diqqət etmək",
+        "Fəlsəfi əsərlərin mütaliəsi",
+        "Dərslik və lüğətlərə müraciət etmək",
+        "Bədii əsərlərin mütaliəsi"
+      ],
+      "optionsHtml": [
+        "Reklamların izlənilməsi",
+        "Diktor, aktyor, söz ustalarının çıxışlarına diqqət etmək",
+        "Fəlsəfi əsərlərin mütaliəsi",
+        "Dərslik və lüğətlərə müraciət etmək",
+        "Bədii əsərlərin mütaliəsi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_28",
+      "number": 28,
+      "text": "Aşağıdakılardan biri nitqin sadəliyini pozmur.",
+      "textHtml": "Aşağıdakılardan biri nitqin sadəliyini pozmur.",
+      "images": [],
+      "options": [
+        "Aydın və anlaşıqlı cümlələr",
+        "Sözçülük",
+        "Ağır və uzun cümlələr",
+        "Qondarma və süni ifadələr",
+        "Pafos dolu ifadə və cümlələr"
+      ],
+      "optionsHtml": [
+        "Aydın və anlaşıqlı cümlələr",
+        "Sözçülük",
+        "Ağır və uzun cümlələr",
+        "Qondarma və süni ifadələr",
+        "Pafos dolu ifadə və cümlələr"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_29",
+      "number": 29,
+      "text": "Bunlardan biri nitqin orijinallığına aid xüsusiyyət deyil.",
+      "textHtml": "Bunlardan biri nitqin orijinallığına aid xüsusiyyət deyil.",
+      "images": [],
+      "options": [
+        "Çoxlu dialekt sözlərdən istifadə etmək",
+        "Bir qədər ucadan, aramla danışmaq və ya oxumaq",
+        "Bir qədər astadan danışmaq",
+        "İntonasiya çalarlarından istifadə etmək",
+        "Səciyyəvi söz, ifadə və sitat işlətmək"
+      ],
+      "optionsHtml": [
+        "Çoxlu dialekt sözlərdən istifadə etmək",
+        "Bir qədər ucadan, aramla danışmaq və ya oxumaq",
+        "Bir qədər astadan danışmaq",
+        "İntonasiya çalarlarından istifadə etmək",
+        "Səciyyəvi söz, ifadə və sitat işlətmək"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_30",
+      "number": 30,
+      "text": "Dəmir seyf , cədvəl şəkli, taksi maşını, qara neft, pensiya pulu ifadələrində nitqin hansı keyfiyyəti pozulmuşdur?",
+      "textHtml": "Dəmir seyf , cədvəl şəkli, taksi maşını, qara neft, pensiya pulu ifadələrində nitqin hansı keyfiyyəti pozulmuşdur?",
+      "images": [],
+      "options": [
+        "Nitqin yığcamlığı",
+        "Nitqin orijinallığı",
+        "Nitqin ifadəliyi",
+        "Nitqin münasibliyi",
+        "Nitqin təmizliyi"
+      ],
+      "optionsHtml": [
+        "Nitqin yığcamlığı",
+        "Nitqin orijinallığı",
+        "Nitqin ifadəliyi",
+        "Nitqin münasibliyi",
+        "Nitqin təmizliyi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_31",
+      "number": 31,
+      "text": "Dilimizdə uyğun adı olduğu halda nitqdə əcnəbi dildən keçən sözlərin istifadəsinə yer verilərsə hansı keyfiyyət pozulmuş olar?",
+      "textHtml": "Dilimizdə uyğun adı olduğu halda nitqdə əcnəbi dildən keçən sözlərin istifadəsinə yer verilərsə hansı keyfiyyət pozulmuş olar?",
+      "images": [],
+      "options": [
+        "Nitqin təmizliyi",
+        "Nitqin yığcamlığı",
+        "Nitqin ifadəliyi",
+        "Nitqin münasibliyi",
+        "Niqtin dəqiqliyi"
+      ],
+      "optionsHtml": [
+        "Nitqin təmizliyi",
+        "Nitqin yığcamlığı",
+        "Nitqin ifadəliyi",
+        "Nitqin münasibliyi",
+        "Niqtin dəqiqliyi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_32",
+      "number": 32,
+      "text": "Nitqdə jarqon, tüfeyli sözlərin və ifadələrin işlədilməsi hansı keyfiyyətin pozulmasıdır?",
+      "textHtml": "Nitqdə jarqon, tüfeyli sözlərin və ifadələrin işlədilməsi hansı keyfiyyətin pozulmasıdır?",
+      "images": [],
+      "options": [
+        "Nitqin təmizliyi",
+        "Nitqin yığcamlığı",
+        "Nitqin ifadəliyi",
+        "Nitqin münasibliyi",
+        "Niqtin dəqiqliyi"
+      ],
+      "optionsHtml": [
+        "Nitqin təmizliyi",
+        "Nitqin yığcamlığı",
+        "Nitqin ifadəliyi",
+        "Nitqin münasibliyi",
+        "Niqtin dəqiqliyi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_33",
+      "number": 33,
+      "text": "Tələffüz üslublarından olan normativ üsluba aid əsas xüsusiyyət hansıdır?",
+      "textHtml": "Tələffüz üslublarından olan normativ üsluba aid əsas xüsusiyyət hansıdır?",
+      "images": [],
+      "options": [
+        "Ədəbi tələffüz normaları əsasında yaranan xüsusiyyətlər.",
+        "Danışan və oxuyanlar sözlərin yazılışını və hərf tərkibini əsas götürür.",
+        "Dialekt xüsusiyyətli tələffüz tərzi.",
+        "Normativ üslubun yerli dialektlə müştərək olan bəzi tələffüz formaları.",
+        "Şivə xüsusiyyətli tələffüz tərzi"
+      ],
+      "optionsHtml": [
+        "Ədəbi tələffüz normaları əsasında yaranan xüsusiyyətlər.",
+        "Danışan və oxuyanlar sözlərin yazılışını və hərf tərkibini əsas götürür.",
+        "Dialekt xüsusiyyətli tələffüz tərzi.",
+        "Normativ üslubun yerli dialektlə müştərək olan bəzi tələffüz formaları.",
+        "Şivə xüsusiyyətli tələffüz tərzi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_34",
+      "number": 34,
+      "text": "Şifahi nitqin xüsusiyyətlərinə aid deyil?",
+      "textHtml": "Şifahi nitqin xüsusiyyətlərinə aid deyil?",
+      "images": [],
+      "options": [
+        "Şifahi nitqdə uzun və mürəkkəb konstruksiyalı cümlələrdən istifadə edilir.",
+        "Şifahi nitq danışılır və eşidilir",
+        "Şifahi nitqin axını sürətli olur.",
+        "Şifahi nitqdə mimika və jest əsas rol oynayır.",
+        "Şifahi nitqdə qısa , yarımçıq, elliptik, söz-cümlələrdən istifadə eilir."
+      ],
+      "optionsHtml": [
+        "Şifahi nitqdə uzun və mürəkkəb konstruksiyalı cümlələrdən istifadə edilir.",
+        "Şifahi nitq danışılır və eşidilir",
+        "Şifahi nitqin axını sürətli olur.",
+        "Şifahi nitqdə mimika və jest əsas rol oynayır.",
+        "Şifahi nitqdə qısa , yarımçıq, elliptik, söz-cümlələrdən istifadə eilir."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_35",
+      "number": 35,
+      "text": "Yazılı nitqin xüsusiyyətlərinə aid deyil?",
+      "textHtml": "Yazılı nitqin xüsusiyyətlərinə aid deyil?",
+      "images": [],
+      "options": [
+        "Danışıq dilinin əsasında formalaşır .",
+        "Bu nitqdə elmi, texniki və siyasi terminlər çox işlədilir.",
+        "Orfoqrafiya qaydalarına əsaslanır.",
+        "Durğu işarələrindən istifadə edilir.",
+        "Nitqdə mimika və jest əsas rol oynamır."
+      ],
+      "optionsHtml": [
+        "Danışıq dilinin əsasında formalaşır .",
+        "Bu nitqdə elmi, texniki və siyasi terminlər çox işlədilir.",
+        "Orfoqrafiya qaydalarına əsaslanır.",
+        "Durğu işarələrindən istifadə edilir.",
+        "Nitqdə mimika və jest əsas rol oynamır."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_36",
+      "number": 36,
+      "text": "Verilmiş xüsusiyyətlər aşağıdakılardan hansına aiddir?\nOrfoqrafiyaya əməl etmək.\nDurğu işarələrindən istifadə etmək.\nFonetik qanunlardan istifadə etmək.",
+      "textHtml": "Verilmiş xüsusiyyətlər aşağıdakılardan hansına aiddir?<br>Orfoqrafiyaya əməl etmək.<br>Durğu işarələrindən istifadə etmək.<br>Fonetik qanunlardan istifadə etmək.",
+      "images": [],
+      "options": [
+        "Yazılı nitqə",
+        "Şifahi nitqə",
+        "Ədəbi dilə",
+        "Danışıq dilinə",
+        "Kitab dilinə"
+      ],
+      "optionsHtml": [
+        "Yazılı nitqə",
+        "Şifahi nitqə",
+        "Ədəbi dilə",
+        "Danışıq dilinə",
+        "Kitab dilinə"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_37",
+      "number": 37,
+      "text": "Bunlardan biri ədəbi dilin yazı qaydasına uyğun gəlir.",
+      "textHtml": "Bunlardan biri ədəbi dilin yazı qaydasına uyğun gəlir.",
+      "images": [],
+      "options": [
+        "Bugünkü",
+        "Gələcey",
+        "Bajı",
+        "Görseydim",
+        "Öy"
+      ],
+      "optionsHtml": [
+        "Bugünkü",
+        "Gələcey",
+        "Bajı",
+        "Görseydim",
+        "Öy"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_38",
+      "number": 38,
+      "text": "Səhv fikri göstərin.",
+      "textHtml": "Səhv fikri göstərin.",
+      "images": [],
+      "options": [
+        "Sözün ədəbi dildəki tələffüz qaydası orfoqrafik normadır.",
+        "Azərbaycan dili iltisaqi dillər qrupuna daxildir.",
+        "Nitq ünsiyyət prosesidir.",
+        "Dil ünsiyyət vasitəsidir.",
+        "Fonetika danışıq səslərindən bəhs edir."
+      ],
+      "optionsHtml": [
+        "Sözün ədəbi dildəki tələffüz qaydası orfoqrafik normadır.",
+        "Azərbaycan dili iltisaqi dillər qrupuna daxildir.",
+        "Nitq ünsiyyət prosesidir.",
+        "Dil ünsiyyət vasitəsidir.",
+        "Fonetika danışıq səslərindən bəhs edir."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_39",
+      "number": 39,
+      "text": "Aşağıdakılardan hansı dialoji nitqin xüsusiyyətlərinə aiddir?",
+      "textHtml": "Aşağıdakılardan hansı dialoji nitqin xüsusiyyətlərinə aiddir?",
+      "images": [],
+      "options": [
+        "Həmsöhbətlərdən birinin ifadə etdiyi fikir digəri tərəfindən qavranılır.",
+        "Söhbətə öncədən hazırlıq görülür.",
+        "İntonasiya rol oynamır.",
+        "Jest və mimikadan istifadə edilmir.",
+        "Əvvəlcədən dil materiallarını seçir, müsahibin səviyyəsini nəzərə alır."
+      ],
+      "optionsHtml": [
+        "Həmsöhbətlərdən birinin ifadə etdiyi fikir digəri tərəfindən qavranılır.",
+        "Söhbətə öncədən hazırlıq görülür.",
+        "İntonasiya rol oynamır.",
+        "Jest və mimikadan istifadə edilmir.",
+        "Əvvəlcədən dil materiallarını seçir, müsahibin səviyyəsini nəzərə alır."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_40",
+      "number": 40,
+      "text": "Aşağıdakılardan hansı monoloji nitqin xüsusiyyətlərinə aiddir?",
+      "textHtml": "Aşağıdakılardan hansı monoloji nitqin xüsusiyyətlərinə aiddir?",
+      "images": [],
+      "options": [
+        "Nitqin kommunikativ növlərindən istifadə etməklə məzmunu başqasına çatdırılması.",
+        "Həmsöhbətlərdən birinin ifadə etdiyi fikir digəri tərəfindən qavranılır.",
+        "Söhbətə öncədən hazırlıq görülmür.",
+        "Obrazların qarşılıqlı fikir mübadiləsi.",
+        "Müraciətlər və ritorik suallardan daha çox istifadə edilir."
+      ],
+      "optionsHtml": [
+        "Nitqin kommunikativ növlərindən istifadə etməklə məzmunu başqasına çatdırılması.",
+        "Həmsöhbətlərdən birinin ifadə etdiyi fikir digəri tərəfindən qavranılır.",
+        "Söhbətə öncədən hazırlıq görülmür.",
+        "Obrazların qarşılıqlı fikir mübadiləsi.",
+        "Müraciətlər və ritorik suallardan daha çox istifadə edilir."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_41",
+      "number": 41,
+      "text": "Müstəqillik qazandıqdan sonra Azərbaycan dilinin dövlət dili kimi təsbit olunması nə vaxt qəbul olunmuşdur?",
+      "textHtml": "Müstəqillik qazandıqdan sonra Azərbaycan dilinin dövlət dili kimi təsbit olunması nə vaxt qəbul olunmuşdur?",
+      "images": [],
+      "options": [
+        "1995-ci il 12 noyabrda",
+        "2001-ci il 18 iyunda",
+        "2001-ci il 9 avqustda",
+        "2004-cü il 12 yanvarda",
+        "2007-ci il 30 dekabrda"
+      ],
+      "optionsHtml": [
+        "1995-ci il 12 noyabrda",
+        "2001-ci il 18 iyunda",
+        "2001-ci il 9 avqustda",
+        "2004-cü il 12 yanvarda",
+        "2007-ci il 30 dekabrda"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_42",
+      "number": 42,
+      "text": "“Azərbaycan əlifbası və Azərbaycan dili gününün təsis edilməsi haqqında „ fərman nə vaxt imzalandı\n?",
+      "textHtml": "“Azərbaycan əlifbası və Azərbaycan dili gününün təsis edilməsi haqqında „ fərman nə vaxt imzalandı<br>?",
+      "images": [],
+      "options": [
+        "2001-ci il 9 avqustda",
+        "2001-ci il 18 iyunda",
+        "1995-ci il 12 noyabrda",
+        "2004-cü il 12 yanvarda",
+        "2007-ci il 30 dekabrda"
+      ],
+      "optionsHtml": [
+        "2001-ci il 9 avqustda",
+        "2001-ci il 18 iyunda",
+        "1995-ci il 12 noyabrda",
+        "2004-cü il 12 yanvarda",
+        "2007-ci il 30 dekabrda"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_43",
+      "number": 43,
+      "text": "“Azərbaycan dilində latın qrafikası ilə kütləvi nəşrlərin həyata keçirilməsi haqqında „ sərəncam nə vaxt imzalanmışdır?",
+      "textHtml": "“Azərbaycan dilində latın qrafikası ilə kütləvi nəşrlərin həyata keçirilməsi haqqında „ sərəncam nə vaxt imzalanmışdır?",
+      "images": [],
+      "options": [
+        "2004-cü il 12 yanvarda",
+        "2001-ci il 18 iyunda",
+        "1995-ci il 12 noyabrda",
+        "2001-ci il 9 avqustda",
+        "2007-ci il 30 dekabrda"
+      ],
+      "optionsHtml": [
+        "2004-cü il 12 yanvarda",
+        "2001-ci il 18 iyunda",
+        "1995-ci il 12 noyabrda",
+        "2001-ci il 9 avqustda",
+        "2007-ci il 30 dekabrda"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_44",
+      "number": 44,
+      "text": "“ Azərbaycan dilinin elektron məkanda daha geniş istifadəsinin təmin edilməsi ilə bağlı tədbirlər haqqında „ sərəncam nə vaxt imzalanmışdır?",
+      "textHtml": "“ Azərbaycan dilinin elektron məkanda daha geniş istifadəsinin təmin edilməsi ilə bağlı tədbirlər haqqında „ sərəncam nə vaxt imzalanmışdır?",
+      "images": [],
+      "options": [
+        "2018-ci il 17 iyulda",
+        "2001-ci il 18 iyunda",
+        "1995-ci il 12 noyabrda",
+        "2001-ci il 9 avqustda",
+        "2007-ci il 30 dekabrda"
+      ],
+      "optionsHtml": [
+        "2018-ci il 17 iyulda",
+        "2001-ci il 18 iyunda",
+        "1995-ci il 12 noyabrda",
+        "2001-ci il 9 avqustda",
+        "2007-ci il 30 dekabrda"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_45",
+      "number": 45,
+      "text": "Aşağıdakılardan hansı Azərbaycan şifahi xalq ədəbiyyatının həcmcə ən böyük növüdür?",
+      "textHtml": "Aşağıdakılardan hansı Azərbaycan şifahi xalq ədəbiyyatının həcmcə ən böyük növüdür?",
+      "images": [],
+      "options": [
+        "Dastan",
+        "Nağıl C.Hekayə",
+        "Əfsanə",
+        "heç biri"
+      ],
+      "optionsHtml": [
+        "Dastan",
+        "Nağıl C.Hekayə",
+        "Əfsanə",
+        "heç biri"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_46",
+      "number": 46,
+      "text": "",
+      "textHtml": "",
+      "images": [],
+      "options": [
+        "Alban əlifbası, Ərəb əlifbası, Kiril əlifbası, Latın qrafikalı Azərbaycan əlifbası",
+        "Alban əlifbası, yəhudi əlifbası, uyğur",
+        "əlifbası,ərəb əlifbasi, latın əlifbası C. Yəhudi əlifbasi, qədim türk əlifbası , ərəb əlifbası, kiril əlifbası, latın qrafikli Azərbaycan əlifbası",
+        "Alban əlifbası,uyğur əlifbası, ərəb əlifbası, Kiril əlifbası, latın əlifbası E. Alban əlifbası, uyğur əlifbası, ərəb əlifbası, kiril əlifbası, latın qrafikalı Azərbaycan əlifbası"
+      ],
+      "optionsHtml": [
+        "Alban əlifbası, Ərəb əlifbası, Kiril əlifbası, Latın qrafikalı Azərbaycan əlifbası",
+        "Alban əlifbası, yəhudi əlifbası, uyğur",
+        "əlifbası,ərəb əlifbasi, latın əlifbası C. Yəhudi əlifbasi, qədim türk əlifbası , ərəb əlifbası, kiril əlifbası, latın qrafikli Azərbaycan əlifbası",
+        "Alban əlifbası,uyğur əlifbası, ərəb əlifbası, Kiril əlifbası, latın əlifbası E. Alban əlifbası, uyğur əlifbası, ərəb əlifbası, kiril əlifbası, latın qrafikalı Azərbaycan əlifbası"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_47",
+      "number": 47,
+      "text": "",
+      "textHtml": "",
+      "images": [],
+      "options": [
+        "VI-VII əsrə",
+        "V-VI əsrə",
+        "IV- V əsrə",
+        "III-IV əsrə",
+        "XI –XII əsrə"
+      ],
+      "optionsHtml": [
+        "VI-VII əsrə",
+        "V-VI əsrə",
+        "IV- V əsrə",
+        "III-IV əsrə",
+        "XI –XII əsrə"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_48",
+      "number": 48,
+      "text": "Kitabi – Dədə Qorqud dastanı neçə əlyazmadan ibarətdir?",
+      "textHtml": "Kitabi – Dədə Qorqud dastanı neçə əlyazmadan ibarətdir?",
+      "images": [],
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "1"
+      ],
+      "optionsHtml": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "1"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_49",
+      "number": 49,
+      "text": "Drezden və Vatikan əlyazmaları hansı dastanın nüsxələridir?",
+      "textHtml": "Drezden və Vatikan əlyazmaları hansı dastanın nüsxələridir?",
+      "images": [],
+      "options": [
+        "Kitabi - Dədə Qorqud",
+        "Aşıq Qərib",
+        "Qaçaq Kərəm",
+        "Koroğlu",
+        "Qaçaq Nəbi"
+      ],
+      "optionsHtml": [
+        "Kitabi - Dədə Qorqud",
+        "Aşıq Qərib",
+        "Qaçaq Kərəm",
+        "Koroğlu",
+        "Qaçaq Nəbi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_50",
+      "number": 50,
+      "text": "Kitabi – Dədə Qorqud dastanında neçə boy əfsanə əsasında yaranıb və hansılardır?",
+      "textHtml": "Kitabi – Dədə Qorqud dastanında neçə boy əfsanə əsasında yaranıb və hansılardır?",
+      "images": [],
+      "options": [
+        "2- “Basatın Təpəgözü öldürdüyü boy „ və “Dəli Domrul „",
+        "- “Basatın Təpəgözü öldürdüyü boy „",
+        "2 - “Basatın Təpəgözü öldürdüyü boy „ və “ Qazan xanın evinin yağmalanması boyu „",
+        "2- “Uşun Qoca oğlu Səgrəgin boyu“ və “Bəkil oğlu İmranın boyu”",
+        "2- “Qazlıq Qoca oğlu Yeynəyin boyu“ və „Duxa Qoca oğlu Dəli Domrulun boyu”"
+      ],
+      "optionsHtml": [
+        "2- “Basatın Təpəgözü öldürdüyü boy „ və “Dəli Domrul „",
+        "- “Basatın Təpəgözü öldürdüyü boy „",
+        "2 - “Basatın Təpəgözü öldürdüyü boy „ və “ Qazan xanın evinin yağmalanması boyu „",
+        "2- “Uşun Qoca oğlu Səgrəgin boyu“ və “Bəkil oğlu İmranın boyu”",
+        "2- “Qazlıq Qoca oğlu Yeynəyin boyu“ və „Duxa Qoca oğlu Dəli Domrulun boyu”"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_51",
+      "number": 51,
+      "text": "XX və XXI əsrdə Azərbaycan ədəbi mühitində müstəsna yer tutan və “Çiçəklənən arzular” adlı kitabın müəllifi kimdir?",
+      "textHtml": "XX və XXI əsrdə Azərbaycan ədəbi mühitində müstəsna yer tutan və “Çiçəklənən arzular” adlı kitabın müəllifi kimdir?",
+      "images": [],
+      "options": [
+        "Nəbi Xəzri",
+        "Bəxtiyar Vahabzadə",
+        "Əhməd Cavad",
+        "Məmməd Araz",
+        "Nəsrəddin Tusi"
+      ],
+      "optionsHtml": [
+        "Nəbi Xəzri",
+        "Bəxtiyar Vahabzadə",
+        "Əhməd Cavad",
+        "Məmməd Araz",
+        "Nəsrəddin Tusi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_52",
+      "number": 52,
+      "text": "Aşağıda verilən ədəbi xüsusiyyətlər hansı şəxsə aiddir?\nfolklora bağlılıq\nheca vəznində ilk şeirin yazılması\nmövhumatçılığa qarşı etiraz\ninsan mənəviyyatını yüksəldən əsərlər\ninsan idealına rəğbət",
+      "textHtml": "Aşağıda verilən ədəbi xüsusiyyətlər hansı şəxsə aiddir?<br>folklora bağlılıq<br>heca vəznində ilk şeirin yazılması<br>mövhumatçılığa qarşı etiraz<br>insan mənəviyyatını yüksəldən əsərlər<br>insan idealına rəğbət",
+      "images": [],
+      "options": [
+        "Şah İsmayıl Xətai",
+        "Bəxtiyar Vahabzadə",
+        "Əhməd Cavad",
+        "Məmməd Araz",
+        "Nəsrəddin Tusi"
+      ],
+      "optionsHtml": [
+        "Şah İsmayıl Xətai",
+        "Bəxtiyar Vahabzadə",
+        "Əhməd Cavad",
+        "Məmməd Araz",
+        "Nəsrəddin Tusi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_53",
+      "number": 53,
+      "text": "Hərçəndi sənətin çox rütbəsi var, Həyatda faydalı bir elmi axtar.\nVerilmiş sətirlər hansı ədibə aiddir?\nƏhməd Cavad\nMəhəmməd Hüseyn Şəhriyar",
+      "textHtml": "Hərçəndi sənətin çox rütbəsi var, Həyatda faydalı bir elmi axtar.<br>Verilmiş sətirlər hansı ədibə aiddir?<br>Əhməd Cavad<br>Məhəmməd Hüseyn Şəhriyar",
+      "images": [],
+      "options": [
+        "Nizami Gəncəvi",
+        "Məmməd Araz",
+        "Nəsrəddin Tusi"
+      ],
+      "optionsHtml": [
+        "Nizami Gəncəvi",
+        "Məmməd Araz",
+        "Nəsrəddin Tusi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_54",
+      "number": 54,
+      "text": "",
+      "textHtml": "",
+      "images": [],
+      "options": [
+        "“Sirlər xəzinəsi „",
+        "“ Xosrov və Şirin „",
+        "“ Leyli və Məcnun „",
+        "“ İsgəndərnamə „",
+        "“ İqbalnamə „"
+      ],
+      "optionsHtml": [
+        "“Sirlər xəzinəsi „",
+        "“ Xosrov və Şirin „",
+        "“ Leyli və Məcnun „",
+        "“ İsgəndərnamə „",
+        "“ İqbalnamə „"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_55",
+      "number": 55,
+      "text": "Aşağıdakı əsərlərdən hansında şair öz əlinin zəhməti ilə pul qazanan, başqasına əl açmağı ləyaqətinə sığışdırmayan qocanı özündən yaşca böyüklərə ağıl öyrədən nadan gəncə qarşı qoyur?",
+      "textHtml": "Aşağıdakı əsərlərdən hansında şair öz əlinin zəhməti ilə pul qazanan, başqasına əl açmağı ləyaqətinə sığışdırmayan qocanı özündən yaşca böyüklərə ağıl öyrədən nadan gəncə qarşı qoyur?",
+      "images": [],
+      "options": [
+        "“Sirlər xəzinəsi„",
+        "“ Xosrov və Şirin „",
+        "“ Leyli və Məcnun „",
+        "“ İsgəndərnamə „",
+        "“ İqbalnamə „"
+      ],
+      "optionsHtml": [
+        "“Sirlər xəzinəsi„",
+        "“ Xosrov və Şirin „",
+        "“ Leyli və Məcnun „",
+        "“ İsgəndərnamə „",
+        "“ İqbalnamə „"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_56",
+      "number": 56,
+      "text": "Aşağıdakı əsərlərdən hansında Nizami\nGəncəvinin Yaxın Şərq ədəbiyyatında yaratdığı ilk müsbət qadın obrazı verilmişdir?",
+      "textHtml": "Aşağıdakı əsərlərdən hansında Nizami<br>Gəncəvinin Yaxın Şərq ədəbiyyatında yaratdığı ilk müsbət qadın obrazı verilmişdir?",
+      "images": [],
+      "options": [
+        "“ Xosrov və Şirin „",
+        "“Sirlər xəzinəsi „",
+        "“ Leyli və Məcnun „",
+        "“ İsgəndərnamə „",
+        "“ İqbalnamə „"
+      ],
+      "optionsHtml": [
+        "“ Xosrov və Şirin „",
+        "“Sirlər xəzinəsi „",
+        "“ Leyli və Məcnun „",
+        "“ İsgəndərnamə „",
+        "“ İqbalnamə „"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_57",
+      "number": 57,
+      "text": "“ Xosrov və Şirin „ poemasında Yaxın Şərqin ilk müsbət qadın obrazı kimdir?",
+      "textHtml": "“ Xosrov və Şirin „ poemasında Yaxın Şərqin ilk müsbət qadın obrazı kimdir?",
+      "images": [],
+      "options": [
+        "Şirin",
+        "Şəkər",
+        "Nüşabə",
+        "Leyli",
+        "Fitnə"
+      ],
+      "optionsHtml": [
+        "Şirin",
+        "Şəkər",
+        "Nüşabə",
+        "Leyli",
+        "Fitnə"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_58",
+      "number": 58,
+      "text": "“Bəhramnamə „ aşağıda verilmiş əsərlərdən hansının ikinci adıdır?",
+      "textHtml": "“Bəhramnamə „ aşağıda verilmiş əsərlərdən hansının ikinci adıdır?",
+      "images": [],
+      "options": [
+        "“ Yeddi gözəl„",
+        "“Sirlər xəzinəsi „",
+        "“ Leyli və Məcnun „",
+        "“ İsgəndərnamə „",
+        "“ Leyli və Məcnun„"
+      ],
+      "optionsHtml": [
+        "“ Yeddi gözəl„",
+        "“Sirlər xəzinəsi „",
+        "“ Leyli və Məcnun „",
+        "“ İsgəndərnamə „",
+        "“ Leyli və Məcnun„"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_59",
+      "number": 59,
+      "text": "Aşağıdakı əsərlərdən hansında “Xeyirlə Şərin nağılı „ verilmişdir?",
+      "textHtml": "Aşağıdakı əsərlərdən hansında “Xeyirlə Şərin nağılı „ verilmişdir?",
+      "images": [],
+      "options": [
+        "“ Yeddi gözəl„",
+        "“Sirlər xəzinəsi „",
+        "“ Leyli və Məcnun „",
+        "“ İsgəndərnamə „",
+        "“ Xosrov və Şirin„"
+      ],
+      "optionsHtml": [
+        "“ Yeddi gözəl„",
+        "“Sirlər xəzinəsi „",
+        "“ Leyli və Məcnun „",
+        "“ İsgəndərnamə „",
+        "“ Xosrov və Şirin„"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_60",
+      "number": 60,
+      "text": "Şair Bəhramı ağıllı bir kənizin vasitəsilə tərbiyələndirir. Sözü gedən kəniz kimdir?",
+      "textHtml": "Şair Bəhramı ağıllı bir kənizin vasitəsilə tərbiyələndirir. Sözü gedən kəniz kimdir?",
+      "images": [],
+      "options": [
+        "Fitnə",
+        "Şirin",
+        "Məhinbanu",
+        "Şəkər",
+        "Afaq"
+      ],
+      "optionsHtml": [
+        "Fitnə",
+        "Şirin",
+        "Məhinbanu",
+        "Şəkər",
+        "Afaq"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_61",
+      "number": 61,
+      "text": "Aşağıdakı obrazlardan hansı “Xosrov və Şirin „ poemasında xalq içərisindən çıxmışdır?",
+      "textHtml": "Aşağıdakı obrazlardan hansı “Xosrov və Şirin „ poemasında xalq içərisindən çıxmışdır?",
+      "images": [],
+      "options": [
+        "Fərhad",
+        "Xosrov",
+        "Şirin",
+        "Məhinbanu",
+        "Nüşabə"
+      ],
+      "optionsHtml": [
+        "Fərhad",
+        "Xosrov",
+        "Şirin",
+        "Məhinbanu",
+        "Nüşabə"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_62",
+      "number": 62,
+      "text": "“ İsgəndərin alimlərlə müxtəlif mövzularda söhbətləri verilir „ fikirləri aşağıdakılardan hansı bəndə aiddir?",
+      "textHtml": "“ İsgəndərin alimlərlə müxtəlif mövzularda söhbətləri verilir „ fikirləri aşağıdakılardan hansı bəndə aiddir?",
+      "images": [],
+      "options": [
+        "“ İqbalnamə „",
+        "“ Şərəfnamə „ C.“Növmnamə „",
+        "“ Cavidannamə „",
+        "“ Ərşnamə „",
+        "Ürəyi oxşayan bir dəstə çiçək,"
+      ],
+      "optionsHtml": [
+        "“ İqbalnamə „",
+        "“ Şərəfnamə „ C.“Növmnamə „",
+        "“ Cavidannamə „",
+        "“ Ərşnamə „",
+        "Ürəyi oxşayan bir dəstə çiçək,"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_63",
+      "number": 63,
+      "text": "Yüz xırman otundan yaxşıdır, gerçək! misraları kimə aiddir?\nŞah İsmayıl Xətai\nMəhəmməd Füzuli",
+      "textHtml": "Yüz xırman otundan yaxşıdır, gerçək! misraları kimə aiddir?<br>Şah İsmayıl Xətai<br>Məhəmməd Füzuli",
+      "images": [],
+      "options": [
+        "Nizami Gəncəvi",
+        "Məmməd Araz",
+        "Nəsrəddin Tusi",
+        "Aşağıda verilmiş ədiblərdən kim Aleksandr"
+      ],
+      "optionsHtml": [
+        "Nizami Gəncəvi",
+        "Məmməd Araz",
+        "Nəsrəddin Tusi",
+        "Aşağıda verilmiş ədiblərdən kim Aleksandr"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_64",
+      "number": 64,
+      "text": "",
+      "textHtml": "",
+      "images": [],
+      "options": [
+        "Səməd Vurğun",
+        "Nəbi Xəzri",
+        "Məhəmməd Füzuli",
+        "Şah İsmayıl Xətai",
+        "Molla Pənah Vaqif"
+      ],
+      "optionsHtml": [
+        "Səməd Vurğun",
+        "Nəbi Xəzri",
+        "Məhəmməd Füzuli",
+        "Şah İsmayıl Xətai",
+        "Molla Pənah Vaqif"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_65",
+      "number": 65,
+      "text": "“ Vaqif „ dramının müəllifi kimdir?",
+      "textHtml": "“ Vaqif „ dramının müəllifi kimdir?",
+      "images": [],
+      "options": [
+        "Səməd Vurğun",
+        "Nəbi Xəzri",
+        "Məhəmməd Füzuli",
+        "Şah İsmayıl Xətai",
+        "Molla Pənah Vaqif"
+      ],
+      "optionsHtml": [
+        "Səməd Vurğun",
+        "Nəbi Xəzri",
+        "Məhəmməd Füzuli",
+        "Şah İsmayıl Xətai",
+        "Molla Pənah Vaqif"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_66",
+      "number": 66,
+      "text": "“ İnsan „ ,“Zəncinin arzuları „ ,“ Muğan „ ,“ Aygün\n„ poemalarının müəllifi hansı ədibdir?",
+      "textHtml": "“ İnsan „ ,“Zəncinin arzuları „ ,“ Muğan „ ,“ Aygün<br>„ poemalarının müəllifi hansı ədibdir?",
+      "images": [],
+      "options": [
+        "Səməd Vurğun",
+        "Nəbi Xəzri",
+        "Məhəmməd Füzuli",
+        "Şah İsmayıl Xətai",
+        "Nəsrəddin Tusi"
+      ],
+      "optionsHtml": [
+        "Səməd Vurğun",
+        "Nəbi Xəzri",
+        "Məhəmməd Füzuli",
+        "Şah İsmayıl Xətai",
+        "Nəsrəddin Tusi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_67",
+      "number": 67,
+      "text": "Çox keçmişəm bu dağlardan, Durna gözlü bulaqlardan!\nEşitmişəm uzaqlardan Sakit axan arazları,\nSınamışam dostu, yarı… Misraları hansı şeirə aiddir?\nBayrağım",
+      "textHtml": "Çox keçmişəm bu dağlardan, Durna gözlü bulaqlardan!<br>Eşitmişəm uzaqlardan Sakit axan arazları,<br>Sınamışam dostu, yarı… Misraları hansı şeirə aiddir?<br>Bayrağım",
+      "images": [],
+      "options": [
+        "Azərbaycan",
+        "Heydərbabaya salam",
+        "Ana dilim",
+        "Vətən",
+        "Azərbaycan ədəbiyyatı tarixində ilk dəfə “"
+      ],
+      "optionsHtml": [
+        "Azərbaycan",
+        "Heydərbabaya salam",
+        "Ana dilim",
+        "Vətən",
+        "Azərbaycan ədəbiyyatı tarixində ilk dəfə “"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_68",
+      "number": 68,
+      "text": "Azərbaycan xalq şairi „ adına kim layiq olmuşdur?",
+      "textHtml": "Azərbaycan xalq şairi „ adına kim layiq olmuşdur?",
+      "images": [],
+      "options": [
+        "Səməd Vurğun",
+        "Nəbi Xəzri",
+        "Hüseyn Cavid",
+        "Əhməd Cavad",
+        "Mikayıl Müşfiq"
+      ],
+      "optionsHtml": [
+        "Səməd Vurğun",
+        "Nəbi Xəzri",
+        "Hüseyn Cavid",
+        "Əhməd Cavad",
+        "Mikayıl Müşfiq"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_69",
+      "number": 69,
+      "text": "cu ildə şairin ilk şeir kitabı olan “ Şairin andı „ işıq üzü görür…..misralarında söhbət hansı ədibdən gedir?",
+      "textHtml": "cu ildə şairin ilk şeir kitabı olan “ Şairin andı „ işıq üzü görür…..misralarında söhbət hansı ədibdən gedir?",
+      "images": [],
+      "options": [
+        "Səməd Vurğun",
+        "Nəbi Xəzri",
+        "Hüseyn Cavid",
+        "Əhməd Cavad",
+        "Mikayıl Müşfiq"
+      ],
+      "optionsHtml": [
+        "Səməd Vurğun",
+        "Nəbi Xəzri",
+        "Hüseyn Cavid",
+        "Əhməd Cavad",
+        "Mikayıl Müşfiq"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_70",
+      "number": 70,
+      "text": "Səməd Vurğun “ Fərhad və Şirin „ mənzum dramını hansı poemanın motivləri əsasında yazır?",
+      "textHtml": "Səməd Vurğun “ Fərhad və Şirin „ mənzum dramını hansı poemanın motivləri əsasında yazır?",
+      "images": [],
+      "options": [
+        "Nizami Gəncəvinin“ Xosrov və Şirin „ poeması əsasında",
+        "Nizami Gəncəvinin“ Leyli və Məcnun „ poeması əsasında",
+        "Arif Ərdəbilinin“ Fərhadnamə „ şeirinin əsasında",
+        "“Abbas və Gülgəz „ dastanının motivləri əsasında",
+        "“Aşıq Qərib „ dastanının motivləri əsasında"
+      ],
+      "optionsHtml": [
+        "Nizami Gəncəvinin“ Xosrov və Şirin „ poeması əsasında",
+        "Nizami Gəncəvinin“ Leyli və Məcnun „ poeması əsasında",
+        "Arif Ərdəbilinin“ Fərhadnamə „ şeirinin əsasında",
+        "“Abbas və Gülgəz „ dastanının motivləri əsasında",
+        "“Aşıq Qərib „ dastanının motivləri əsasında"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_71",
+      "number": 71,
+      "text": "Səməd Vurğun “ Vaqif „ dramını neçənci ildə yazmışdır?",
+      "textHtml": "Səməd Vurğun “ Vaqif „ dramını neçənci ildə yazmışdır?",
+      "images": [],
+      "options": [
+        "1937- ci ildə",
+        "1941 –ci ildə",
+        "1940 –cı ildə",
+        "1939- cu ildə",
+        "1935 – ci ildə"
+      ],
+      "optionsHtml": [
+        "1937- ci ildə",
+        "1941 –ci ildə",
+        "1940 –cı ildə",
+        "1939- cu ildə",
+        "1935 – ci ildə"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_72",
+      "number": 72,
+      "text": "Mən bir uşaq, sən bir ana, Odur ki bağlıyam sana, Hanki səmtə, hanki yana\nHey uçsam da yuvam sənsən,\nElim, günüm, obam sənsən!\nŞeir parçasından verilmiş sətirlər kimə məxsusdur?\nMikayıl Müşfiq\nNəbi Xəzri\nHüseyn Cavid\nƏhməd Cavad",
+      "textHtml": "Mən bir uşaq, sən bir ana, Odur ki bağlıyam sana, Hanki səmtə, hanki yana<br>Hey uçsam da yuvam sənsən,<br>Elim, günüm, obam sənsən!<br>Şeir parçasından verilmiş sətirlər kimə məxsusdur?<br>Mikayıl Müşfiq<br>Nəbi Xəzri<br>Hüseyn Cavid<br>Əhməd Cavad",
+      "images": [],
+      "options": [
+        "Səməd Vurğun",
+        "..... dramanın əsas qəhrəmanı xalqdır. Eldarın dəstəsindəki igidlərdir. Həmin igidlərin cəsurluğu xanı qorxudur. Çünki onu torpaq yox, taxt-tac maraqlandırır."
+      ],
+      "optionsHtml": [
+        "Səməd Vurğun",
+        "..... dramanın əsas qəhrəmanı xalqdır. Eldarın dəstəsindəki igidlərdir. Həmin igidlərin cəsurluğu xanı qorxudur. Çünki onu torpaq yox, taxt-tac maraqlandırır."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_73",
+      "number": 73,
+      "text": "",
+      "textHtml": "",
+      "images": [],
+      "options": [
+        "“Vaqif „",
+        "“Xanlar „",
+        "“ Muğan „",
+        "“ Könül dəftəri „",
+        "“Şairin andı „"
+      ],
+      "optionsHtml": [
+        "“Vaqif „",
+        "“Xanlar „",
+        "“ Muğan „",
+        "“ Könül dəftəri „",
+        "“Şairin andı „"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_74",
+      "number": 74,
+      "text": "Hüseyn Cavidin insan və sülhü sevən Arif obrazı hansı əsərin qəhrəmanıdır?",
+      "textHtml": "Hüseyn Cavidin insan və sülhü sevən Arif obrazı hansı əsərin qəhrəmanıdır?",
+      "images": [],
+      "options": [
+        "“İblis „",
+        "“Peyğəmbər„",
+        "“Xəyyam „",
+        "“Şeyx Sənan„",
+        "“Ana"
+      ],
+      "optionsHtml": [
+        "“İblis „",
+        "“Peyğəmbər„",
+        "“Xəyyam „",
+        "“Şeyx Sənan„",
+        "“Ana"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_75",
+      "number": 75,
+      "text": "Satirik pulisistika məktəbinin banisi , “ Ölülər „ ,“ Anamın kitabı „ ,“Kamança„ əsərlərinin müəllifi kimdir?",
+      "textHtml": "Satirik pulisistika məktəbinin banisi , “ Ölülər „ ,“ Anamın kitabı „ ,“Kamança„ əsərlərinin müəllifi kimdir?",
+      "images": [],
+      "options": [
+        "Cəlil Məmmədquluzadə",
+        "Cəfər Cabbarlı",
+        "Hüseyn Cavid",
+        "Əhməd Cavad",
+        "Nəbi Xəzri"
+      ],
+      "optionsHtml": [
+        "Cəlil Məmmədquluzadə",
+        "Cəfər Cabbarlı",
+        "Hüseyn Cavid",
+        "Əhməd Cavad",
+        "Nəbi Xəzri"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_76",
+      "number": 76,
+      "text": "Ardıcıllığa uyğun olanını seçin; XII əsr, XVI əsr, XIX əsr.",
+      "textHtml": "Ardıcıllığa uyğun olanını seçin; XII əsr, XVI əsr, XIX əsr.",
+      "images": [],
+      "options": [
+        "N. Gəncəvi, Ş.İ.Xətai, M.Ə.Sabir",
+        "N. Gəncəvi, V. Hüqo, İ.Nəsimi,",
+        "İ.Nəsimi , Ş.İ.Xətai, M.Füzuli",
+        "Ş.İ.Xətai, İ.Nəsimi, M.Füzuli",
+        "M.Füzuli, İ.Nəsimi, Ş.İ.Xətai,"
+      ],
+      "optionsHtml": [
+        "N. Gəncəvi, Ş.İ.Xətai, M.Ə.Sabir",
+        "N. Gəncəvi, V. Hüqo, İ.Nəsimi,",
+        "İ.Nəsimi , Ş.İ.Xətai, M.Füzuli",
+        "Ş.İ.Xətai, İ.Nəsimi, M.Füzuli",
+        "M.Füzuli, İ.Nəsimi, Ş.İ.Xətai,"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_77",
+      "number": 77,
+      "text": "Aşağıdakılardan hansının yazılı forması mövcud deyil.",
+      "textHtml": "Aşağıdakılardan hansının yazılı forması mövcud deyil.",
+      "images": [],
+      "options": [
+        "İctimai-məişət natiqliyi",
+        "İctimai-siyasi nitq",
+        "Məhkəmə natiqliyi",
+        "Akademik natiqlik",
+        "Ekran nitqi"
+      ],
+      "optionsHtml": [
+        "İctimai-məişət natiqliyi",
+        "İctimai-siyasi nitq",
+        "Məhkəmə natiqliyi",
+        "Akademik natiqlik",
+        "Ekran nitqi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_78",
+      "number": 78,
+      "text": "Ekran nitqini pozan ünsürlər hansılardır.",
+      "textHtml": "Ekran nitqini pozan ünsürlər hansılardır.",
+      "images": [],
+      "options": [
+        "Söz vurğusunun qüsurla deyilməsi, yerli şivə və adi danışıq dilinə xas olan qüsurlar.",
+        "Ədəbi dildən istifadə",
+        "Ədəbi dilin normalarına riayət etmək",
+        "Orfoepik normalara riayət etmək",
+        "Sözlərin diksiyasının aydın olması"
+      ],
+      "optionsHtml": [
+        "Söz vurğusunun qüsurla deyilməsi, yerli şivə və adi danışıq dilinə xas olan qüsurlar.",
+        "Ədəbi dildən istifadə",
+        "Ədəbi dilin normalarına riayət etmək",
+        "Orfoepik normalara riayət etmək",
+        "Sözlərin diksiyasının aydın olması"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_79",
+      "number": 79,
+      "text": "İctimai-məişət natiqliyinə hansı aiddir.",
+      "textHtml": "İctimai-məişət natiqliyinə hansı aiddir.",
+      "images": [],
+      "options": [
+        "Şəhidin məzarı başında söylənilən vida nitqi",
+        "Müəllimin auditoriyada söylədiyi mühazirə",
+        "Prezidentin radioda ölkənin xarici siyasəti haqqında nitqi",
+        "Kurs işi",
+        "Uşaqlar üçün televiziya proqramları"
+      ],
+      "optionsHtml": [
+        "Şəhidin məzarı başında söylənilən vida nitqi",
+        "Müəllimin auditoriyada söylədiyi mühazirə",
+        "Prezidentin radioda ölkənin xarici siyasəti haqqında nitqi",
+        "Kurs işi",
+        "Uşaqlar üçün televiziya proqramları"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_80",
+      "number": 80,
+      "text": "Yazıda vasitəsiz nitqi fərqləndirmək üçün hansı durğu işarələrindən istifadə olunur.",
+      "textHtml": "Yazıda vasitəsiz nitqi fərqləndirmək üçün hansı durğu işarələrindən istifadə olunur.",
+      "images": [],
+      "options": [
+        "Dırnaq işarəsi və ya tire",
+        "Dırnaq işarəsi və ya defis",
+        "Mötərizə",
+        "Qoşa nöqtə və ya nöqtəli vergül",
+        "Vergül"
+      ],
+      "optionsHtml": [
+        "Dırnaq işarəsi və ya tire",
+        "Dırnaq işarəsi və ya defis",
+        "Mötərizə",
+        "Qoşa nöqtə və ya nöqtəli vergül",
+        "Vergül"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_81",
+      "number": 81,
+      "text": "Qeyri-verbal kommunikasiya vasitələrindən biri deyil.",
+      "textHtml": "Qeyri-verbal kommunikasiya vasitələrindən biri deyil.",
+      "images": [],
+      "options": [
+        "Qəzet, jurnal",
+        "Pantomimika",
+        "Daktil nitq",
+        "Mimika, jest",
+        "İntonasiya"
+      ],
+      "optionsHtml": [
+        "Qəzet, jurnal",
+        "Pantomimika",
+        "Daktil nitq",
+        "Mimika, jest",
+        "İntonasiya"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_82",
+      "number": 82,
+      "text": "Verbal nitqə malik olmaq üçün vacibdir.",
+      "textHtml": "Verbal nitqə malik olmaq üçün vacibdir.",
+      "images": [],
+      "options": [
+        "Qiraətlə məşğul olmaq",
+        "Lal-kar olmaq",
+        "Nitq pozğunluğuna malik olmaq",
+        "Daktil nitqlə fikri ifadə etmək",
+        "Qeyri-verbal kommunikasiya vasitələrindən istifadə etmək"
+      ],
+      "optionsHtml": [
+        "Qiraətlə məşğul olmaq",
+        "Lal-kar olmaq",
+        "Nitq pozğunluğuna malik olmaq",
+        "Daktil nitqlə fikri ifadə etmək",
+        "Qeyri-verbal kommunikasiya vasitələrindən istifadə etmək"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_83",
+      "number": 83,
+      "text": "Bunlardan biri mimikaya daxil deyil.",
+      "textHtml": "Bunlardan biri mimikaya daxil deyil.",
+      "images": [],
+      "options": [
+        "Barmaqla sola işarə etmək",
+        "Göz ağartmaq",
+        "Göz vurmaq",
+        "Üz turşutmaq",
+        "Ağlamaq"
+      ],
+      "optionsHtml": [
+        "Barmaqla sola işarə etmək",
+        "Göz ağartmaq",
+        "Göz vurmaq",
+        "Üz turşutmaq",
+        "Ağlamaq"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_84",
+      "number": 84,
+      "text": "Bunlardan biri qeyri-verbal ünsiyyətə aid deyil.",
+      "textHtml": "Bunlardan biri qeyri-verbal ünsiyyətə aid deyil.",
+      "images": [],
+      "options": [
+        "Məruzə demək",
+        "Səs tonunu yüksəltmək",
+        "Qəsdən pauza etmək",
+        "Mətnə uyğun gəlməyən intonsiyanı seçib danışmaq",
+        "Məqsədli göz yaşı tökmək"
+      ],
+      "optionsHtml": [
+        "Məruzə demək",
+        "Səs tonunu yüksəltmək",
+        "Qəsdən pauza etmək",
+        "Mətnə uyğun gəlməyən intonsiyanı seçib danışmaq",
+        "Məqsədli göz yaşı tökmək"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_85",
+      "number": 85,
+      "text": "Ardıcıllığa uyğun olanı seçin; Nizami, Füzuli, Vurğun.",
+      "textHtml": "Ardıcıllığa uyğun olanı seçin; Nizami, Füzuli, Vurğun.",
+      "images": [],
+      "options": [
+        "Nizamlı, fəzilətli, aşiq",
+        "Nizamlı, səbrli, aşiq",
+        "Nizamlı, səhər küləyi, aşiq",
+        "Nəzakətli, səhər küləyi, fəzilətli",
+        "Səhər küləyi, fəzilətli, aşiq"
+      ],
+      "optionsHtml": [
+        "Nizamlı, fəzilətli, aşiq",
+        "Nizamlı, səbrli, aşiq",
+        "Nizamlı, səhər küləyi, aşiq",
+        "Nəzakətli, səhər küləyi, fəzilətli",
+        "Səhər küləyi, fəzilətli, aşiq"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_86",
+      "number": 86,
+      "text": "Bu sıralardan biri nitqin təmizliyini pozmur.",
+      "textHtml": "Bu sıralardan biri nitqin təmizliyini pozmur.",
+      "images": [],
+      "options": [
+        "Terminlər, alınma sözlər",
+        "Dialekt sözlər, əcnəbi sözlər",
+        "Vulqarizmlər, idiomlar",
+        "Jarqon sözlər, arqo sözlər",
+        "Leksik sinonimlər, tüfeyli sözlər"
+      ],
+      "optionsHtml": [
+        "Terminlər, alınma sözlər",
+        "Dialekt sözlər, əcnəbi sözlər",
+        "Vulqarizmlər, idiomlar",
+        "Jarqon sözlər, arqo sözlər",
+        "Leksik sinonimlər, tüfeyli sözlər"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_87",
+      "number": 87,
+      "text": "İncitək sözlər seç, az danış, az din, Qoy az sözlərinlə dünya bəzənsin.\nAz sözün incitək mənası solmaz,\n. tamamlayın?\nGünəşdir nur verən aləmə yalnız.\nGöydə parlasa da nə qədər ulduz.",
+      "textHtml": "İncitək sözlər seç, az danış, az din, Qoy az sözlərinlə dünya bəzənsin.<br>Az sözün incitək mənası solmaz,<br>. tamamlayın?<br>Günəşdir nur verən aləmə yalnız.<br>Göydə parlasa da nə qədər ulduz.",
+      "images": [],
+      "options": [
+        "Çox sözün kərpictək qiyməti olmaz.",
+        "Suya və torpağa min bəzək vurar.",
+        "Yüz xırman otundan yaxşıdır, gerçək!"
+      ],
+      "optionsHtml": [
+        "Çox sözün kərpictək qiyməti olmaz.",
+        "Suya və torpağa min bəzək vurar.",
+        "Yüz xırman otundan yaxşıdır, gerçək!"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_88",
+      "number": 88,
+      "text": "",
+      "textHtml": "",
+      "images": [],
+      "options": [
+        "Nitqin təmizliyi",
+        "Nitqin yığcamlığı",
+        "Nitqin ifadəliyi",
+        "Nitqin münasibliyi",
+        "Niqtin dəqiqliyi"
+      ],
+      "optionsHtml": [
+        "Nitqin təmizliyi",
+        "Nitqin yığcamlığı",
+        "Nitqin ifadəliyi",
+        "Nitqin münasibliyi",
+        "Niqtin dəqiqliyi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_89",
+      "number": 89,
+      "text": "“Nəsihətnamə” və “Dəhnamə” poemalarının müəllifi kimdir?",
+      "textHtml": "“Nəsihətnamə” və “Dəhnamə” poemalarının müəllifi kimdir?",
+      "images": [],
+      "options": [
+        "Ş.İ.Xətai",
+        "İ.Nəsimi",
+        "M.Füzuli",
+        "N.Gəncəvi",
+        "N.Tusi"
+      ],
+      "optionsHtml": [
+        "Ş.İ.Xətai",
+        "İ.Nəsimi",
+        "M.Füzuli",
+        "N.Gəncəvi",
+        "N.Tusi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_90",
+      "number": 90,
+      "text": "Əşyavi yazı dedikdə nə başa düşürsünüz?",
+      "textHtml": "Əşyavi yazı dedikdə nə başa düşürsünüz?",
+      "images": [],
+      "options": [
+        "Fikrin əşyalarda ifadəsi",
+        "Fikrin sözlə ifadəsi",
+        "Fikrin şəkillərdə ifadəsi",
+        "Fikrin səslərlə ifadəsi",
+        "Yazının bütün növlərinin ifadəsi"
+      ],
+      "optionsHtml": [
+        "Fikrin əşyalarda ifadəsi",
+        "Fikrin sözlə ifadəsi",
+        "Fikrin şəkillərdə ifadəsi",
+        "Fikrin səslərlə ifadəsi",
+        "Yazının bütün növlərinin ifadəsi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_91",
+      "number": 91,
+      "text": "Çörək dükanının divarındakı lövhəyə çəkilmiş sünbül şəkli hansı yazı növünə aiddir?",
+      "textHtml": "Çörək dükanının divarındakı lövhəyə çəkilmiş sünbül şəkli hansı yazı növünə aiddir?",
+      "images": [],
+      "options": [
+        "İdeoqrafik",
+        "Əşyəvi",
+        "Sillabik",
+        "Piktoqrafik",
+        "Fonoqrafik"
+      ],
+      "optionsHtml": [
+        "İdeoqrafik",
+        "Əşyəvi",
+        "Sillabik",
+        "Piktoqrafik",
+        "Fonoqrafik"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_92",
+      "number": 92,
+      "text": "Dil haqqında verilən fikirlərdən biri yalnışdır:\nDil ictimai hadisədir.",
+      "textHtml": "Dil haqqında verilən fikirlərdən biri yalnışdır:<br>Dil ictimai hadisədir.",
+      "images": [],
+      "options": [
+        "Dil irqi və irsi cəhətlərlə bağlıdır.",
+        "Dil ünsiyyət vasitəsidir.",
+        "İnsanın dik yeriməyə başlaması səsli",
+        "ünsiyyətin yaranmasında mühüm amil olmuşdur.",
+        "Dil insana məxsusdur."
+      ],
+      "optionsHtml": [
+        "Dil irqi və irsi cəhətlərlə bağlıdır.",
+        "Dil ünsiyyət vasitəsidir.",
+        "İnsanın dik yeriməyə başlaması səsli",
+        "ünsiyyətin yaranmasında mühüm amil olmuşdur.",
+        "Dil insana məxsusdur."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_93",
+      "number": 93,
+      "text": "Qədim Yunanıstanda natiqlik sənətinin inkişafina güclü təsir göstərən hansı qanunlardır?",
+      "textHtml": "Qədim Yunanıstanda natiqlik sənətinin inkişafina güclü təsir göstərən hansı qanunlardır?",
+      "images": [],
+      "options": [
+        "Solon qanunları",
+        "Dini qanunlar",
+        "Məhkəmə qanunları",
+        "Hüquq qanunları",
+        "Dövlət qanunları"
+      ],
+      "optionsHtml": [
+        "Solon qanunları",
+        "Dini qanunlar",
+        "Məhkəmə qanunları",
+        "Hüquq qanunları",
+        "Dövlət qanunları"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_94",
+      "number": 94,
+      "text": "Qeyri-rəsmi müraciət etiketlərini göstərin.\n1. Vətəndaş\nhakim 2. Qardaş oğlu 3. Cənab nazir 4. Oğlum",
+      "textHtml": "Qeyri-rəsmi müraciət etiketlərini göstərin.<br>1. Vətəndaş<br>hakim 2. Qardaş oğlu 3. Cənab nazir 4. Oğlum",
+      "images": [],
+      "options": [
+        "2,4",
+        "2,3",
+        "1,2",
+        "1,4",
+        "3,4"
+      ],
+      "optionsHtml": [
+        "2,4",
+        "2,3",
+        "1,2",
+        "1,4",
+        "3,4"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_95",
+      "number": 95,
+      "text": "“Ürəyi oxşayan bir dəstə çiçək,\nYüz xırman otundan yaxşıdır, gerçək” misraları kimə aiddir?\nŞah İsmayıl Xətai\nMəhəmməd Füzuli",
+      "textHtml": "“Ürəyi oxşayan bir dəstə çiçək,<br>Yüz xırman otundan yaxşıdır, gerçək” misraları kimə aiddir?<br>Şah İsmayıl Xətai<br>Məhəmməd Füzuli",
+      "images": [],
+      "options": [
+        "Nizami Gəncəvi",
+        "Məmməd Araz",
+        "Nəsrəddin Tusi"
+      ],
+      "optionsHtml": [
+        "Nizami Gəncəvi",
+        "Məmməd Araz",
+        "Nəsrəddin Tusi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_96",
+      "number": 96,
+      "text": "",
+      "textHtml": "",
+      "images": [],
+      "options": [
+        "Orfoqrafik",
+        "Orfoepik",
+        "Leksik",
+        "Qrammatik",
+        "Orfoqrafik və orfoepi"
+      ],
+      "optionsHtml": [
+        "Orfoqrafik",
+        "Orfoepik",
+        "Leksik",
+        "Qrammatik",
+        "Orfoqrafik və orfoepi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_97",
+      "number": 97,
+      "text": "Aşağıdakılardan hansı bənd varvarizm sözlərə aiddir?",
+      "textHtml": "Aşağıdakılardan hansı bənd varvarizm sözlərə aiddir?",
+      "images": [],
+      "options": [
+        "Zajiqalka, genosid, otkrıtka",
+        "Burcutmaq, qatıqlamaq, göyşəmək",
+        "Aktual, məğz, liberal",
+        "Maş, qəlbi, əppək",
+        "Kəbə, təlis, zivə"
+      ],
+      "optionsHtml": [
+        "Zajiqalka, genosid, otkrıtka",
+        "Burcutmaq, qatıqlamaq, göyşəmək",
+        "Aktual, məğz, liberal",
+        "Maş, qəlbi, əppək",
+        "Kəbə, təlis, zivə"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_98",
+      "number": 98,
+      "text": "Hansılar milli mənşəli sözlərdir?",
+      "textHtml": "Hansılar milli mənşəli sözlərdir?",
+      "images": [],
+      "options": [
+        "Ata",
+        "Pəncərə",
+        "Kitab",
+        "Fikir",
+        "Opera"
+      ],
+      "optionsHtml": [
+        "Ata",
+        "Pəncərə",
+        "Kitab",
+        "Fikir",
+        "Opera"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_99",
+      "number": 99,
+      "text": "Hökmdarlardan hansı Azərbaycan türkcəsini dövlət dili elan etmişdir?",
+      "textHtml": "Hökmdarlardan hansı Azərbaycan türkcəsini dövlət dili elan etmişdir?",
+      "images": [],
+      "options": [
+        "Şah İsmayıl Xətai",
+        "Atabəy Məhəmməd",
+        "Uzun Həsən",
+        "Şirvanşir Axsitan",
+        "I Şah Abbas"
+      ],
+      "optionsHtml": [
+        "Şah İsmayıl Xətai",
+        "Atabəy Məhəmməd",
+        "Uzun Həsən",
+        "Şirvanşir Axsitan",
+        "I Şah Abbas"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_100",
+      "number": 100,
+      "text": "Bizim eradan əvvəl natiqlik bir elm kimi harada meydana gəlmişdir?",
+      "textHtml": "Bizim eradan əvvəl natiqlik bir elm kimi harada meydana gəlmişdir?",
+      "images": [],
+      "options": [
+        "Yunanıstanda",
+        "Hindistanda",
+        "Babilistanda",
+        "Misirdə",
+        "Çində"
+      ],
+      "optionsHtml": [
+        "Yunanıstanda",
+        "Hindistanda",
+        "Babilistanda",
+        "Misirdə",
+        "Çində"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_101",
+      "number": 101,
+      "text": "Romada ritorika elmi hansı ölkənin təsiri ilə formalaşmışdır?",
+      "textHtml": "Romada ritorika elmi hansı ölkənin təsiri ilə formalaşmışdır?",
+      "images": [],
+      "options": [
+        "Yunanıstandan",
+        "Sicilyadan",
+        "Vizantiyadan",
+        "Fransadan",
+        "İspaniyadan"
+      ],
+      "optionsHtml": [
+        "Yunanıstandan",
+        "Sicilyadan",
+        "Vizantiyadan",
+        "Fransadan",
+        "İspaniyadan"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_102",
+      "number": 102,
+      "text": "“Ordan-burdan” başlığı altında “Həqiqət”, “İrşad”, “Tərəqqi” qəzetlərində “Ü”, “Filankəs”,\n“Behmankəs” ləqəbləri ilə çıxış edən ədib kimdir?",
+      "textHtml": "“Ordan-burdan” başlığı altında “Həqiqət”, “İrşad”, “Tərəqqi” qəzetlərində “Ü”, “Filankəs”,<br>“Behmankəs” ləqəbləri ilə çıxış edən ədib kimdir?",
+      "images": [],
+      "options": [
+        "Üzeyir Hacıbəyov",
+        "Hüseyn Cavid",
+        "Səməd Vurğun",
+        "Mirzə Ələkbər Sabir",
+        "Əhməd Cavad"
+      ],
+      "optionsHtml": [
+        "Üzeyir Hacıbəyov",
+        "Hüseyn Cavid",
+        "Səməd Vurğun",
+        "Mirzə Ələkbər Sabir",
+        "Əhməd Cavad"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_103",
+      "number": 103,
+      "text": "Üzeyir Hacıbəyov “Arşın mal alan” musiqili komediyasını neçənci ildə yazmışdır?",
+      "textHtml": "Üzeyir Hacıbəyov “Arşın mal alan” musiqili komediyasını neçənci ildə yazmışdır?",
+      "images": [],
+      "options": [
+        "1913",
+        "1910",
+        "1909",
+        "1907",
+        "1937"
+      ],
+      "optionsHtml": [
+        "1913",
+        "1910",
+        "1909",
+        "1907",
+        "1937"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_104",
+      "number": 104,
+      "text": "“Sənsiz”, “Sevgili canan” romanslarının müəllifi kimdir?",
+      "textHtml": "“Sənsiz”, “Sevgili canan” romanslarının müəllifi kimdir?",
+      "images": [],
+      "options": [
+        "Üzeyir Hacıbəyov",
+        "Nizami Gəncəvi",
+        "Səməd Vurğun",
+        "Mikayıl Müşfiq",
+        "Hüseyn Cavid"
+      ],
+      "optionsHtml": [
+        "Üzeyir Hacıbəyov",
+        "Nizami Gəncəvi",
+        "Səməd Vurğun",
+        "Mikayıl Müşfiq",
+        "Hüseyn Cavid"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_105",
+      "number": 105,
+      "text": "Hüseyn Cavid harada Şərq ədəbiyyatını öyrənməyə çalışmışdır?",
+      "textHtml": "Hüseyn Cavid harada Şərq ədəbiyyatını öyrənməyə çalışmışdır?",
+      "images": [],
+      "options": [
+        "Təbrizdə, İstanbulda",
+        "Naxçıvanda, İstanbulda",
+        "Bakıda, Ankarada",
+        "Təbrizdə, Bakıda",
+        "Şamaxıda,İstanbulda"
+      ],
+      "optionsHtml": [
+        "Təbrizdə, İstanbulda",
+        "Naxçıvanda, İstanbulda",
+        "Bakıda, Ankarada",
+        "Təbrizdə, Bakıda",
+        "Şamaxıda,İstanbulda"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_106",
+      "number": 106,
+      "text": "“Xuraman-xuraman”qoşması, “Hər yer səfalı, nəşəli”qəzəlinin müəllifi kimdir?",
+      "textHtml": "“Xuraman-xuraman”qoşması, “Hər yer səfalı, nəşəli”qəzəlinin müəllifi kimdir?",
+      "images": [],
+      "options": [
+        "Hüseyn Cavid",
+        "Nizami Gəncəvi",
+        "Səməd Vurğun",
+        "Mikayıl Müşfiq",
+        "Mirzə Ələkbər Sabir"
+      ],
+      "optionsHtml": [
+        "Hüseyn Cavid",
+        "Nizami Gəncəvi",
+        "Səməd Vurğun",
+        "Mikayıl Müşfiq",
+        "Mirzə Ələkbər Sabir"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_107",
+      "number": 107,
+      "text": "Hüseyn Cavidin əsərlərindən biri deyil.",
+      "textHtml": "Hüseyn Cavidin əsərlərindən biri deyil.",
+      "images": [],
+      "options": [
+        "“Ana”, “Qaya”, “Çoban”",
+        "“Şeyx Sənan”, “İblis”, “Peyğəmbər”",
+        "“Knyaz”, “Xəyyam”, “Azər”",
+        "“Səyavuş”, “Topal Teymur”, ”İblis”",
+        "“Vərəmli qız”, “Kiçik sərsəri”, “Öksüz Ənvər”"
+      ],
+      "optionsHtml": [
+        "“Ana”, “Qaya”, “Çoban”",
+        "“Şeyx Sənan”, “İblis”, “Peyğəmbər”",
+        "“Knyaz”, “Xəyyam”, “Azər”",
+        "“Səyavuş”, “Topal Teymur”, ”İblis”",
+        "“Vərəmli qız”, “Kiçik sərsəri”, “Öksüz Ənvər”"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_108",
+      "number": 108,
+      "text": "Hansı “Şərqin Şekspiri” adlandırılır?",
+      "textHtml": "Hansı “Şərqin Şekspiri” adlandırılır?",
+      "images": [],
+      "options": [
+        "Hüseyn Cavid",
+        "Səməd Vurğun",
+        "Mikayıl Müşfiq",
+        "Əhməd Cavad",
+        "Molla Pənah Vaqif"
+      ],
+      "optionsHtml": [
+        "Hüseyn Cavid",
+        "Səməd Vurğun",
+        "Mikayıl Müşfiq",
+        "Əhməd Cavad",
+        "Molla Pənah Vaqif"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_109",
+      "number": 109,
+      "text": "Repressiya dövrünün şairləri kimlərdir?",
+      "textHtml": "Repressiya dövrünün şairləri kimlərdir?",
+      "images": [],
+      "options": [
+        "Hüseyn Cavid, Mikayıl Müşfiq",
+        "Hüseyn Cavid, Səməd Vurğun",
+        "Üzeyir Hacıbəyov, Əhməd Cavad",
+        "Əhməd Cavad, Nəsrəddin Tusi",
+        "Cəlil Məmmədquluzadə, Ömər Faiq Nemanzadə"
+      ],
+      "optionsHtml": [
+        "Hüseyn Cavid, Mikayıl Müşfiq",
+        "Hüseyn Cavid, Səməd Vurğun",
+        "Üzeyir Hacıbəyov, Əhməd Cavad",
+        "Əhməd Cavad, Nəsrəddin Tusi",
+        "Cəlil Məmmədquluzadə, Ömər Faiq Nemanzadə"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_110",
+      "number": 110,
+      "text": "İblis nədir?\n-Cümlə xəyanətlərə bais...\nYa hər kəsə xain olan insan nədir?\n-İblis...\nŞeirin müəllifi kimdir?",
+      "textHtml": "İblis nədir?<br>-Cümlə xəyanətlərə bais...<br>Ya hər kəsə xain olan insan nədir?<br>-İblis...<br>Şeirin müəllifi kimdir?",
+      "images": [],
+      "options": [
+        "Hüseyn Cavid",
+        "Nəbi Xəzri",
+        "Mikayıl Müşfiq",
+        "Əhməd Cavad",
+        "Xəlil Rza Ulutürk"
+      ],
+      "optionsHtml": [
+        "Hüseyn Cavid",
+        "Nəbi Xəzri",
+        "Mikayıl Müşfiq",
+        "Əhməd Cavad",
+        "Xəlil Rza Ulutürk"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_111",
+      "number": 111,
+      "text": "Xəlqə ağızın sirrini hərdəm qılır izhar söz,\nBu nə sirdir kim, olur hər ləhzə yoxdan var söz.\nVerilmiş sətirlər bəndlərdən hansına aiddir?\n“Məni candan usandırdı” qəzəli",
+      "textHtml": "Xəlqə ağızın sirrini hərdəm qılır izhar söz,<br>Bu nə sirdir kim, olur hər ləhzə yoxdan var söz.<br>Verilmiş sətirlər bəndlərdən hansına aiddir?<br>“Məni candan usandırdı” qəzəli",
+      "images": [],
+      "options": [
+        "“Söz”qəzəli",
+        "“Ağrımaz” qəzəli",
+        "“Sığmazam” qəzəli",
+        "“Sevgili canan” qəzəli"
+      ],
+      "optionsHtml": [
+        "“Söz”qəzəli",
+        "“Ağrımaz” qəzəli",
+        "“Sığmazam” qəzəli",
+        "“Sevgili canan” qəzəli"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_112",
+      "number": 112,
+      "text": "",
+      "textHtml": "",
+      "images": [],
+      "options": [
+        "1537",
+        "1539",
+        "1535",
+        "1530",
+        "1523"
+      ],
+      "optionsHtml": [
+        "1537",
+        "1539",
+        "1535",
+        "1530",
+        "1523"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_113",
+      "number": 113,
+      "text": "Bəndlərdən biri Məhəmməd Füzuli yaradıcılığına aid deyil.",
+      "textHtml": "Bəndlərdən biri Məhəmməd Füzuli yaradıcılığına aid deyil.",
+      "images": [],
+      "options": [
+        "“Sığmazam”, “Növmnamə”",
+        "“Leyli və Məcnun”, “Söz”",
+        "“Səhhət və Mərəz”, “Söz”",
+        "“Hədiqət üs-süəda”, “Mətləül-etiqad”",
+        "“Hədisi-ərbəin”, “Səhhət və Mərəz”"
+      ],
+      "optionsHtml": [
+        "“Sığmazam”, “Növmnamə”",
+        "“Leyli və Məcnun”, “Söz”",
+        "“Səhhət və Mərəz”, “Söz”",
+        "“Hədiqət üs-süəda”, “Mətləül-etiqad”",
+        "“Hədisi-ərbəin”, “Səhhət və Mərəz”"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_114",
+      "number": 114,
+      "text": "Biri Məhəmməd Füzulinin alleqorik əsəridir.",
+      "textHtml": "Biri Məhəmməd Füzulinin alleqorik əsəridir.",
+      "images": [],
+      "options": [
+        "“Söhbət ül-əsmər”",
+        "“Leyli və Məcnun”",
+        "“Şikayətnamə”",
+        "“Hədisi-ərbəin”",
+        "“Mətlə ül-etiqad”"
+      ],
+      "optionsHtml": [
+        "“Söhbət ül-əsmər”",
+        "“Leyli və Məcnun”",
+        "“Şikayətnamə”",
+        "“Hədisi-ərbəin”",
+        "“Mətlə ül-etiqad”"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_115",
+      "number": 115,
+      "text": "Ədəbi dilin xüsusiyyətlərinə aiddir:",
+      "textHtml": "Ədəbi dilin xüsusiyyətlərinə aiddir:",
+      "images": [],
+      "options": [
+        "Bu dil cəmiyyətin mədəni tələbatı əsasında formalaşır.",
+        "Cəmiyyətin mədəni tələbatını ödəmir.",
+        "Yazılı forması yoxdur.",
+        "Milli dil vasitələri hamı üçün eyni deyil.",
+        "Normalara tabe deyil."
+      ],
+      "optionsHtml": [
+        "Bu dil cəmiyyətin mədəni tələbatı əsasında formalaşır.",
+        "Cəmiyyətin mədəni tələbatını ödəmir.",
+        "Yazılı forması yoxdur.",
+        "Milli dil vasitələri hamı üçün eyni deyil.",
+        "Normalara tabe deyil."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_116",
+      "number": 116,
+      "text": "Bəndlərdən biri ədəbi dilin xüsusiyyətlərinə aid deyil:",
+      "textHtml": "Bəndlərdən biri ədəbi dilin xüsusiyyətlərinə aid deyil:",
+      "images": [],
+      "options": [
+        "Dil normalarına tabe deyil.",
+        "Mədəni və tarixi hadisədir.",
+        "Yazılı və şifahi forması mövcuddur.",
+        "Ümumxalq dili əsasında formalaşır.",
+        "Milli dil vasitələri hamı üçün eynidir."
+      ],
+      "optionsHtml": [
+        "Dil normalarına tabe deyil.",
+        "Mədəni və tarixi hadisədir.",
+        "Yazılı və şifahi forması mövcuddur.",
+        "Ümumxalq dili əsasında formalaşır.",
+        "Milli dil vasitələri hamı üçün eynidir."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_117",
+      "number": 117,
+      "text": "Danışıq dilinin xüsusiyyətlərinə aiddir:",
+      "textHtml": "Danışıq dilinin xüsusiyyətlərinə aiddir:",
+      "images": [],
+      "options": [
+        "Mühafizəçi dildir.Arxaikləşmiş ünsürləri dildə saxlaya bilir.",
+        "Ədəbi dilin mədəni tələblərini ödəyir.",
+        "Dil normalarına tabedir.",
+        "İctimai müəssisə və idarələrdə, nəşriyyatda və mətbuatda istifadə olunur.",
+        "Yazılı forması mövcuddur."
+      ],
+      "optionsHtml": [
+        "Mühafizəçi dildir.Arxaikləşmiş ünsürləri dildə saxlaya bilir.",
+        "Ədəbi dilin mədəni tələblərini ödəyir.",
+        "Dil normalarına tabedir.",
+        "İctimai müəssisə və idarələrdə, nəşriyyatda və mətbuatda istifadə olunur.",
+        "Yazılı forması mövcuddur."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_118",
+      "number": 118,
+      "text": "Aşağıdakılardan hansı danışıq dilinin xüsusiyyətlərinə aid deyil?",
+      "textHtml": "Aşağıdakılardan hansı danışıq dilinin xüsusiyyətlərinə aid deyil?",
+      "images": [],
+      "options": [
+        "Nəşriyyatda və mətbuatda, kino və teatrlarda istifadə olunur.",
+        "Yazı ənənələri ilə bağlı deyil.",
+        "Dilin normalarına tabe deyil.",
+        "Mühafizəçi dildir.",
+        "Normalara tabe deyil."
+      ],
+      "optionsHtml": [
+        "Nəşriyyatda və mətbuatda, kino və teatrlarda istifadə olunur.",
+        "Yazı ənənələri ilə bağlı deyil.",
+        "Dilin normalarına tabe deyil.",
+        "Mühafizəçi dildir.",
+        "Normalara tabe deyil."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_119",
+      "number": 119,
+      "text": "Danışıq dili necə adlanır?",
+      "textHtml": "Danışıq dili necə adlanır?",
+      "images": [],
+      "options": [
+        "Qeyri-ədəbi dil",
+        "Normativ dil",
+        "Ədəbi -mədəni dil",
+        "Ədəbi dil",
+        "Ədəbi –normativ dil"
+      ],
+      "optionsHtml": [
+        "Qeyri-ədəbi dil",
+        "Normativ dil",
+        "Ədəbi -mədəni dil",
+        "Ədəbi dil",
+        "Ədəbi –normativ dil"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_120",
+      "number": 120,
+      "text": "Ədəbi dilə aid olmayan ünsiyyət formalarının cəmi necə adlanır ?",
+      "textHtml": "Ədəbi dilə aid olmayan ünsiyyət formalarının cəmi necə adlanır ?",
+      "images": [],
+      "options": [
+        "Danışıq dili",
+        "Ədəbi dil",
+        "Normativ dil",
+        "Ədəbi –mədəni dil",
+        "Ədəbi normativ dil"
+      ],
+      "optionsHtml": [
+        "Danışıq dili",
+        "Ədəbi dil",
+        "Normativ dil",
+        "Ədəbi –mədəni dil",
+        "Ədəbi normativ dil"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_121",
+      "number": 121,
+      "text": "Biri işçi haqqında müdir tərəfindən yazılan sənəddir.",
+      "textHtml": "Biri işçi haqqında müdir tərəfindən yazılan sənəddir.",
+      "images": [],
+      "options": [
+        "Xasiyyətnamə",
+        "Ərizə",
+        "Arayış",
+        "Təliqə",
+        "Müqavilə"
+      ],
+      "optionsHtml": [
+        "Xasiyyətnamə",
+        "Ərizə",
+        "Arayış",
+        "Təliqə",
+        "Müqavilə"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_122",
+      "number": 122,
+      "text": "-Qloballaşma şəraitində Azərbaycan dili və ona göstərilən dövlət qayğısı ilə bağlı məlumatlara\nyiyələnmək;\n-“Azərbaycan dilində işgüzar və akademik\nkommunikasiya” fənninin məqsəd və vəzifələrini bilmək;\n-Kommunikasiyanın forma və funksiyaları,\nkommunikasiya səviyyələri barədə biliklərə sahib çıxmaq;\nSadalanan keyfiyyətlər hansı bəndə uyğundur?\nFənnin öyrənilməsi nəticəsində tələbələr bacarmalıdırlar",
+      "textHtml": "-Qloballaşma şəraitində Azərbaycan dili və ona göstərilən dövlət qayğısı ilə bağlı məlumatlara<br>yiyələnmək;<br>-“Azərbaycan dilində işgüzar və akademik<br>kommunikasiya” fənninin məqsəd və vəzifələrini bilmək;<br>-Kommunikasiyanın forma və funksiyaları,<br>kommunikasiya səviyyələri barədə biliklərə sahib çıxmaq;<br>Sadalanan keyfiyyətlər hansı bəndə uyğundur?<br>Fənnin öyrənilməsi nəticəsində tələbələr bacarmalıdırlar",
+      "images": [],
+      "options": [
+        "Fənnin öyrənilməsi nəticəsində tələbələr bilməlidirlər",
+        "Fənnin öyrənilməsi nəticəsində tələbələr mənimsəməlidirlər",
+        "Fənnin öyrənilməsi nəticəsində tələbələr öyrənməlidirlər",
+        "Heç biri",
+        "-Peşəkar fəaliyyətini planlaşdırmaq və təşkil etmək, gələcək təhsilini və mövcud bacarıqlarını təkmilləşdirmək, vaxtı idarəetmək və tapşırıqları vaxtında tamamlamaq;"
+      ],
+      "optionsHtml": [
+        "Fənnin öyrənilməsi nəticəsində tələbələr bilməlidirlər",
+        "Fənnin öyrənilməsi nəticəsində tələbələr mənimsəməlidirlər",
+        "Fənnin öyrənilməsi nəticəsində tələbələr öyrənməlidirlər",
+        "Heç biri",
+        "-Peşəkar fəaliyyətini planlaşdırmaq və təşkil etmək, gələcək təhsilini və mövcud bacarıqlarını təkmilləşdirmək, vaxtı idarəetmək və tapşırıqları vaxtında tamamlamaq;"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_123",
+      "number": 123,
+      "text": "-Bilik və bacarıqlarını inkişaf etdirmək məqsədilə vəziyyəti və özünü yenidən qiymətləndirmək və özünü tənqid bacarığı;\n-Azərbaycan dilində ixtisas üzrə yazılı və şifahi təqdimatlar hazırlamağı bacarmaq;\n-Beynəlxalq arenada işləmək qabiliyyəti;\n-Mədəniyyətlərarası dialoqa hazır olmaq; Sadalanan keyfiyyətlər hansı bəndə uyğundur?",
+      "textHtml": "-Bilik və bacarıqlarını inkişaf etdirmək məqsədilə vəziyyəti və özünü yenidən qiymətləndirmək və özünü tənqid bacarığı;<br>-Azərbaycan dilində ixtisas üzrə yazılı və şifahi təqdimatlar hazırlamağı bacarmaq;<br>-Beynəlxalq arenada işləmək qabiliyyəti;<br>-Mədəniyyətlərarası dialoqa hazır olmaq; Sadalanan keyfiyyətlər hansı bəndə uyğundur?",
+      "images": [],
+      "options": [
+        "Fənnin öyrənilməsi nəticəsində tələbələr bacarmalıdırlar",
+        "Fənnin öyrənilməsi nəticəsində tələbələr bilməlidirlər",
+        "Fənnin öyrənilməsi nəticəsində tələbələr mənimsəməlidirlər",
+        "Fənnin öyrənilməsi nəticəsində tələbələr öyrənməlidirlər",
+        "Heç biri"
+      ],
+      "optionsHtml": [
+        "Fənnin öyrənilməsi nəticəsində tələbələr bacarmalıdırlar",
+        "Fənnin öyrənilməsi nəticəsində tələbələr bilməlidirlər",
+        "Fənnin öyrənilməsi nəticəsində tələbələr mənimsəməlidirlər",
+        "Fənnin öyrənilməsi nəticəsində tələbələr öyrənməlidirlər",
+        "Heç biri"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_124",
+      "number": 124,
+      "text": "-Akademik kommunikasiya prosesində köməkçi nitq hissələrinin rolunun nədən ibarət olduğunu mənimsəmək;\n-Şifahi və yazılı kommunikasiyalar, habelə nitqə verilən tələblər: nitqin dügünlüyü, dəqiqliyi, aydınlığı, səlisliyi, təmizliyi, yığcamlığı, sadəliyi, zənginliyi, rabitəliliyi və digər önəmli məsələlərin rolunu müasir tələblər səviyyəsində öyrənmək;\n- Ədəbi dil və kommunikativlik, kommunikativliyin növləri, kommunikativlikdə rabitə və kommunikativ strategiya və yaradıcılıq texnologiyalarını mənimsəmək;\n-Dinləmə mədəniyyəti və dinləmənin\nkommunikasiya növü kimi mahiyyətini öyrənmək; Sadalanan keyfiyyətlər hansı bəndə uyğundur?\nFənnin öyrənilməsi nəticəsində tələbələr mənimsəməlidirlər\nFənnin öyrənilməsi nəticəsində tələbələr bacarmalıdırlar",
+      "textHtml": "-Akademik kommunikasiya prosesində köməkçi nitq hissələrinin rolunun nədən ibarət olduğunu mənimsəmək;<br>-Şifahi və yazılı kommunikasiyalar, habelə nitqə verilən tələblər: nitqin dügünlüyü, dəqiqliyi, aydınlığı, səlisliyi, təmizliyi, yığcamlığı, sadəliyi, zənginliyi, rabitəliliyi və digər önəmli məsələlərin rolunu müasir tələblər səviyyəsində öyrənmək;<br>- Ədəbi dil və kommunikativlik, kommunikativliyin növləri, kommunikativlikdə rabitə və kommunikativ strategiya və yaradıcılıq texnologiyalarını mənimsəmək;<br>-Dinləmə mədəniyyəti və dinləmənin<br>kommunikasiya növü kimi mahiyyətini öyrənmək; Sadalanan keyfiyyətlər hansı bəndə uyğundur?<br>Fənnin öyrənilməsi nəticəsində tələbələr mənimsəməlidirlər<br>Fənnin öyrənilməsi nəticəsində tələbələr bacarmalıdırlar",
+      "images": [],
+      "options": [
+        "Fənnin öyrənilməsi nəticəsində tələbələr bilməlidirlər",
+        "Fənnin öyrənilməsi nəticəsində tələbələr öyrənməlidirlər",
+        "Heç biri"
+      ],
+      "optionsHtml": [
+        "Fənnin öyrənilməsi nəticəsində tələbələr bilməlidirlər",
+        "Fənnin öyrənilməsi nəticəsində tələbələr öyrənməlidirlər",
+        "Heç biri"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_125",
+      "number": 125,
+      "text": "",
+      "textHtml": "",
+      "images": [],
+      "options": [
+        "Dil və nitq bir-biri ilə bağlı deyil",
+        "Nitq dəyişkəndir",
+        "Nitq ictimai hadisə deyil, fərdidir",
+        "Dil ictimai hadisədir",
+        "Nitq fərdi- psixoloji hadisədir."
+      ],
+      "optionsHtml": [
+        "Dil və nitq bir-biri ilə bağlı deyil",
+        "Nitq dəyişkəndir",
+        "Nitq ictimai hadisə deyil, fərdidir",
+        "Dil ictimai hadisədir",
+        "Nitq fərdi- psixoloji hadisədir."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_126",
+      "number": 126,
+      "text": "Sədinin “Gülüstan’’ əsərini rus dilinə ilk tərcümə edən hansı mütəfəkkir olmuşdur?",
+      "textHtml": "Sədinin “Gülüstan’’ əsərini rus dilinə ilk tərcümə edən hansı mütəfəkkir olmuşdur?",
+      "images": [],
+      "options": [
+        "Mirzə Kazımbəy",
+        "Mirzə Fətəli Axundzadə",
+        "Cəlil Məmmədquluzadə",
+        "Səməd Vurğun",
+        "Mirzə Ələkbər Sabir"
+      ],
+      "optionsHtml": [
+        "Mirzə Kazımbəy",
+        "Mirzə Fətəli Axundzadə",
+        "Cəlil Məmmədquluzadə",
+        "Səməd Vurğun",
+        "Mirzə Ələkbər Sabir"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_127",
+      "number": 127,
+      "text": "“Zəncir çeynəmək” frazeoloji birləşmənin qarşılığı hansıdır?",
+      "textHtml": "“Zəncir çeynəmək” frazeoloji birləşmənin qarşılığı hansıdır?",
+      "images": [],
+      "options": [
+        "Məhv etmək Yorulmaq A) Əsəbiləşmək",
+        "İşləmək",
+        "Susmamaq",
+        "Rəsmi-işgüzar üslubda rəsmi sənədlərə aşağıdakılardan hansılar aiddir?",
+        "1.Qanunlar 2. Protokol 3. Akt 4. Sərəncamlar"
+      ],
+      "optionsHtml": [
+        "Məhv etmək Yorulmaq A) Əsəbiləşmək",
+        "İşləmək",
+        "Susmamaq",
+        "Rəsmi-işgüzar üslubda rəsmi sənədlərə aşağıdakılardan hansılar aiddir?",
+        "1.Qanunlar 2. Protokol 3. Akt 4. Sərəncamlar"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_128",
+      "number": 128,
+      "text": "Əmrlər 6. İzahat",
+      "textHtml": "Əmrlər 6. İzahat",
+      "images": [],
+      "options": [
+        "1,4,5",
+        "2,5,6",
+        "1,3,5",
+        "3,4,5",
+        "2,4,6"
+      ],
+      "optionsHtml": [
+        "1,4,5",
+        "2,5,6",
+        "1,3,5",
+        "3,4,5",
+        "2,4,6"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_129",
+      "number": 129,
+      "text": "Molla Nəsrəddin jurnalı neçənci ildə fəaliyyətə başlamışdır?",
+      "textHtml": "Molla Nəsrəddin jurnalı neçənci ildə fəaliyyətə başlamışdır?",
+      "images": [],
+      "options": [
+        "1906",
+        "1907",
+        "1910",
+        "1911",
+        "1916"
+      ],
+      "optionsHtml": [
+        "1906",
+        "1907",
+        "1910",
+        "1911",
+        "1916"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_130",
+      "number": 130,
+      "text": "Aşağıdakı üslublardan hansında yarımçıq cümlələr və sözlər, nitq etiketləri, dialoji nitq, mimika və jest daha çox özünü göstərir?",
+      "textHtml": "Aşağıdakı üslublardan hansında yarımçıq cümlələr və sözlər, nitq etiketləri, dialoji nitq, mimika və jest daha çox özünü göstərir?",
+      "images": [],
+      "options": [
+        "Məişət üslubu",
+        "Bədii üslub",
+        "Publisistik üslub",
+        "Elmi üslub",
+        "Rəsmi-işgüzar üslub"
+      ],
+      "optionsHtml": [
+        "Məişət üslubu",
+        "Bədii üslub",
+        "Publisistik üslub",
+        "Elmi üslub",
+        "Rəsmi-işgüzar üslub"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_131",
+      "number": 131,
+      "text": "Cəlil Məmmədquluzadə 1920-ci ildə hansı pyeslərini qələmə almışdır?",
+      "textHtml": "Cəlil Məmmədquluzadə 1920-ci ildə hansı pyeslərini qələmə almışdır?",
+      "images": [],
+      "options": [
+        "“Anamın kitabı” və “Kamança”",
+        "“Ölülər” və “Kişmiş oyunu”",
+        "“Anamın kitabı” və “Çay dəstgahı”",
+        "“Kamança” və “Kişmiş oyunu”",
+        "“Çay dəstgahı” və “Ölülər”"
+      ],
+      "optionsHtml": [
+        "“Anamın kitabı” və “Kamança”",
+        "“Ölülər” və “Kişmiş oyunu”",
+        "“Anamın kitabı” və “Çay dəstgahı”",
+        "“Kamança” və “Kişmiş oyunu”",
+        "“Çay dəstgahı” və “Ölülər”"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_132",
+      "number": 132,
+      "text": "Hansı üslub nümunəsi “Əkinçi” qəzeti ilə\nfəaliyyətə başlayıb və bu üsluba elmi-kütləvi üslub da deyilir?",
+      "textHtml": "Hansı üslub nümunəsi “Əkinçi” qəzeti ilə<br>fəaliyyətə başlayıb və bu üsluba elmi-kütləvi üslub da deyilir?",
+      "images": [],
+      "options": [
+        "Publisistik üslub",
+        "Elmi üslub",
+        "Rəsmi-işgüzar üslub",
+        "Bədii üslub",
+        "Məişət üslubu"
+      ],
+      "optionsHtml": [
+        "Publisistik üslub",
+        "Elmi üslub",
+        "Rəsmi-işgüzar üslub",
+        "Bədii üslub",
+        "Məişət üslubu"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_133",
+      "number": 133,
+      "text": "Hansı üslub nümunəsinə elmi-kütləvi üslub da deyilir?",
+      "textHtml": "Hansı üslub nümunəsinə elmi-kütləvi üslub da deyilir?",
+      "images": [],
+      "options": [
+        "Publisistik üslub",
+        "Elmi üslub",
+        "Bədii üslub",
+        "Rəsmi-işgüzar üslub",
+        "Məişət üslubu"
+      ],
+      "optionsHtml": [
+        "Publisistik üslub",
+        "Elmi üslub",
+        "Bədii üslub",
+        "Rəsmi-işgüzar üslub",
+        "Məişət üslubu"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_134",
+      "number": 134,
+      "text": "Rəsmi-işgüzar üslubda işgüzar sənədlərə aşağıdakılardan hansılar aiddir?\n1.Ərizə 2. Qərarlar 3. Arayış 4.İzahat\nSərəncamlar 6. Fərmanlar",
+      "textHtml": "Rəsmi-işgüzar üslubda işgüzar sənədlərə aşağıdakılardan hansılar aiddir?<br>1.Ərizə 2. Qərarlar 3. Arayış 4.İzahat<br>Sərəncamlar 6. Fərmanlar",
+      "images": [],
+      "options": [
+        "1,3,4",
+        "2,3,5",
+        "1,4,6",
+        "3,5,6",
+        "2,4,5"
+      ],
+      "optionsHtml": [
+        "1,3,4",
+        "2,3,5",
+        "1,4,6",
+        "3,5,6",
+        "2,4,5"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_135",
+      "number": 135,
+      "text": "Aşağıdakılardan hansı Mirzə Kazımbəyin elmi monoqrafiyasıdır və “Demidov” mükafatına layiq görülmüşdür?",
+      "textHtml": "Aşağıdakılardan hansı Mirzə Kazımbəyin elmi monoqrafiyasıdır və “Demidov” mükafatına layiq görülmüşdür?",
+      "images": [],
+      "options": [
+        "Türk –tatar dillərinin qrammatikası",
+        "İslam tarixi",
+        "Bab və babillər",
+        "Müridizm və Şamil",
+        "Dərbəndnamə"
+      ],
+      "optionsHtml": [
+        "Türk –tatar dillərinin qrammatikası",
+        "İslam tarixi",
+        "Bab və babillər",
+        "Müridizm və Şamil",
+        "Dərbəndnamə"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_136",
+      "number": 136,
+      "text": "Mirzə Kazımbəy hansı əsərini ingilis dilinə tərcümə etmiş və nəşr etdirmişdir?",
+      "textHtml": "Mirzə Kazımbəy hansı əsərini ingilis dilinə tərcümə etmiş və nəşr etdirmişdir?",
+      "images": [],
+      "options": [
+        "Dərbəndnamə",
+        "Uyğurlar",
+        "Əssəb əs-Səyyar",
+        "Gülüstan",
+        "Qurani-Kərimdə ahənglik"
+      ],
+      "optionsHtml": [
+        "Dərbəndnamə",
+        "Uyğurlar",
+        "Əssəb əs-Səyyar",
+        "Gülüstan",
+        "Qurani-Kərimdə ahənglik"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_137",
+      "number": 137,
+      "text": "Terminoloji funksiya hansı üslubun əsas əlamətidir?",
+      "textHtml": "Terminoloji funksiya hansı üslubun əsas əlamətidir?",
+      "images": [],
+      "options": [
+        "Elmi üslub",
+        "Publisistik üslub",
+        "Bədii üslub",
+        "Rəsmi-işgüzar üslub",
+        "Məişət üslubu"
+      ],
+      "optionsHtml": [
+        "Elmi üslub",
+        "Publisistik üslub",
+        "Bədii üslub",
+        "Rəsmi-işgüzar üslub",
+        "Məişət üslubu"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_138",
+      "number": 138,
+      "text": "Metafora, kinayə, təşbeh, litota hansı üslubun amilləridir?",
+      "textHtml": "Metafora, kinayə, təşbeh, litota hansı üslubun amilləridir?",
+      "images": [],
+      "options": [
+        "Bədii üslub",
+        "Publisistik üslub",
+        "Elmi üslub",
+        "Rəsmi-işgüzar üslub",
+        "Məişət üslubu"
+      ],
+      "optionsHtml": [
+        "Bədii üslub",
+        "Publisistik üslub",
+        "Elmi üslub",
+        "Rəsmi-işgüzar üslub",
+        "Məişət üslubu"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_139",
+      "number": 139,
+      "text": "Aşağıda verilənlər ədəbi xüsusiyyətlər hansı şəxsə aiddir?\nfolklora bağlılıq\nheca vəznində ilk şeirin yazılması\nmövhumatçılığa qarşı etiraz\ninsan mənəviyyatını yüksəldən əsərlər\ninsan idealına rəğbət",
+      "textHtml": "Aşağıda verilənlər ədəbi xüsusiyyətlər hansı şəxsə aiddir?<br>folklora bağlılıq<br>heca vəznində ilk şeirin yazılması<br>mövhumatçılığa qarşı etiraz<br>insan mənəviyyatını yüksəldən əsərlər<br>insan idealına rəğbət",
+      "images": [],
+      "options": [
+        "Şah İsmayıl Xətai",
+        "Bəxtiyar Vahabzadə",
+        "Əhməd Cavad",
+        "Məmməd Araz",
+        "Nəsrəddin Tusi"
+      ],
+      "optionsHtml": [
+        "Şah İsmayıl Xətai",
+        "Bəxtiyar Vahabzadə",
+        "Əhməd Cavad",
+        "Məmməd Araz",
+        "Nəsrəddin Tusi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_140",
+      "number": 140,
+      "text": "Hansı üslubun yazılı forması yoxdur?",
+      "textHtml": "Hansı üslubun yazılı forması yoxdur?",
+      "images": [],
+      "options": [
+        "Məişət üslubu",
+        "Publisistik üslub",
+        "Elmi üslub",
+        "Rəsmi-işgüzar üslub",
+        "Bədii üslub"
+      ],
+      "optionsHtml": [
+        "Məişət üslubu",
+        "Publisistik üslub",
+        "Elmi üslub",
+        "Rəsmi-işgüzar üslub",
+        "Bədii üslub"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_141",
+      "number": 141,
+      "text": "M.F.Axundovun “ Səbuhi” təxəllüsü ilə fars dilində yazdığı hansı əsəri ona böyük uğur gətirir?",
+      "textHtml": "M.F.Axundovun “ Səbuhi” təxəllüsü ilə fars dilində yazdığı hansı əsəri ona böyük uğur gətirir?",
+      "images": [],
+      "options": [
+        "Puşkinin ölümünə şərq poeması",
+        "Hekayəti mərdi- xəsis",
+        "Aldanmış kəvakib",
+        "Mürafiə vəkillərinin hekayəti",
+        "Hekayəti vəziri xani Lənkəran"
+      ],
+      "optionsHtml": [
+        "Puşkinin ölümünə şərq poeması",
+        "Hekayəti mərdi- xəsis",
+        "Aldanmış kəvakib",
+        "Mürafiə vəkillərinin hekayəti",
+        "Hekayəti vəziri xani Lənkəran"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_142",
+      "number": 142,
+      "text": "M.F.Axundzadə hansı əsəri ilə Azərbaycan realist nəsrin əsasını qoyur?",
+      "textHtml": "M.F.Axundzadə hansı əsəri ilə Azərbaycan realist nəsrin əsasını qoyur?",
+      "images": [],
+      "options": [
+        "Aldanmış kəvakib",
+        "Hacı Qara",
+        "Müsyo Jordan və Dərviş Məstəli şah",
+        "Hekayəti- xırs quldurbasan",
+        "Hekayəti- molla İbrahimxəlil kimyagər"
+      ],
+      "optionsHtml": [
+        "Aldanmış kəvakib",
+        "Hacı Qara",
+        "Müsyo Jordan və Dərviş Məstəli şah",
+        "Hekayəti- xırs quldurbasan",
+        "Hekayəti- molla İbrahimxəlil kimyagər"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_143",
+      "number": 143,
+      "text": "M.H.Şəhriyarın ilk şeirlər kitabı neçənci ildə və harada nəşr olunmuşdur?",
+      "textHtml": "M.H.Şəhriyarın ilk şeirlər kitabı neçənci ildə və harada nəşr olunmuşdur?",
+      "images": [],
+      "options": [
+        "1931- Tehranda",
+        "1930- Tehranda",
+        "1933- Təbrizdə",
+        "1932- Təbrizdə",
+        "1934- Tehranda"
+      ],
+      "optionsHtml": [
+        "1931- Tehranda",
+        "1930- Tehranda",
+        "1933- Təbrizdə",
+        "1932- Təbrizdə",
+        "1934- Tehranda"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_144",
+      "number": 144,
+      "text": "“Heydərbabaya salam” poeması kimin adı ilə bağlıdır?",
+      "textHtml": "“Heydərbabaya salam” poeması kimin adı ilə bağlıdır?",
+      "images": [],
+      "options": [
+        "M.H.Şəhriyar",
+        "M.F.Axundov",
+        "M.Ə.Sabir",
+        "Məmmədquluzadə",
+        "M.Ə.Rəsulzadə"
+      ],
+      "optionsHtml": [
+        "M.H.Şəhriyar",
+        "M.F.Axundov",
+        "M.Ə.Sabir",
+        "Məmmədquluzadə",
+        "M.Ə.Rəsulzadə"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_145",
+      "number": 145,
+      "text": "Tarixi mövzuda yazılan pyeslərdən hansı birinin müəllifi Bəxtiyar Vahabzadədir?",
+      "textHtml": "Tarixi mövzuda yazılan pyeslərdən hansı birinin müəllifi Bəxtiyar Vahabzadədir?",
+      "images": [],
+      "options": [
+        "Özümüzü kəsən qılınc",
+        "Vaqif",
+        "İblis",
+        "Kamança",
+        "İnsan"
+      ],
+      "optionsHtml": [
+        "Özümüzü kəsən qılınc",
+        "Vaqif",
+        "İblis",
+        "Kamança",
+        "İnsan"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_146",
+      "number": 146,
+      "text": "M.H.Şəhriyarın “Heydərbabaya salam” poeması neçənci ildən ədəbi ictimaiyyətdə tanınmağa başlayır?",
+      "textHtml": "M.H.Şəhriyarın “Heydərbabaya salam” poeması neçənci ildən ədəbi ictimaiyyətdə tanınmağa başlayır?",
+      "images": [],
+      "options": [
+        "1958",
+        "1955",
+        "1956",
+        "1957",
+        "1959"
+      ],
+      "optionsHtml": [
+        "1958",
+        "1955",
+        "1956",
+        "1957",
+        "1959"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_147",
+      "number": 147,
+      "text": "“Türki bir çeşmə isə, mən onu dərya elədim” misrası hansı ədibə aiddir?",
+      "textHtml": "“Türki bir çeşmə isə, mən onu dərya elədim” misrası hansı ədibə aiddir?",
+      "images": [],
+      "options": [
+        "M.H.Şəhriyar",
+        "M.F.Axundov",
+        "Vahabzadə",
+        "Məmmədquluzadə",
+        "M.Ə.Rəsulzadə"
+      ],
+      "optionsHtml": [
+        "M.H.Şəhriyar",
+        "M.F.Axundov",
+        "Vahabzadə",
+        "Məmmədquluzadə",
+        "M.Ə.Rəsulzadə"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_148",
+      "number": 148,
+      "text": "N.Gəncəvi “Leyli və Məcnun” poemasını neçənci ildə yazmışdır?",
+      "textHtml": "N.Gəncəvi “Leyli və Məcnun” poemasını neçənci ildə yazmışdır?",
+      "images": [],
+      "options": [
+        "1188",
+        "1881",
+        "1180",
+        "1197",
+        "1200"
+      ],
+      "optionsHtml": [
+        "1188",
+        "1881",
+        "1180",
+        "1197",
+        "1200"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_149",
+      "number": 149,
+      "text": "Ümumxalq dilinin cilalanmış, müəyyən normalara salınmış qoluna deyilir.\nNöqtələrin yerinə hansı bənd uyğundur ?",
+      "textHtml": "Ümumxalq dilinin cilalanmış, müəyyən normalara salınmış qoluna deyilir.<br>Nöqtələrin yerinə hansı bənd uyğundur ?",
+      "images": [],
+      "options": [
+        "Ədəbi dil",
+        "Danışıq dili",
+        "Şifahi dil",
+        "Yazılı dil",
+        "Monoloji nitq"
+      ],
+      "optionsHtml": [
+        "Ədəbi dil",
+        "Danışıq dili",
+        "Şifahi dil",
+        "Yazılı dil",
+        "Monoloji nitq"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_150",
+      "number": 150,
+      "text": "“Kərpickəsən kişinin dastanı” hekayəsində əsas ideya nədən ibarətdir?",
+      "textHtml": "“Kərpickəsən kişinin dastanı” hekayəsində əsas ideya nədən ibarətdir?",
+      "images": [],
+      "options": [
+        "Əməkçi insanlara rəğbət",
+        "Dövrün zülmündən, zəmanədən şikayət",
+        "Mövhumatçılığa qarşı etiraz",
+        "Xürafatın təbliği",
+        "İlahi məhəbbətin təsviri"
+      ],
+      "optionsHtml": [
+        "Əməkçi insanlara rəğbət",
+        "Dövrün zülmündən, zəmanədən şikayət",
+        "Mövhumatçılığa qarşı etiraz",
+        "Xürafatın təbliği",
+        "İlahi məhəbbətin təsviri"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_151",
+      "number": 151,
+      "text": "N.Gəncəvinin hansı poemasının ideyası adil bir hökmdar yaratmaq məqsədi daşımışdır?",
+      "textHtml": "N.Gəncəvinin hansı poemasının ideyası adil bir hökmdar yaratmaq məqsədi daşımışdır?",
+      "images": [],
+      "options": [
+        "İsgəndərnamə",
+        "Sirlər xəzinəsi",
+        "Xosrov və Şirin",
+        "Leyli və Məcnun",
+        "Yeddi gözəl"
+      ],
+      "optionsHtml": [
+        "İsgəndərnamə",
+        "Sirlər xəzinəsi",
+        "Xosrov və Şirin",
+        "Leyli və Məcnun",
+        "Yeddi gözəl"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_152",
+      "number": 152,
+      "text": "Ədəbiyyatımızda ilk dəfə olaraq əruz vəznli\nşeirlərlə yanaşı, heca vəznində olan şeirlərdən də istifadə edən sənətkar kimdir?",
+      "textHtml": "Ədəbiyyatımızda ilk dəfə olaraq əruz vəznli<br>şeirlərlə yanaşı, heca vəznində olan şeirlərdən də istifadə edən sənətkar kimdir?",
+      "images": [],
+      "options": [
+        "Ş.İ. Xətai",
+        "M.Füzuli",
+        "İ.Nəsimi",
+        "N.Gəncəvi",
+        "H.Cavid"
+      ],
+      "optionsHtml": [
+        "Ş.İ. Xətai",
+        "M.Füzuli",
+        "İ.Nəsimi",
+        "N.Gəncəvi",
+        "H.Cavid"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_153",
+      "number": 153,
+      "text": "M.Füzulinin “Söz” qəzəli əruz vəzninin hansı bəhrində yazılıb və neçə beytdən ibarətdir?",
+      "textHtml": "M.Füzulinin “Söz” qəzəli əruz vəzninin hansı bəhrində yazılıb və neçə beytdən ibarətdir?",
+      "images": [],
+      "options": [
+        "Rəməl bəhrində ,7 beytdən",
+        "Rəcəz bəhrində, 7 beytdən",
+        "Səri bəhrində, 6 beytdən",
+        "Xəfif bəhrində ,7 beytdən",
+        "Münsərih bəhrində ,6 beytdən"
+      ],
+      "optionsHtml": [
+        "Rəməl bəhrində ,7 beytdən",
+        "Rəcəz bəhrində, 7 beytdən",
+        "Səri bəhrində, 6 beytdən",
+        "Xəfif bəhrində ,7 beytdən",
+        "Münsərih bəhrində ,6 beytdən"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_154",
+      "number": 154,
+      "text": "Aşağıdakı dastanlardan hansılar məhəbbət dastanlarıdır?\n1.Əsli və Kərəm 2.Qaçaq Nəbi 3. Şah İsmayıl\n4.Qaçaq Kərəm 5. Aşıq Qərib 6.Səttar xan",
+      "textHtml": "Aşağıdakı dastanlardan hansılar məhəbbət dastanlarıdır?<br>1.Əsli və Kərəm 2.Qaçaq Nəbi 3. Şah İsmayıl<br>4.Qaçaq Kərəm 5. Aşıq Qərib 6.Səttar xan",
+      "images": [],
+      "options": [
+        "1,3,5",
+        "1,2,5",
+        "2,3,4",
+        "2,3,6",
+        "4,5,6"
+      ],
+      "optionsHtml": [
+        "1,3,5",
+        "1,2,5",
+        "2,3,4",
+        "2,3,6",
+        "4,5,6"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_155",
+      "number": 155,
+      "text": "Üzeyir Hacıbəyovun yazdığı hansı opera\nAzərbaycan musiqi mədəniyyəti tarixində ilk opera olmuşdur?",
+      "textHtml": "Üzeyir Hacıbəyovun yazdığı hansı opera<br>Azərbaycan musiqi mədəniyyəti tarixində ilk opera olmuşdur?",
+      "images": [],
+      "options": [
+        "Leyli və Məcnun",
+        "Şeyx Sənan",
+        "Rüstəm və Söhrab",
+        "Harun və Leyla",
+        "Əsli və Kərəm"
+      ],
+      "optionsHtml": [
+        "Leyli və Məcnun",
+        "Şeyx Sənan",
+        "Rüstəm və Söhrab",
+        "Harun və Leyla",
+        "Əsli və Kərəm"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_156",
+      "number": 156,
+      "text": "Üzeyir Hacıbəyov neçənci ildə Bakıda ilk musiqi məktəbinin yaranmasında mühüm rol oynamışdır?",
+      "textHtml": "Üzeyir Hacıbəyov neçənci ildə Bakıda ilk musiqi məktəbinin yaranmasında mühüm rol oynamışdır?",
+      "images": [],
+      "options": [
+        "1921",
+        "1920",
+        "1923",
+        "1925",
+        "1926"
+      ],
+      "optionsHtml": [
+        "1921",
+        "1920",
+        "1923",
+        "1925",
+        "1926"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_157",
+      "number": 157,
+      "text": "Aşağıdakılardan hansı Nəbi Xəzrinin poema janrında yazdığı əsər sayılır?",
+      "textHtml": "Aşağıdakılardan hansı Nəbi Xəzrinin poema janrında yazdığı əsər sayılır?",
+      "images": [],
+      "options": [
+        "Ana",
+        "Çiçəklənən arzular",
+        "Dərələr",
+        "Qəm dəftəri",
+        "Bakı səhəri"
+      ],
+      "optionsHtml": [
+        "Ana",
+        "Çiçəklənən arzular",
+        "Dərələr",
+        "Qəm dəftəri",
+        "Bakı səhəri"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_158",
+      "number": 158,
+      "text": "S.Vurğunun 1930-cu ildə işıq üzü görmüş ilk şeir kitabı hansıdır?",
+      "textHtml": "S.Vurğunun 1930-cu ildə işıq üzü görmüş ilk şeir kitabı hansıdır?",
+      "images": [],
+      "options": [
+        "Şairin andı",
+        "Fənər",
+        "Könül dəftəri",
+        "Şeirlər",
+        "Cavalara xitab"
+      ],
+      "optionsHtml": [
+        "Şairin andı",
+        "Fənər",
+        "Könül dəftəri",
+        "Şeirlər",
+        "Cavalara xitab"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_159",
+      "number": 159,
+      "text": "N.Gəncəvinin “Leyli və Məcnun” poemasını Azərbaycan dilinə tərcümə edən kim olmuşdur?",
+      "textHtml": "N.Gəncəvinin “Leyli və Məcnun” poemasını Azərbaycan dilinə tərcümə edən kim olmuşdur?",
+      "images": [],
+      "options": [
+        "S.Vurğun",
+        "M.Şəhriyar",
+        "M.Müşfiq",
+        "Səhhət",
+        "Vahabzadə"
+      ],
+      "optionsHtml": [
+        "S.Vurğun",
+        "M.Şəhriyar",
+        "M.Müşfiq",
+        "Səhhət",
+        "Vahabzadə"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_160",
+      "number": 160,
+      "text": "S.Vurğun yaradıcılığının əsas leytmotivi hansı şeirdir?",
+      "textHtml": "S.Vurğun yaradıcılığının əsas leytmotivi hansı şeirdir?",
+      "images": [],
+      "options": [
+        "Azərbaycan",
+        "Aygün",
+        "Xanlar",
+        "Muğan",
+        "Şeirlər"
+      ],
+      "optionsHtml": [
+        "Azərbaycan",
+        "Aygün",
+        "Xanlar",
+        "Muğan",
+        "Şeirlər"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_161",
+      "number": 161,
+      "text": "Göstərilən poemalardan hansı B.Vahabzadəyə həm şöhrət gətirmiş, həm də müəyyən təqiblərə məruz qoymuşdur?",
+      "textHtml": "Göstərilən poemalardan hansı B.Vahabzadəyə həm şöhrət gətirmiş, həm də müəyyən təqiblərə məruz qoymuşdur?",
+      "images": [],
+      "options": [
+        "Gülüstan",
+        "Şəhidlər",
+        "Atılmışlar",
+        "İztirabın sonu",
+        "Əbədi heykəl"
+      ],
+      "optionsHtml": [
+        "Gülüstan",
+        "Şəhidlər",
+        "Atılmışlar",
+        "İztirabın sonu",
+        "Əbədi heykəl"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_162",
+      "number": 162,
+      "text": "Səməd Vurğun hansı dramını 1937-ci ildə yazıb, Azərbaycan torpaqlarının birliyi uğrunda mübarizəyə həsr etmişdir?",
+      "textHtml": "Səməd Vurğun hansı dramını 1937-ci ildə yazıb, Azərbaycan torpaqlarının birliyi uğrunda mübarizəyə həsr etmişdir?",
+      "images": [],
+      "options": [
+        "Vaqif",
+        "Zəncinin arzuları",
+        "Zamanın bayraqdarı",
+        "Fərhad və Şirin",
+        "İnsan"
+      ],
+      "optionsHtml": [
+        "Vaqif",
+        "Zəncinin arzuları",
+        "Zamanın bayraqdarı",
+        "Fərhad və Şirin",
+        "İnsan"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_163",
+      "number": 163,
+      "text": "“Nəsihətnamə” və “Dəhnamə” poemalarının müəllifi kimdir?",
+      "textHtml": "“Nəsihətnamə” və “Dəhnamə” poemalarının müəllifi kimdir?",
+      "images": [],
+      "options": [
+        "Ş.İ.Xətai",
+        "İ.Nəsimi",
+        "M.Füzuli",
+        "N.Gəncəvi",
+        "N.Tusi"
+      ],
+      "optionsHtml": [
+        "Ş.İ.Xətai",
+        "İ.Nəsimi",
+        "M.Füzuli",
+        "N.Gəncəvi",
+        "N.Tusi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_164",
+      "number": 164,
+      "text": "M.Füzuli hansı poemasını N.Gəncəvinin eyniadlı əsəri əsasında ərsəyə gətirmişdir?",
+      "textHtml": "M.Füzuli hansı poemasını N.Gəncəvinin eyniadlı əsəri əsasında ərsəyə gətirmişdir?",
+      "images": [],
+      "options": [
+        "Leyli və Məcnun",
+        "Söhbətül-əsmar",
+        "Şikayətnamə",
+        "Fərhad və Şirin",
+        "Səhhət və Mərəz"
+      ],
+      "optionsHtml": [
+        "Leyli və Məcnun",
+        "Söhbətül-əsmar",
+        "Şikayətnamə",
+        "Fərhad və Şirin",
+        "Səhhət və Mərəz"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_165",
+      "number": 165,
+      "text": "Sintaktik fiqurlar, inversiya, təkrarlar mədəni nitqin hansı tələbinə uyğundur?",
+      "textHtml": "Sintaktik fiqurlar, inversiya, təkrarlar mədəni nitqin hansı tələbinə uyğundur?",
+      "images": [],
+      "options": [
+        "İfadəlilik",
+        "Aydınlq",
+        "Düzgünlük",
+        "Təmizlik",
+        "Yığcamlq"
+      ],
+      "optionsHtml": [
+        "İfadəlilik",
+        "Aydınlq",
+        "Düzgünlük",
+        "Təmizlik",
+        "Yığcamlq"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_166",
+      "number": 166,
+      "text": "Nitqin ifadəliliyini yaradan vasitələrdən biri yanlışdır.",
+      "textHtml": "Nitqin ifadəliliyini yaradan vasitələrdən biri yanlışdır.",
+      "images": [],
+      "options": [
+        "Hərflər",
+        "Leksik vasitələr",
+        "İntonasiya",
+        "Frazeoloji vahidlər",
+        "Ritorik suallar"
+      ],
+      "optionsHtml": [
+        "Hərflər",
+        "Leksik vasitələr",
+        "İntonasiya",
+        "Frazeoloji vahidlər",
+        "Ritorik suallar"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_167",
+      "number": 167,
+      "text": "Natiqliyin növlərinə daxil deyil:",
+      "textHtml": "Natiqliyin növlərinə daxil deyil:",
+      "images": [],
+      "options": [
+        "İqtisadi natiqlik",
+        "İctimai- siyasi natiqlik",
+        "Məhkəmə natiqliyi",
+        "Akademik natiqlik",
+        "İctimai- məişət natiqliyi"
+      ],
+      "optionsHtml": [
+        "İqtisadi natiqlik",
+        "İctimai- siyasi natiqlik",
+        "Məhkəmə natiqliyi",
+        "Akademik natiqlik",
+        "İctimai- məişət natiqliyi"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_168",
+      "number": 168,
+      "text": "Azərbaycan Respublikası Prezidentinin beynəlxalq forumda Qarabağ məsələsi ilə bağlı çıxışı natiqliyin hansı sahəsinə aiddir?",
+      "textHtml": "Azərbaycan Respublikası Prezidentinin beynəlxalq forumda Qarabağ məsələsi ilə bağlı çıxışı natiqliyin hansı sahəsinə aiddir?",
+      "images": [],
+      "options": [
+        "Siyasi",
+        "İşgüzar",
+        "İnzibati-idarə",
+        "Akademik",
+        "Bədii"
+      ],
+      "optionsHtml": [
+        "Siyasi",
+        "İşgüzar",
+        "İnzibati-idarə",
+        "Akademik",
+        "Bədii"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_169",
+      "number": 169,
+      "text": "Rəsmi müraciət etketlərini göstərin.\n1. Qızım! 2. Cənab! 3. Xanım 4. Uşaqlar !",
+      "textHtml": "Rəsmi müraciət etketlərini göstərin.<br>1. Qızım! 2. Cənab! 3. Xanım 4. Uşaqlar !",
+      "images": [],
+      "options": [
+        "2,3",
+        "1,2",
+        "1,3",
+        "2,4",
+        "3,4"
+      ],
+      "optionsHtml": [
+        "2,3",
+        "1,2",
+        "1,3",
+        "2,4",
+        "3,4"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_170",
+      "number": 170,
+      "text": "Qeyri-rəsmi müraciət etiketlərini göstərin.\n1. Vətəndaş hakim ! 2. Qardaş oğlu 3. Cənab\nnazir! 4. Oğlum!",
+      "textHtml": "Qeyri-rəsmi müraciət etiketlərini göstərin.<br>1. Vətəndaş hakim ! 2. Qardaş oğlu 3. Cənab<br>nazir! 4. Oğlum!",
+      "images": [],
+      "options": [
+        "2,4",
+        "2,3",
+        "1,2",
+        "1,4",
+        "3,4"
+      ],
+      "optionsHtml": [
+        "2,4",
+        "2,3",
+        "1,2",
+        "1,4",
+        "3,4"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_171",
+      "number": 171,
+      "text": "Bunlardan biri tüfeyli sözlər qrupuna daxil deyil.",
+      "textHtml": "Bunlardan biri tüfeyli sözlər qrupuna daxil deyil.",
+      "images": [],
+      "options": [
+        "Ədalət",
+        "Məsələn",
+        "Deməli",
+        "Adını sən de",
+        "Adı nədir"
+      ],
+      "optionsHtml": [
+        "Ədalət",
+        "Məsələn",
+        "Deməli",
+        "Adını sən de",
+        "Adı nədir"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_172",
+      "number": 172,
+      "text": "Ş.İ.Xətai bu janrda şeir yazmayıb.",
+      "textHtml": "Ş.İ.Xətai bu janrda şeir yazmayıb.",
+      "images": [],
+      "options": [
+        "Sərbəst şeir",
+        "Qəzəl, qəsidə",
+        "Qoşma, gəraylı",
+        "Bayatı, tuyuq",
+        "Rübai, mürəbbe"
+      ],
+      "optionsHtml": [
+        "Sərbəst şeir",
+        "Qəzəl, qəsidə",
+        "Qoşma, gəraylı",
+        "Bayatı, tuyuq",
+        "Rübai, mürəbbe"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_173",
+      "number": 173,
+      "text": "Ş.İ.Xətai hansı dillərdə yaradıcılıqla məşğul olub?",
+      "textHtml": "Ş.İ.Xətai hansı dillərdə yaradıcılıqla məşğul olub?",
+      "images": [],
+      "options": [
+        "Azərbaycan, fars, ərəb",
+        "Yəhudi, fars, ərəb",
+        "Rus, fars, ərəb",
+        "İngilis, rus, azərbaycan",
+        "Yəhudi, rus, azərbaycan"
+      ],
+      "optionsHtml": [
+        "Azərbaycan, fars, ərəb",
+        "Yəhudi, fars, ərəb",
+        "Rus, fars, ərəb",
+        "İngilis, rus, azərbaycan",
+        "Yəhudi, rus, azərbaycan"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_174",
+      "number": 174,
+      "text": "Aşağıdakı dastanlardan hansı qəhrəmanlıq dastanlarıdır ?\n1.Əsli və Kərəm 2.Qaçaq Nəbi 3. Şah İsmayıl\n4.Qaçaq Kərəm 5. Aşıq Qərib 6.Səttar xan",
+      "textHtml": "Aşağıdakı dastanlardan hansı qəhrəmanlıq dastanlarıdır ?<br>1.Əsli və Kərəm 2.Qaçaq Nəbi 3. Şah İsmayıl<br>4.Qaçaq Kərəm 5. Aşıq Qərib 6.Səttar xan",
+      "images": [],
+      "options": [
+        "2,4,6",
+        "1,2,5",
+        "2,3,4",
+        "2,3,6",
+        "4,5,6"
+      ],
+      "optionsHtml": [
+        "2,4,6",
+        "1,2,5",
+        "2,3,4",
+        "2,3,6",
+        "4,5,6"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_175",
+      "number": 175,
+      "text": "Fikirlərdən biri yanlışdır.",
+      "textHtml": "Fikirlərdən biri yanlışdır.",
+      "images": [],
+      "options": [
+        "Dil fərdidir",
+        "Nitq fərdidir",
+        "Dil normalar ilə özünü kənar təsirlərdən qoruyur",
+        "Dil sabitdir",
+        "Nitq dəyişkəndir"
+      ],
+      "optionsHtml": [
+        "Dil fərdidir",
+        "Nitq fərdidir",
+        "Dil normalar ilə özünü kənar təsirlərdən qoruyur",
+        "Dil sabitdir",
+        "Nitq dəyişkəndir"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_176",
+      "number": 176,
+      "text": "“Durum” hansı alınma sözün qarşılığı kimi meydana çıxmışdır?",
+      "textHtml": "“Durum” hansı alınma sözün qarşılığı kimi meydana çıxmışdır?",
+      "images": [],
+      "options": [
+        "Vəziyyət",
+        "Ərazi",
+        "Əsr",
+        "Mərhələ",
+        "Davamiyyət"
+      ],
+      "optionsHtml": [
+        "Vəziyyət",
+        "Ərazi",
+        "Əsr",
+        "Mərhələ",
+        "Davamiyyət"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_177",
+      "number": 177,
+      "text": "“Dönəm” hansı alınma sözün qarşılığı kimi meydana çıxmışdır?",
+      "textHtml": "“Dönəm” hansı alınma sözün qarşılığı kimi meydana çıxmışdır?",
+      "images": [],
+      "options": [
+        "Mərhələ",
+        "Ərazi",
+        "Xoşbəxtlik",
+        "Vəziyyət",
+        "Kvorum"
+      ],
+      "optionsHtml": [
+        "Mərhələ",
+        "Ərazi",
+        "Xoşbəxtlik",
+        "Vəziyyət",
+        "Kvorum"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_178",
+      "number": 178,
+      "text": "Biz gündəlik nitqimizdə, əsasən, hansı sözlərdən istifadə edirik?",
+      "textHtml": "Biz gündəlik nitqimizdə, əsasən, hansı sözlərdən istifadə edirik?",
+      "images": [],
+      "options": [
+        "Ümumişlək sözlərdən",
+        "Dialekt sözlərindən",
+        "Terminlərdən",
+        "Alınma sözlərdən",
+        "Neologizmlərdən"
+      ],
+      "optionsHtml": [
+        "Ümumişlək sözlərdən",
+        "Dialekt sözlərindən",
+        "Terminlərdən",
+        "Alınma sözlərdən",
+        "Neologizmlərdən"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_179",
+      "number": 179,
+      "text": "Biri varvarizm sözdür:",
+      "textHtml": "Biri varvarizm sözdür:",
+      "images": [],
+      "options": [
+        "Kraska",
+        "Tapşırıq",
+        "Göstərici",
+        "Artıq",
+        "Uyğun"
+      ],
+      "optionsHtml": [
+        "Kraska",
+        "Tapşırıq",
+        "Göstərici",
+        "Artıq",
+        "Uyğun"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_180",
+      "number": 180,
+      "text": "“Jest” termininin izahı hansı cavabda daha dəqiq göstərilib",
+      "textHtml": "“Jest” termininin izahı hansı cavabda daha dəqiq göstərilib",
+      "images": [],
+      "options": [
+        "Əl-qol hərəkətlərindən məqsədəuyğun istifadə etmək",
+        "Üz əzələlərinin mənalı hərəkətidir",
+        "Razılıq bildirən nitq etiketidir",
+        "Dialekt sözüdür",
+        "Düzgün nitqə verilən şərtlərdən biridir"
+      ],
+      "optionsHtml": [
+        "Əl-qol hərəkətlərindən məqsədəuyğun istifadə etmək",
+        "Üz əzələlərinin mənalı hərəkətidir",
+        "Razılıq bildirən nitq etiketidir",
+        "Dialekt sözüdür",
+        "Düzgün nitqə verilən şərtlərdən biridir"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_181",
+      "number": 181,
+      "text": "Bu sıralardan biri nitqin təmizliyini pozmur.",
+      "textHtml": "Bu sıralardan biri nitqin təmizliyini pozmur.",
+      "images": [],
+      "options": [
+        "Terminlər, alınma sözlər",
+        "Dialekt sözlər, əcnəbi sözlər",
+        "Vulqarizmlər, idiomlar",
+        "Jarqon sözlər, arqo sözlər",
+        "Leksik sinonimlər, tüfeyli sözlər"
+      ],
+      "optionsHtml": [
+        "Terminlər, alınma sözlər",
+        "Dialekt sözlər, əcnəbi sözlər",
+        "Vulqarizmlər, idiomlar",
+        "Jarqon sözlər, arqo sözlər",
+        "Leksik sinonimlər, tüfeyli sözlər"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_182",
+      "number": 182,
+      "text": "Biri dilçiliyə aid termin deyil:",
+      "textHtml": "Biri dilçiliyə aid termin deyil:",
+      "images": [],
+      "options": [
+        "Miqrasiya",
+        "Təyin",
+        "Modal söz",
+        "Mübtəda",
+        "Frazeoloji birləşmə"
+      ],
+      "optionsHtml": [
+        "Miqrasiya",
+        "Təyin",
+        "Modal söz",
+        "Mübtəda",
+        "Frazeoloji birləşmə"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_183",
+      "number": 183,
+      "text": "Biri dilçiliyə aid termindir:",
+      "textHtml": "Biri dilçiliyə aid termindir:",
+      "images": [],
+      "options": [
+        "Frazeoloji birləşmə",
+        "Soyad",
+        "Mebel",
+        "Arşın",
+        "Nimdər"
+      ],
+      "optionsHtml": [
+        "Frazeoloji birləşmə",
+        "Soyad",
+        "Mebel",
+        "Arşın",
+        "Nimdər"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_184",
+      "number": 184,
+      "text": "Biri iltisaqi dil deyil.",
+      "textHtml": "Biri iltisaqi dil deyil.",
+      "images": [],
+      "options": [
+        "Rus dili",
+        "Azərbaycan dili",
+        "Türk dili",
+        "Özbək dili",
+        "Türkmən dili"
+      ],
+      "optionsHtml": [
+        "Rus dili",
+        "Azərbaycan dili",
+        "Türk dili",
+        "Özbək dili",
+        "Türkmən dili"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_185",
+      "number": 185,
+      "text": "Bunlardan biri aforizmdir:",
+      "textHtml": "Bunlardan biri aforizmdir:",
+      "images": [],
+      "options": [
+        "Sözün qədrini bilin, həyatda ancaq söz yadigar qalır.",
+        "Doğru söz qılıncdan itidir.",
+        "Söz böyüyün, suç kiçiyindir.",
+        "Doğru söz acı olar.",
+        "Kişinin sözü bir olar."
+      ],
+      "optionsHtml": [
+        "Sözün qədrini bilin, həyatda ancaq söz yadigar qalır.",
+        "Doğru söz qılıncdan itidir.",
+        "Söz böyüyün, suç kiçiyindir.",
+        "Doğru söz acı olar.",
+        "Kişinin sözü bir olar."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_186",
+      "number": 186,
+      "text": "Bunlardan biri nitqin təmizliyini pozmayan sözlər cərgəsidir:",
+      "textHtml": "Bunlardan biri nitqin təmizliyini pozmayan sözlər cərgəsidir:",
+      "images": [],
+      "options": [
+        "Ədalət, təmkin",
+        "Nöş, innovasiya",
+        "Başarıq, kley",
+        "Lineyka, baxanda baxıb görürük ki,",
+        "İllustra, o xarta"
+      ],
+      "optionsHtml": [
+        "Ədalət, təmkin",
+        "Nöş, innovasiya",
+        "Başarıq, kley",
+        "Lineyka, baxanda baxıb görürük ki,",
+        "İllustra, o xarta"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_187",
+      "number": 187,
+      "text": "Bunlardan biri varvarizm (əcnəbi söz) deyil.",
+      "textHtml": "Bunlardan biri varvarizm (əcnəbi söz) deyil.",
+      "images": [],
+      "options": [
+        "Oğul-uşaq",
+        "Xaladilnik",
+        "Pilesos",
+        "Privet",
+        "Ruçka"
+      ],
+      "optionsHtml": [
+        "Oğul-uşaq",
+        "Xaladilnik",
+        "Pilesos",
+        "Privet",
+        "Ruçka"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_188",
+      "number": 188,
+      "text": "18 iyun 2001-ci il tarixli ”Dövlət dilinin tətbiqi işinin təkmilləşdirilməsi barədə” Azərbaycan Respublikasının Prezidentinin fərmanı ilə hansı yeniliklər başlanıldı?",
+      "textHtml": "18 iyun 2001-ci il tarixli ”Dövlət dilinin tətbiqi işinin təkmilləşdirilməsi barədə” Azərbaycan Respublikasının Prezidentinin fərmanı ilə hansı yeniliklər başlanıldı?",
+      "images": [],
+      "options": [
+        "başladıldı Latın qrafikalı Azərbaycan əlifbasının tam şəkildə tətbiqi işi başladıldı",
+        "Kiril qrafikalı Azərbaycan əlifbasının tam şəkildə tətbiqi işi başladıldı",
+        "Ərəb qrafikalı Azərbaycan əlifbasının tam şəkildə tətbiqi işi",
+        "Latın qrafikalı Azərbaycan əlifbasının tətbiqi işi dayandırıldı",
+        "Ərəb qrafikalı Azərbaycan əlifbasının tətbiqi işi dayandırıldı"
+      ],
+      "optionsHtml": [
+        "başladıldı Latın qrafikalı Azərbaycan əlifbasının tam şəkildə tətbiqi işi başladıldı",
+        "Kiril qrafikalı Azərbaycan əlifbasının tam şəkildə tətbiqi işi başladıldı",
+        "Ərəb qrafikalı Azərbaycan əlifbasının tam şəkildə tətbiqi işi",
+        "Latın qrafikalı Azərbaycan əlifbasının tətbiqi işi dayandırıldı",
+        "Ərəb qrafikalı Azərbaycan əlifbasının tətbiqi işi dayandırıldı"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_189",
+      "number": 189,
+      "text": "Bunlardan biri Dədə Qorqud obrazına aid deyil.",
+      "textHtml": "Bunlardan biri Dədə Qorqud obrazına aid deyil.",
+      "images": [],
+      "options": [
+        "Oğuz elinin hökmdarıdır",
+        "Oğuz elinin ağsaqqalıdır",
+        "Oğuz elində igidlərə ad qoyan şəxsdir",
+        "Oğuz elinin müşküllərini həll edir",
+        "Ozandır, qopuz çalır"
+      ],
+      "optionsHtml": [
+        "Oğuz elinin hökmdarıdır",
+        "Oğuz elinin ağsaqqalıdır",
+        "Oğuz elində igidlərə ad qoyan şəxsdir",
+        "Oğuz elinin müşküllərini həll edir",
+        "Ozandır, qopuz çalır"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_190",
+      "number": 190,
+      "text": "Nitq etiketlәri barәdә yürüdülәn hansı fikir sәhvdir?",
+      "textHtml": "Nitq etiketlәri barәdә yürüdülәn hansı fikir sәhvdir?",
+      "images": [],
+      "options": [
+        "Bütün nitq etiketlәri müәyyәn dövrdә işlәnib sonra ünsiyyәtdәn çıxır.",
+        "Müraciәt etiketlәri rәsmi vә qeyri-rәsmi olur.",
+        "Nitq etiketlәrinә nitq yarlıqları da deyilir.",
+        "Nitq etiketlәri nitq mәdәniyyәtinin mühüm göstәricisidir.",
+        "Onlardan yerindә istifadә sәmimi münasibәt yaradır."
+      ],
+      "optionsHtml": [
+        "Bütün nitq etiketlәri müәyyәn dövrdә işlәnib sonra ünsiyyәtdәn çıxır.",
+        "Müraciәt etiketlәri rәsmi vә qeyri-rәsmi olur.",
+        "Nitq etiketlәrinә nitq yarlıqları da deyilir.",
+        "Nitq etiketlәri nitq mәdәniyyәtinin mühüm göstәricisidir.",
+        "Onlardan yerindә istifadә sәmimi münasibәt yaradır."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_191",
+      "number": 191,
+      "text": "H.Cavidin “İblis” faciəsində nədən bəhs olunur?",
+      "textHtml": "H.Cavidin “İblis” faciəsində nədən bəhs olunur?",
+      "images": [],
+      "options": [
+        "Müharibələrin insan həyatına acı təsirindən",
+        "Məhəbbətdən",
+        "Vətən həsrətindən",
+        "Varlanmaq arzusundan",
+        "Xəsislikdən"
+      ],
+      "optionsHtml": [
+        "Müharibələrin insan həyatına acı təsirindən",
+        "Məhəbbətdən",
+        "Vətən həsrətindən",
+        "Varlanmaq arzusundan",
+        "Xəsislikdən"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_192",
+      "number": 192,
+      "text": "H.Cavidin 100 illik yubileyi nə vaxt keçirilib?",
+      "textHtml": "H.Cavidin 100 illik yubileyi nə vaxt keçirilib?",
+      "images": [],
+      "options": [
+        "1982",
+        "1882",
+        "1965",
+        "1997",
+        "1895"
+      ],
+      "optionsHtml": [
+        "1982",
+        "1882",
+        "1965",
+        "1997",
+        "1895"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_193",
+      "number": 193,
+      "text": "“Hüseyn Cavidi Şərqin Şekspiri adlandırırlar. Ancaq onu bəlkədə, Höte ilə müqayisə etmək düzgün olardı” – H.Cavid haqqında deyilmiş bu sözlərin müəllifi kimdir?",
+      "textHtml": "“Hüseyn Cavidi Şərqin Şekspiri adlandırırlar. Ancaq onu bəlkədə, Höte ilə müqayisə etmək düzgün olardı” – H.Cavid haqqında deyilmiş bu sözlərin müəllifi kimdir?",
+      "images": [],
+      "options": [
+        "H.Əliyev",
+        "Məmmədquluzadə",
+        "Cabbarlı",
+        "Ü.Hacıbəyov",
+        "Vahabzadə"
+      ],
+      "optionsHtml": [
+        "H.Əliyev",
+        "Məmmədquluzadə",
+        "Cabbarlı",
+        "Ü.Hacıbəyov",
+        "Vahabzadə"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_194",
+      "number": 194,
+      "text": "Hansı sıradakılar nitqin əsas keyfiyyətləri sayılmır?",
+      "textHtml": "Hansı sıradakılar nitqin əsas keyfiyyətləri sayılmır?",
+      "images": [],
+      "options": [
+        "Dialektizmlər, yersiz alınma sözlər",
+        "Düzgünlük, aydınlıq",
+        "Məntiqlilik, yığcamlılıq",
+        "Səlislik, zənginlik",
+        "Ahəngdarlıq, sadəlik"
+      ],
+      "optionsHtml": [
+        "Dialektizmlər, yersiz alınma sözlər",
+        "Düzgünlük, aydınlıq",
+        "Məntiqlilik, yığcamlılıq",
+        "Səlislik, zənginlik",
+        "Ahəngdarlıq, sadəlik"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_195",
+      "number": 195,
+      "text": "Məruzənin quruluşu hansı sıralanma ilə üst-üstə düşür?",
+      "textHtml": "Məruzənin quruluşu hansı sıralanma ilə üst-üstə düşür?",
+      "images": [],
+      "options": [
+        "Başlanğıc, əsas hissə, son",
+        "Hazırlıq, nəticə, final",
+        "Yığcamlıq, dəqiqlik",
+        "Sadəllik, ahəngdarlıq",
+        "Səlistlik, zənginlik"
+      ],
+      "optionsHtml": [
+        "Başlanğıc, əsas hissə, son",
+        "Hazırlıq, nəticə, final",
+        "Yığcamlıq, dəqiqlik",
+        "Sadəllik, ahəngdarlıq",
+        "Səlistlik, zənginlik"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_196",
+      "number": 196,
+      "text": "Mühazirə nitqin hansı formasına aiddir?",
+      "textHtml": "Mühazirə nitqin hansı formasına aiddir?",
+      "images": [],
+      "options": [
+        "Monoloji",
+        "Dioloji",
+        "Müsahibə",
+        "Söhbət və danşıq",
+        "Müzakirə"
+      ],
+      "optionsHtml": [
+        "Monoloji",
+        "Dioloji",
+        "Müsahibə",
+        "Söhbət və danşıq",
+        "Müzakirə"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_197",
+      "number": 197,
+      "text": "Nitqin münasibliyi üçün hansı biri vacib deyil?",
+      "textHtml": "Nitqin münasibliyi üçün hansı biri vacib deyil?",
+      "images": [],
+      "options": [
+        "Nitqin hərtərəfli çatdırılması",
+        "Danşan kimdir?",
+        "Natiq harda nitq söyləyir",
+        "Danışıq neçə şəxs arasındadır?",
+        "Dinləyən kimdir?"
+      ],
+      "optionsHtml": [
+        "Nitqin hərtərəfli çatdırılması",
+        "Danşan kimdir?",
+        "Natiq harda nitq söyləyir",
+        "Danışıq neçə şəxs arasındadır?",
+        "Dinləyən kimdir?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_198",
+      "number": 198,
+      "text": "Məhkəmə natiqliyinə hansı daxil deyil ?",
+      "textHtml": "Məhkəmə natiqliyinə hansı daxil deyil ?",
+      "images": [],
+      "options": [
+        "Nazirin çıxışı",
+        "Şahidin çıxışı",
+        "Vəkilin çıxışı",
+        "Müttəhim çıxışı",
+        "Xalq hakiminin çıxışı"
+      ],
+      "optionsHtml": [
+        "Nazirin çıxışı",
+        "Şahidin çıxışı",
+        "Vəkilin çıxışı",
+        "Müttəhim çıxışı",
+        "Xalq hakiminin çıxışı"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_199",
+      "number": 199,
+      "text": "Hansı qaydada danışıq etikası gözlənməyib ?",
+      "textHtml": "Hansı qaydada danışıq etikası gözlənməyib ?",
+      "images": [],
+      "options": [
+        "Qəfildən bəd xəbər vermə",
+        "Mimika və jestlərdən yerində istifadə etmə",
+        "Suala cavab vermə",
+        "Verilən suala diqqətlə yanaşma",
+        "Mədəni müraciət"
+      ],
+      "optionsHtml": [
+        "Qəfildən bəd xəbər vermə",
+        "Mimika və jestlərdən yerində istifadə etmə",
+        "Suala cavab vermə",
+        "Verilən suala diqqətlə yanaşma",
+        "Mədəni müraciət"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_200",
+      "number": 200,
+      "text": "Danışıq etikası gözlənilib",
+      "textHtml": "Danışıq etikası gözlənilib",
+      "images": [],
+      "options": [
+        "Az danışıb , çox eşitməli",
+        "Başqasının sözünü kəsmək",
+        "Danışanda qaş-gözünü oynatmaq",
+        "Yersiz, çox danışmaq",
+        "Çox danşıb, az qulaq asmalı"
+      ],
+      "optionsHtml": [
+        "Az danışıb , çox eşitməli",
+        "Başqasının sözünü kəsmək",
+        "Danışanda qaş-gözünü oynatmaq",
+        "Yersiz, çox danışmaq",
+        "Çox danşıb, az qulaq asmalı"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "createdAt": "2026-12-20T14:35:43.685Z",
+  "updatedAt": "2026-12-20T14:35:43.685Z"
+}

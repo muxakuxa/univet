@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-20T12:41:01.992Z",
+  "updatedAt": "2026-12-20T14:35:53.015Z",
   "tests": [
+    {
+      "id": "test_1797777343685_6agri",
+      "subject": "Азербайджанский Язык",
+      "title": "Азербайджанский Язык",
+      "type": "closed",
+      "closedVariant": "A",
+      "openVariant": null,
+      "pointsPerQuestion": 1,
+      "questionsPerTicket": 5,
+      "questionCount": 200,
+      "ticketCount": 0,
+      "createdAt": "2026-12-20T14:35:43.685Z",
+      "updatedAt": "2026-12-20T14:35:43.685Z"
+    },
     {
       "id": "test_1797764480081_v6s4n",
       "subject": "Анатомия",
