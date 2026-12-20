@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:05:35.592Z",
+  "updatedAt": "2026-12-20T16:04:34.432Z",
   "tests": [
     {
       "id": "test_1797777343685_6agri",
@@ -56,6 +56,20 @@
       "ticketCount": 0,
       "createdAt": "2026-12-20T12:40:45.721Z",
       "updatedAt": "2026-12-20T12:40:45.721Z"
+    },
+    {
+      "id": "test_1797782649584_kntcd",
+      "subject": "Тибби ботаника тест 170 с ответами",
+      "title": "Тибби ботаника тест 170 с ответами",
+      "type": "closed",
+      "closedVariant": "mixed",
+      "openVariant": null,
+      "pointsPerQuestion": 1,
+      "questionsPerTicket": 5,
+      "questionCount": 170,
+      "ticketCount": 0,
+      "createdAt": "2026-12-20T16:04:09.584Z",
+      "updatedAt": "2026-12-20T16:04:09.584Z"
     }
   ]
 }
