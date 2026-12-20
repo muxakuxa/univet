@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:47:35.640Z",
+  "updatedAt": "2026-12-20T15:05:35.592Z",
   "tests": [
     {
       "id": "test_1797777343685_6agri",
@@ -28,6 +28,20 @@
       "ticketCount": 0,
       "createdAt": "2026-12-20T11:03:44.765Z",
       "updatedAt": "2026-12-20T11:03:44.765Z"
+    },
+    {
+      "id": "test_1797779128529_wuwzd",
+      "subject": "Английский",
+      "title": "Английский",
+      "type": "closed",
+      "closedVariant": "mixed",
+      "openVariant": null,
+      "pointsPerQuestion": 1,
+      "questionsPerTicket": 5,
+      "questionCount": 200,
+      "ticketCount": 0,
+      "createdAt": "2026-12-20T15:05:28.529Z",
+      "updatedAt": "2026-12-20T15:05:28.529Z"
     },
     {
       "id": "test_1797764850884_yxa7l",

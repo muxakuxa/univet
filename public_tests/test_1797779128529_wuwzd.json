@@ -1,0 +1,4410 @@
+{
+  "id": "test_1797779128529_wuwzd",
+  "subject": "Английский",
+  "title": "Английский",
+  "type": "closed",
+  "closedVariant": "mixed",
+  "openVariant": null,
+  "pointsPerQuestion": 1,
+  "questionsPerTicket": 5,
+  "questions": [
+    {
+      "id": "q_1",
+      "number": 1,
+      "text": "Choose the correct answer.\nA person who designs clothes is a ___.",
+      "textHtml": "Choose the correct answer.<br>A person who designs clothes is a ___.",
+      "images": [],
+      "options": [
+        "receptionist",
+        "fashion designer",
+        "cashier",
+        "dentist",
+        "firefighter"
+      ],
+      "optionsHtml": [
+        "receptionist",
+        "fashion designer",
+        "cashier",
+        "dentist",
+        "firefighter"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_2",
+      "number": 2,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "She talks at the moment to her friend.",
+        "She talking to her friend now.",
+        "She talk to her friend at the moment.",
+        "She is talk to her friend now.",
+        "She’s talking to her friend at the moment."
+      ],
+      "optionsHtml": [
+        "She talks at the moment to her friend.",
+        "She talking to her friend now.",
+        "She talk to her friend at the moment.",
+        "She is talk to her friend now.",
+        "She’s talking to her friend at the moment."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_3",
+      "number": 3,
+      "text": "A traveller missed his train because he arrived at the station too late. What is the main lesson of this situation?",
+      "textHtml": "A traveller missed his train because he arrived at the station too late. What is the main lesson of this situation?",
+      "images": [],
+      "options": [
+        "Tickets are unnecessary for journeys.",
+        "Trains are always unreliable.",
+        "Travelling should be avoided completely.",
+        "Good planning is important while travelling.",
+        "Airports are easier than stations."
+      ],
+      "optionsHtml": [
+        "Tickets are unnecessary for journeys.",
+        "Trains are always unreliable.",
+        "Travelling should be avoided completely.",
+        "Good planning is important while travelling.",
+        "Airports are easier than stations."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_4",
+      "number": 4,
+      "text": "Which adjective describes food that tastes very good?",
+      "textHtml": "Which adjective describes food that tastes very good?",
+      "images": [],
+      "options": [
+        "boring",
+        "awful",
+        "delicious",
+        "rude",
+        "strange"
+      ],
+      "optionsHtml": [
+        "boring",
+        "awful",
+        "delicious",
+        "rude",
+        "strange"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_5",
+      "number": 5,
+      "text": "Choose the correct answer.\nMy sister is very ___ . She always says “please” and “thank you.”",
+      "textHtml": "Choose the correct answer.<br>My sister is very ___ . She always says “please” and “thank you.”",
+      "images": [],
+      "options": [
+        "polite",
+        "selfish",
+        "lazy",
+        "rude",
+        "nervous"
+      ],
+      "optionsHtml": [
+        "polite",
+        "selfish",
+        "lazy",
+        "rude",
+        "nervous"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_6",
+      "number": 6,
+      "text": "Choose the correct question form.",
+      "textHtml": "Choose the correct question form.",
+      "images": [],
+      "options": [
+        "Holiday where did you go?",
+        "Where you did go on holiday?",
+        "Did where you go on holiday?",
+        "Where go you on holiday?",
+        "Where did you go on holiday?"
+      ],
+      "optionsHtml": [
+        "Holiday where did you go?",
+        "Where you did go on holiday?",
+        "Did where you go on holiday?",
+        "Where go you on holiday?",
+        "Where did you go on holiday?"
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_7",
+      "number": 7,
+      "text": "A customer buys a sweater, but later discovers that it is too small. What is the politest thing to say in the shop?",
+      "textHtml": "A customer buys a sweater, but later discovers that it is too small. What is the politest thing to say in the shop?",
+      "images": [],
+      "options": [
+        "This is the worst shop in the city.",
+        "Your shop sells terrible clothes.",
+        "I’d like to change this because the size is too small.",
+        "Nobody should buy clothes here.",
+        "Give me my money immediately."
+      ],
+      "optionsHtml": [
+        "This is the worst shop in the city.",
+        "Your shop sells terrible clothes.",
+        "I’d like to change this because the size is too small.",
+        "Nobody should buy clothes here.",
+        "Give me my money immediately."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_8",
+      "number": 8,
+      "text": "Which sentence correctly uses the present perfect?",
+      "textHtml": "Which sentence correctly uses the present perfect?",
+      "images": [],
+      "options": [
+        "I have already finished my homework.",
+        "I already finish my homework.",
+        "I has already finished my homework.",
+        "I already have finish homework.",
+        "I finished already my homework."
+      ],
+      "optionsHtml": [
+        "I have already finished my homework.",
+        "I already finish my homework.",
+        "I has already finished my homework.",
+        "I already have finish homework.",
+        "I finished already my homework."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_9",
+      "number": 9,
+      "text": "A woman spends all of her salary on unnecessary shopping every month. What problem does she probably have?",
+      "textHtml": "A woman spends all of her salary on unnecessary shopping every month. What problem does she probably have?",
+      "images": [],
+      "options": [
+        "She dislikes travelling.",
+        "She has poor spending habits.",
+        "She avoids communication.",
+        "She studies too much.",
+        "She works very little."
+      ],
+      "optionsHtml": [
+        "She dislikes travelling.",
+        "She has poor spending habits.",
+        "She avoids communication.",
+        "She studies too much.",
+        "She works very little."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_10",
+      "number": 10,
+      "text": "Which expression is the most suitable for making arrangements?",
+      "textHtml": "Which expression is the most suitable for making arrangements?",
+      "images": [],
+      "options": [
+        "Why are you angry today?",
+        "What salary do you earn?",
+        "Are you free on Saturday evening?",
+        "Did you fail the exam?",
+        "What political opinions do you have?"
+      ],
+      "optionsHtml": [
+        "Why are you angry today?",
+        "What salary do you earn?",
+        "Are you free on Saturday evening?",
+        "Did you fail the exam?",
+        "What political opinions do you have?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_11",
+      "number": 11,
+      "text": "Choose the correct sentence with “going to”.",
+      "textHtml": "Choose the correct sentence with “going to”.",
+      "images": [],
+      "options": [
+        "We’re going visit grandparents.",
+        "We going to visit our grandparents this weekend.",
+        "We are go to visit grandparents.",
+        "We’re going to visit our grandparents this weekend.",
+        "Going to we visit grandparents."
+      ],
+      "optionsHtml": [
+        "We’re going visit grandparents.",
+        "We going to visit our grandparents this weekend.",
+        "We are go to visit grandparents.",
+        "We’re going to visit our grandparents this weekend.",
+        "Going to we visit grandparents."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_12",
+      "number": 12,
+      "text": "A teenager spends too much time online and rarely speaks to people face to face. What is the main issue?",
+      "textHtml": "A teenager spends too much time online and rarely speaks to people face to face. What is the main issue?",
+      "images": [],
+      "options": [
+        "Technology can reduce real communication.",
+        "Social media always improves relationships.",
+        "Online communication is better than real life.",
+        "Technology completely replaces friendship.",
+        "Smartphones make people more active."
+      ],
+      "optionsHtml": [
+        "Technology can reduce real communication.",
+        "Social media always improves relationships.",
+        "Online communication is better than real life.",
+        "Technology completely replaces friendship.",
+        "Smartphones make people more active."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_13",
+      "number": 13,
+      "text": "Which adjective describes someone who is not polite?",
+      "textHtml": "Which adjective describes someone who is not polite?",
+      "images": [],
+      "options": [
+        "amazing",
+        "lovely",
+        "generous",
+        "rude",
+        "perfect"
+      ],
+      "optionsHtml": [
+        "amazing",
+        "lovely",
+        "generous",
+        "rude",
+        "perfect"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_14",
+      "number": 14,
+      "text": "Choose the correct answer.\nA place where people can see old historical things is a ___.",
+      "textHtml": "Choose the correct answer.<br>A place where people can see old historical things is a ___.",
+      "images": [],
+      "options": [
+        "stadium",
+        "garage",
+        "café",
+        "airport",
+        "museum"
+      ],
+      "optionsHtml": [
+        "stadium",
+        "garage",
+        "café",
+        "airport",
+        "museum"
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_15",
+      "number": 15,
+      "text": "Choose the correct first conditional sentence.",
+      "textHtml": "Choose the correct first conditional sentence.",
+      "images": [],
+      "options": [
+        "If I studied hard, I pass the exam.",
+        "If I study hard, I’ll pass the exam.",
+        "If I study hard, I passed the exam.",
+        "If I will study hard, I pass the exam.",
+        "If I studying hard, I’ll pass the exam."
+      ],
+      "optionsHtml": [
+        "If I studied hard, I pass the exam.",
+        "If I study hard, I’ll pass the exam.",
+        "If I study hard, I passed the exam.",
+        "If I will study hard, I pass the exam.",
+        "If I studying hard, I’ll pass the exam."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_16",
+      "number": 16,
+      "text": "A man gets lost inside a large building and needs help. What is the politest question?",
+      "textHtml": "A man gets lost inside a large building and needs help. What is the politest question?",
+      "images": [],
+      "options": [
+        "Why is this building so confusing?",
+        "Take me to the meeting room now.",
+        "Could you tell me where the meeting room is, please?",
+        "You gave terrible directions.",
+        "I’m tired of walking everywhere."
+      ],
+      "optionsHtml": [
+        "Why is this building so confusing?",
+        "Take me to the meeting room now.",
+        "Could you tell me where the meeting room is, please?",
+        "You gave terrible directions.",
+        "I’m tired of walking everywhere."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_17",
+      "number": 17,
+      "text": "Which adjective means “extremely bad”?",
+      "textHtml": "Which adjective means “extremely bad”?",
+      "images": [],
+      "options": [
+        "delicious",
+        "gorgeous",
+        "alright",
+        "horrible",
+        "perfect"
+      ],
+      "optionsHtml": [
+        "delicious",
+        "gorgeous",
+        "alright",
+        "horrible",
+        "perfect"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_18",
+      "number": 18,
+      "text": "A student is writing a job application email. What is most important?",
+      "textHtml": "A student is writing a job application email. What is most important?",
+      "images": [],
+      "options": [
+        "Using many jokes and slang words",
+        "Clear organization and polite language",
+        "Writing only one short sentence",
+        "Avoiding formal expressions completely",
+        "Using difficult scientific vocabulary only"
+      ],
+      "optionsHtml": [
+        "Using many jokes and slang words",
+        "Clear organization and polite language",
+        "Writing only one short sentence",
+        "Avoiding formal expressions completely",
+        "Using difficult scientific vocabulary only"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_19",
+      "number": 19,
+      "text": "Choose the correct sentence with “used to”.",
+      "textHtml": "Choose the correct sentence with “used to”.",
+      "images": [],
+      "options": [
+        "I was use to play basketball.",
+        "I use to played basketball before.",
+        "I used playing basketball before.",
+        "I used to play basketball when I was younger",
+        "I use play basketball when young."
+      ],
+      "optionsHtml": [
+        "I was use to play basketball.",
+        "I use to played basketball before.",
+        "I used playing basketball before.",
+        "I used to play basketball when I was younger",
+        "I use play basketball when young."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_20",
+      "number": 20,
+      "text": "A customer receives poor service in a restaurant. What is the best way to complain?",
+      "textHtml": "A customer receives poor service in a restaurant. What is the best way to complain?",
+      "images": [],
+      "options": [
+        "Explain the problem calmly and politely.",
+        "Start shouting immediately.",
+        "Insult the employees publicly.",
+        "Leave without saying anything.",
+        "Refuse to discuss the problem clearly."
+      ],
+      "optionsHtml": [
+        "Explain the problem calmly and politely.",
+        "Start shouting immediately.",
+        "Insult the employees publicly.",
+        "Leave without saying anything.",
+        "Refuse to discuss the problem clearly."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_21",
+      "number": 21,
+      "text": "A student is preparing for an important English exam next month. She studies a little every day instead of waiting until the last night. What is the biggest advantage of her method?",
+      "textHtml": "A student is preparing for an important English exam next month. She studies a little every day instead of waiting until the last night. What is the biggest advantage of her method?",
+      "images": [],
+      "options": [
+        "Exams depend only on luck.",
+        "Last-minute studying is always more successful.",
+        "Grammar should only be studied once a month.",
+        "Vocabulary is unnecessary in communication.",
+        "Regular practice improves learning more effectively."
+      ],
+      "optionsHtml": [
+        "Exams depend only on luck.",
+        "Last-minute studying is always more successful.",
+        "Grammar should only be studied once a month.",
+        "Vocabulary is unnecessary in communication.",
+        "Regular practice improves learning more effectively."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_22",
+      "number": 22,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "I’ve never travel abroad alone before.",
+        "I never have travelled abroad alone.",
+        "I’ve never travelled abroad alone before.",
+        "I never travelled have abroad alone.",
+        "I have never travelling abroad alone."
+      ],
+      "optionsHtml": [
+        "I’ve never travel abroad alone before.",
+        "I never have travelled abroad alone.",
+        "I’ve never travelled abroad alone before.",
+        "I never travelled have abroad alone.",
+        "I have never travelling abroad alone."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_23",
+      "number": 23,
+      "text": "A man arrives late to meet his friend because of heavy traffic. What should he do first?",
+      "textHtml": "A man arrives late to meet his friend because of heavy traffic. What should he do first?",
+      "images": [],
+      "options": [
+        "Pretend nothing happened. .",
+        "Ignore the problem completely.",
+        "Blame his friend immediately.",
+        "Apologise politely and explain the situation",
+        "Leave without speaking."
+      ],
+      "optionsHtml": [
+        "Pretend nothing happened. .",
+        "Ignore the problem completely.",
+        "Blame his friend immediately.",
+        "Apologise politely and explain the situation",
+        "Leave without speaking."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_24",
+      "number": 24,
+      "text": "Which sentence correctly uses “will” for prediction?",
+      "textHtml": "Which sentence correctly uses “will” for prediction?",
+      "images": [],
+      "options": [
+        "People probably use more technology in the future.",
+        "People will probably use more technology in the future.",
+        "People are probably use more technology.",
+        "People will probably using more technology.",
+        "People use probably more technology tomorrow."
+      ],
+      "optionsHtml": [
+        "People probably use more technology in the future.",
+        "People will probably use more technology in the future.",
+        "People are probably use more technology.",
+        "People will probably using more technology.",
+        "People use probably more technology tomorrow."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_25",
+      "number": 25,
+      "text": "A customer buys a phone online, but it stops working after two days. What is the most reasonable action?",
+      "textHtml": "A customer buys a phone online, but it stops working after two days. What is the most reasonable action?",
+      "images": [],
+      "options": [
+        "Contact customer service politely and describe the problem.",
+        "Throw the phone away immediately.",
+        "Write angry messages to strangers online.",
+        "Refuse to explain the issue clearly.",
+        "Buy another expensive phone immediately."
+      ],
+      "optionsHtml": [
+        "Contact customer service politely and describe the problem.",
+        "Throw the phone away immediately.",
+        "Write angry messages to strangers online.",
+        "Refuse to explain the issue clearly.",
+        "Buy another expensive phone immediately."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_26",
+      "number": 26,
+      "text": "A student wants to make new friends in class but feels shy. What is the best way to start communicating?",
+      "textHtml": "A student wants to make new friends in class but feels shy. What is the best way to start communicating?",
+      "images": [],
+      "options": [
+        "Ask simple friendly questions about hobbies or interests.",
+        "Stay silent during every lesson.",
+        "Discuss personal financial problems immediately.",
+        "Avoid eye contact completely.",
+        "Speak only about yourself for a long time."
+      ],
+      "optionsHtml": [
+        "Ask simple friendly questions about hobbies or interests.",
+        "Stay silent during every lesson.",
+        "Discuss personal financial problems immediately.",
+        "Avoid eye contact completely.",
+        "Speak only about yourself for a long time."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_27",
+      "number": 27,
+      "text": "Choose the correct sentence with “used to”.",
+      "textHtml": "Choose the correct sentence with “used to”.",
+      "images": [],
+      "options": [
+        "My father used to work in a bank years ago.",
+        "My father use to worked in a bank.",
+        "My father used work in a bank before.",
+        "My father was use to work in bank.",
+        "My father using to work years ago."
+      ],
+      "optionsHtml": [
+        "My father used to work in a bank years ago.",
+        "My father use to worked in a bank.",
+        "My father used work in a bank before.",
+        "My father was use to work in bank.",
+        "My father using to work years ago."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_28",
+      "number": 28,
+      "text": "A woman spends all her free time working and never relaxes. After several months, she feels stressed and exhausted. What does this situation suggest?",
+      "textHtml": "A woman spends all her free time working and never relaxes. After several months, she feels stressed and exhausted. What does this situation suggest?",
+      "images": [],
+      "options": [
+        "People should work every hour of the day.",
+        "Work-life balance is important for health and happiness.",
+        "Rest is unnecessary for successful people.",
+        "Stress always improves performance.",
+        "Free time creates laziness only."
+      ],
+      "optionsHtml": [
+        "People should work every hour of the day.",
+        "Work-life balance is important for health and happiness.",
+        "Rest is unnecessary for successful people.",
+        "Stress always improves performance.",
+        "Free time creates laziness only."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_29",
+      "number": 29,
+      "text": "Which adjective best describes a person who helps others and shares willingly?",
+      "textHtml": "Which adjective best describes a person who helps others and shares willingly?",
+      "images": [],
+      "options": [
+        "strange",
+        "rude",
+        "boring",
+        "generous",
+        "awful"
+      ],
+      "optionsHtml": [
+        "strange",
+        "rude",
+        "boring",
+        "generous",
+        "awful"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_30",
+      "number": 30,
+      "text": "A student is writing a personal email to an old friend. What style should she use?",
+      "textHtml": "A student is writing a personal email to an old friend. What style should she use?",
+      "images": [],
+      "options": [
+        "Scientific terminology only",
+        "Extremely formal legal language",
+        "Friendly and natural language",
+        "One-word answers throughout",
+        "Complex business vocabulary only"
+      ],
+      "optionsHtml": [
+        "Scientific terminology only",
+        "Extremely formal legal language",
+        "Friendly and natural language",
+        "One-word answers throughout",
+        "Complex business vocabulary only"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_31",
+      "number": 31,
+      "text": "Choose the correct first conditional sentence.",
+      "textHtml": "Choose the correct first conditional sentence.",
+      "images": [],
+      "options": [
+        "If leaving now, we’ll catch train.",
+        "If we left now, we catch the train.",
+        "If we will leave now, we catch the train.",
+        "If we leave now, we caught the train.",
+        "If we leave now, we’ll catch the train."
+      ],
+      "optionsHtml": [
+        "If leaving now, we’ll catch train.",
+        "If we left now, we catch the train.",
+        "If we will leave now, we catch the train.",
+        "If we leave now, we caught the train.",
+        "If we leave now, we’ll catch the train."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_32",
+      "number": 32,
+      "text": "A tourist gets lost in a city and needs help. Which sentence is the politest?",
+      "textHtml": "A tourist gets lost in a city and needs help. Which sentence is the politest?",
+      "images": [],
+      "options": [
+        "Your streets make no sense.",
+        "Take me to the station now.",
+        "Why is this city so confusing?",
+        "Excuse me, could you tell me how to get to the station?",
+        "I’m tired of walking everywhere."
+      ],
+      "optionsHtml": [
+        "Your streets make no sense.",
+        "Take me to the station now.",
+        "Why is this city so confusing?",
+        "Excuse me, could you tell me how to get to the station?",
+        "I’m tired of walking everywhere."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_33",
+      "number": 33,
+      "text": "A teenager spends too much money on clothes and gadgets every week. Later, he cannot pay for important things. What is the main problem?",
+      "textHtml": "A teenager spends too much money on clothes and gadgets every week. Later, he cannot pay for important things. What is the main problem?",
+      "images": [],
+      "options": [
+        "He works too hard after school.",
+        "He studies too much every day.",
+        "He travels very often.",
+        "He avoids technology completely.",
+        "He doesn’t manage his money responsibly."
+      ],
+      "optionsHtml": [
+        "He works too hard after school.",
+        "He studies too much every day.",
+        "He travels very often.",
+        "He avoids technology completely.",
+        "He doesn’t manage his money responsibly."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_34",
+      "number": 34,
+      "text": "Choose the correct sentence in reported speech.",
+      "textHtml": "Choose the correct sentence in reported speech.",
+      "images": [],
+      "options": [
+        "She said that she is tired after work.",
+        "She said that she was tired after work.",
+        "She told she was tired after work.",
+        "She said was tired after work.",
+        "She says that tired after work."
+      ],
+      "optionsHtml": [
+        "She said that she is tired after work.",
+        "She said that she was tired after work.",
+        "She told she was tired after work.",
+        "She said was tired after work.",
+        "She says that tired after work."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_35",
+      "number": 35,
+      "text": "A student practises English speaking every week and becomes more confident over time. What is the main idea?",
+      "textHtml": "A student practises English speaking every week and becomes more confident over time. What is the main idea?",
+      "images": [],
+      "options": [
+        "Confidence improves through regular communication practice.",
+        "Speaking practice is less useful than memorization.",
+        "Confidence depends only on natural talent.",
+        "Mistakes prevent language learning completely.",
+        "Students should avoid difficult conversations."
+      ],
+      "optionsHtml": [
+        "Confidence improves through regular communication practice.",
+        "Speaking practice is less useful than memorization.",
+        "Confidence depends only on natural talent.",
+        "Mistakes prevent language learning completely.",
+        "Students should avoid difficult conversations."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_36",
+      "number": 36,
+      "text": "Which adjective means “very surprising or impressive”?",
+      "textHtml": "Which adjective means “very surprising or impressive”?",
+      "images": [],
+      "options": [
+        "boring",
+        "horrible",
+        "amazing",
+        "ugly",
+        "serious"
+      ],
+      "optionsHtml": [
+        "boring",
+        "horrible",
+        "amazing",
+        "ugly",
+        "serious"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_37",
+      "number": 37,
+      "text": "A friend gives you advice before an important interview. Which sentence expresses advice correctly?",
+      "textHtml": "A friend gives you advice before an important interview. Which sentence expresses advice correctly?",
+      "images": [],
+      "options": [
+        "You staying calm for interview.",
+        "You must staying calm and answer confidently.",
+        "You should to stay calm confidently.",
+        "You should stay calm and answer confidently.",
+        "You should stayed calm yesterday."
+      ],
+      "optionsHtml": [
+        "You staying calm for interview.",
+        "You must staying calm and answer confidently.",
+        "You should to stay calm confidently.",
+        "You should stay calm and answer confidently.",
+        "You should stayed calm yesterday."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_38",
+      "number": 38,
+      "text": "A man reads about inventions that changed the world. What topic is he most likely studying?",
+      "textHtml": "A man reads about inventions that changed the world. What topic is he most likely studying?",
+      "images": [],
+      "options": [
+        "travel problems",
+        "discoveries and inventions",
+        "wedding traditions",
+        "shopping habits",
+        "family arguments"
+      ],
+      "optionsHtml": [
+        "travel problems",
+        "discoveries and inventions",
+        "wedding traditions",
+        "shopping habits",
+        "family arguments"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_39",
+      "number": 39,
+      "text": "Choose the correct sentence with the present perfect and “yet”.",
+      "textHtml": "Choose the correct sentence with the present perfect and “yet”.",
+      "images": [],
+      "options": [
+        "We yet haven’t finished project.",
+        "We didn’t finished the project yet.",
+        "We haven’t finish the project yet.",
+        "We not finished the project yet.",
+        "We haven’t finished the project yet."
+      ],
+      "optionsHtml": [
+        "We yet haven’t finished project.",
+        "We didn’t finished the project yet.",
+        "We haven’t finish the project yet.",
+        "We not finished the project yet.",
+        "We haven’t finished the project yet."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_40",
+      "number": 40,
+      "text": "A student writes a blog about achieving an important goal after many difficulties. What message does the story mainly communicate?",
+      "textHtml": "A student writes a blog about achieving an important goal after many difficulties. What message does the story mainly communicate?",
+      "images": [],
+      "options": [
+        "Hard work rarely changes results.",
+        "Success always happens quickly and easily.",
+        "Difficult goals should usually be avoided.",
+        "Determination and effort can lead to success.",
+        "Challenges always prevent achievement."
+      ],
+      "optionsHtml": [
+        "Hard work rarely changes results.",
+        "Success always happens quickly and easily.",
+        "Difficult goals should usually be avoided.",
+        "Determination and effort can lead to success.",
+        "Challenges always prevent achievement."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_41",
+      "number": 41,
+      "text": "A student has a difficult English presentation tomorrow, but she feels extremely nervous. What is the best thing for her to remember?",
+      "textHtml": "A student has a difficult English presentation tomorrow, but she feels extremely nervous. What is the best thing for her to remember?",
+      "images": [],
+      "options": [
+        "Communication depends only on memorization.",
+        "Perfect grammar is more important than speaking.",
+        "Nervous students should avoid presentations forever.",
+        "Speaking slowly always creates failure.",
+        "Making small mistakes is normal during communication."
+      ],
+      "optionsHtml": [
+        "Communication depends only on memorization.",
+        "Perfect grammar is more important than speaking.",
+        "Nervous students should avoid presentations forever.",
+        "Speaking slowly always creates failure.",
+        "Making small mistakes is normal during communication."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_42",
+      "number": 42,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "They were travel around Asia last summer. .",
+        "They travelling around Asia last summer.",
+        "They were travelling around Asia last summer D) They travel around Asia last summer.",
+        "They are travelled around Asia last summer."
+      ],
+      "optionsHtml": [
+        "They were travel around Asia last summer. .",
+        "They travelling around Asia last summer.",
+        "They were travelling around Asia last summer D) They travel around Asia last summer.",
+        "They are travelled around Asia last summer."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_43",
+      "number": 43,
+      "text": "A customer politely returns a damaged product to a shop assistant. Why is polite communication important in this situation?",
+      "textHtml": "A customer politely returns a damaged product to a shop assistant. Why is polite communication important in this situation?",
+      "images": [],
+      "options": [
+        "Employees dislike calm customers.",
+        "Angry customers always receive faster service.",
+        "Complaints should become arguments immediately.",
+        "Respectful communication usually leads to better solutions.",
+        "Problems are impossible to solve politely."
+      ],
+      "optionsHtml": [
+        "Employees dislike calm customers.",
+        "Angry customers always receive faster service.",
+        "Complaints should become arguments immediately.",
+        "Respectful communication usually leads to better solutions.",
+        "Problems are impossible to solve politely."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_44",
+      "number": 44,
+      "text": "Which adjective best describes a movie that is very exciting and interesting?",
+      "textHtml": "Which adjective best describes a movie that is very exciting and interesting?",
+      "images": [],
+      "options": [
+        "serious",
+        "rude",
+        "awful",
+        "ugly",
+        "amazing"
+      ],
+      "optionsHtml": [
+        "serious",
+        "rude",
+        "awful",
+        "ugly",
+        "amazing"
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_45",
+      "number": 45,
+      "text": "A young man wants to become healthier, so he starts exercising regularly and eating better food. What does this show?",
+      "textHtml": "A young man wants to become healthier, so he starts exercising regularly and eating better food. What does this show?",
+      "images": [],
+      "options": [
+        "Healthy routines are impossible to continue.",
+        "Lifestyle habits can change positively over time.",
+        "Exercise only helps professional athletes.",
+        "Food is more important than health.",
+        "Daily habits never change successfully."
+      ],
+      "optionsHtml": [
+        "Healthy routines are impossible to continue.",
+        "Lifestyle habits can change positively over time.",
+        "Exercise only helps professional athletes.",
+        "Food is more important than health.",
+        "Daily habits never change successfully."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_46",
+      "number": 46,
+      "text": "Choose the correct second conditional sentence.",
+      "textHtml": "Choose the correct second conditional sentence.",
+      "images": [],
+      "options": [
+        "If I would have more free time, I travelled more.",
+        "If I have more free time, I would travel more.",
+        "If I had more free time, I will travel more.",
+        "If I had more free time, I would travel more.",
+        "If I having more free time, I would travel."
+      ],
+      "optionsHtml": [
+        "If I would have more free time, I travelled more.",
+        "If I have more free time, I would travel more.",
+        "If I had more free time, I will travel more.",
+        "If I had more free time, I would travel more.",
+        "If I having more free time, I would travel."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_47",
+      "number": 47,
+      "text": "A tourist cannot find the correct platform at a train station. What is the politest way to ask for help?",
+      "textHtml": "A tourist cannot find the correct platform at a train station. What is the politest way to ask for help?",
+      "images": [],
+      "options": [
+        "I’m tired of waiting here.",
+        "Why is this station so confusing?",
+        "Take me to the platform immediately.",
+        "Your station organization is terrible.",
+        "Excuse me, could you tell me which platform I need?"
+      ],
+      "optionsHtml": [
+        "I’m tired of waiting here.",
+        "Why is this station so confusing?",
+        "Take me to the platform immediately.",
+        "Your station organization is terrible.",
+        "Excuse me, could you tell me which platform I need?"
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_48",
+      "number": 48,
+      "text": "A student studies hard for several months and finally passes an important exam. What is the main message?",
+      "textHtml": "A student studies hard for several months and finally passes an important exam. What is the main message?",
+      "images": [],
+      "options": [
+        "Studying regularly is unnecessary.",
+        "Exams are only about luck.",
+        "Patience and effort often lead to achievement.",
+        "Success happens instantly for everyone.",
+        "Difficult goals should be avoided."
+      ],
+      "optionsHtml": [
+        "Studying regularly is unnecessary.",
+        "Exams are only about luck.",
+        "Patience and effort often lead to achievement.",
+        "Success happens instantly for everyone.",
+        "Difficult goals should be avoided."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_49",
+      "number": 49,
+      "text": "Which sentence correctly uses the present perfect with “for”?",
+      "textHtml": "Which sentence correctly uses the present perfect with “for”?",
+      "images": [],
+      "options": [
+        "She has lived here for five years.",
+        "She lives here for five years.",
+        "She has live here for five years.",
+        "She lived here since five years.",
+        "She is living here for five years."
+      ],
+      "optionsHtml": [
+        "She has lived here for five years.",
+        "She lives here for five years.",
+        "She has live here for five years.",
+        "She lived here since five years.",
+        "She is living here for five years."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_50",
+      "number": 50,
+      "text": "A teenager spends too much time online and rarely talks to family members. What problem is described?",
+      "textHtml": "A teenager spends too much time online and rarely talks to family members. What problem is described?",
+      "images": [],
+      "options": [
+        "Technology can sometimes weaken real-life communication.",
+        "Social media always improves relationships perfectly.",
+        "Online friendships completely replace families.",
+        "Technology prevents all loneliness automatically.",
+        "Face-to-face conversations are unnecessary today."
+      ],
+      "optionsHtml": [
+        "Technology can sometimes weaken real-life communication.",
+        "Social media always improves relationships perfectly.",
+        "Online friendships completely replace families.",
+        "Technology prevents all loneliness automatically.",
+        "Face-to-face conversations are unnecessary today."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_51",
+      "number": 51,
+      "text": "A woman is writing an apology email after missing an important meeting. What should she include?",
+      "textHtml": "A woman is writing an apology email after missing an important meeting. What should she include?",
+      "images": [],
+      "options": [
+        "Angry comments about other people",
+        "Long unrelated stories about her childhood",
+        "A polite explanation and sincere apology",
+        "Informal jokes throughout the message",
+        "No explanation for the situation"
+      ],
+      "optionsHtml": [
+        "Angry comments about other people",
+        "Long unrelated stories about her childhood",
+        "A polite explanation and sincere apology",
+        "Informal jokes throughout the message",
+        "No explanation for the situation"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_52",
+      "number": 52,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "We have see already that film.",
+        "We already seen that film.",
+        "We’ve already saw that film.",
+        "We’ve already seen that film.",
+        "We already have saw that film."
+      ],
+      "optionsHtml": [
+        "We have see already that film.",
+        "We already seen that film.",
+        "We’ve already saw that film.",
+        "We’ve already seen that film.",
+        "We already have saw that film."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_53",
+      "number": 53,
+      "text": "A man wants to apply for a new job although he feels inexperienced. What is the best advice?",
+      "textHtml": "A man wants to apply for a new job although he feels inexperienced. What is the best advice?",
+      "images": [],
+      "options": [
+        "Trying new opportunities helps personal growth.",
+        "Only perfect people should apply for jobs.",
+        "Fear should always stop important decisions.",
+        "Career changes are usually mistakes.",
+        "Motivation is less important than comfort."
+      ],
+      "optionsHtml": [
+        "Trying new opportunities helps personal growth.",
+        "Only perfect people should apply for jobs.",
+        "Fear should always stop important decisions.",
+        "Career changes are usually mistakes.",
+        "Motivation is less important than comfort."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_54",
+      "number": 54,
+      "text": "Which adjective means “extremely beautiful”?",
+      "textHtml": "Which adjective means “extremely beautiful”?",
+      "images": [],
+      "options": [
+        "rude",
+        "horrible",
+        "boring",
+        "strange",
+        "gorgeous"
+      ],
+      "optionsHtml": [
+        "rude",
+        "horrible",
+        "boring",
+        "strange",
+        "gorgeous"
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_55",
+      "number": 55,
+      "text": "A student always interrupts classmates during discussions. What communication skill does he need to improve?",
+      "textHtml": "A student always interrupts classmates during discussions. What communication skill does he need to improve?",
+      "images": [],
+      "options": [
+        "avoiding group activities",
+        "speaking louder than everyone",
+        "listening respectfully to others",
+        "correcting every grammar mistake",
+        "finishing conversations quickly"
+      ],
+      "optionsHtml": [
+        "avoiding group activities",
+        "speaking louder than everyone",
+        "listening respectfully to others",
+        "correcting every grammar mistake",
+        "finishing conversations quickly"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_56",
+      "number": 56,
+      "text": "Choose the correct sentence with “might”.",
+      "textHtml": "Choose the correct sentence with “might”.",
+      "images": [],
+      "options": [
+        "She might becomes a doctor.",
+        "She might became a doctor. B) She might becoming a doctor.",
+        "She might become a doctor in the future.",
+        "She might to become a doctor."
+      ],
+      "optionsHtml": [
+        "She might becomes a doctor.",
+        "She might became a doctor. B) She might becoming a doctor.",
+        "She might become a doctor in the future.",
+        "She might to become a doctor."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_57",
+      "number": 57,
+      "text": "A traveler writes online about difficult journeys, local culture, and interesting experiences abroad. What type of writing is this?",
+      "textHtml": "A traveler writes online about difficult journeys, local culture, and interesting experiences abroad. What type of writing is this?",
+      "images": [],
+      "options": [
+        "a travel blog",
+        "a complaint letter",
+        "a formal report",
+        "a business contract",
+        "a scientific article"
+      ],
+      "optionsHtml": [
+        "a travel blog",
+        "a complaint letter",
+        "a formal report",
+        "a business contract",
+        "a scientific article"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_58",
+      "number": 58,
+      "text": "A student is nervous before speaking English in front of the class. Which advice is most useful?",
+      "textHtml": "A student is nervous before speaking English in front of the class. Which advice is most useful?",
+      "images": [],
+      "options": [
+        "Mistakes always destroy communication.",
+        "Students should avoid speaking activities completely.",
+        "Confidence grows through practice and experience.",
+        "Only perfect pronunciation matters.",
+        "Speaking English should happen rarely."
+      ],
+      "optionsHtml": [
+        "Mistakes always destroy communication.",
+        "Students should avoid speaking activities completely.",
+        "Confidence grows through practice and experience.",
+        "Only perfect pronunciation matters.",
+        "Speaking English should happen rarely."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_59",
+      "number": 59,
+      "text": "Which sentence correctly uses reported speech?",
+      "textHtml": "Which sentence correctly uses reported speech?",
+      "images": [],
+      "options": [
+        "He said was tired.",
+        "He said that he is tired yesterday.",
+        "He told that he was tired.",
+        "He said that he was tired.",
+        "He says tired yesterday."
+      ],
+      "optionsHtml": [
+        "He said was tired.",
+        "He said that he is tired yesterday.",
+        "He told that he was tired.",
+        "He said that he was tired.",
+        "He says tired yesterday."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_60",
+      "number": 60,
+      "text": "A customer receives terrible service in a café but stays calm while explaining the problem. What\ndoes this behavior show?",
+      "textHtml": "A customer receives terrible service in a café but stays calm while explaining the problem. What<br>does this behavior show?",
+      "images": [],
+      "options": [
+        "Calm discussions are usually unsuccessful.",
+        "Polite communication is more effective than aggression.",
+        "Complaints should become personal arguments.",
+        "Employees only respect rude customers.",
+        "Anger always solves problems faster."
+      ],
+      "optionsHtml": [
+        "Calm discussions are usually unsuccessful.",
+        "Polite communication is more effective than aggression.",
+        "Complaints should become personal arguments.",
+        "Employees only respect rude customers.",
+        "Anger always solves problems faster."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_61",
+      "number": 61,
+      "text": "A student wants to improve her communication skills in English, but she is afraid of speaking in front of others. Her teacher tells her to join pair-work activities regularly. Why is this useful?",
+      "textHtml": "A student wants to improve her communication skills in English, but she is afraid of speaking in front of others. Her teacher tells her to join pair-work activities regularly. Why is this useful?",
+      "images": [],
+      "options": [
+        "Pair work prevents students from learning vocabulary.",
+        "Speaking activities usually reduce language ability.",
+        "Grammar exercises are the only useful activities.",
+        "Frequent communication practice builds confidence naturally.",
+        "Communication skills develop without practice."
+      ],
+      "optionsHtml": [
+        "Pair work prevents students from learning vocabulary.",
+        "Speaking activities usually reduce language ability.",
+        "Grammar exercises are the only useful activities.",
+        "Frequent communication practice builds confidence naturally.",
+        "Communication skills develop without practice."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_62",
+      "number": 62,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "I just have wrote my email.",
+        "I just finished have my email.",
+        "I’ve just finish writing my email.",
+        "I have just wrote my email.",
+        "I’ve just finished writing my email."
+      ],
+      "optionsHtml": [
+        "I just have wrote my email.",
+        "I just finished have my email.",
+        "I’ve just finish writing my email.",
+        "I have just wrote my email.",
+        "I’ve just finished writing my email."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_63",
+      "number": 63,
+      "text": "A tourist visits another country and learns about local traditions, food, and daily life. What is the biggest benefit of this experience?",
+      "textHtml": "A tourist visits another country and learns about local traditions, food, and daily life. What is the biggest benefit of this experience?",
+      "images": [],
+      "options": [
+        "Travel only improves shopping skills.",
+        "Tourists should avoid local traditions completely.",
+        "Travelling helps people understand different cultures better.",
+        "Learning about cultures is unnecessary.",
+        "International travel usually creates confusion only."
+      ],
+      "optionsHtml": [
+        "Travel only improves shopping skills.",
+        "Tourists should avoid local traditions completely.",
+        "Travelling helps people understand different cultures better.",
+        "Learning about cultures is unnecessary.",
+        "International travel usually creates confusion only."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_64",
+      "number": 64,
+      "text": "Which adjective best describes a person who always thinks about other people’s feelings?",
+      "textHtml": "Which adjective best describes a person who always thinks about other people’s feelings?",
+      "images": [],
+      "options": [
+        "rude",
+        "thoughtful",
+        "horrible",
+        "boring",
+        "selfish"
+      ],
+      "optionsHtml": [
+        "rude",
+        "thoughtful",
+        "horrible",
+        "boring",
+        "selfish"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_65",
+      "number": 65,
+      "text": "A customer receives the wrong meal in a restaurant. Which response is the politest?",
+      "textHtml": "A customer receives the wrong meal in a restaurant. Which response is the politest?",
+      "images": [],
+      "options": [
+        "Take this away immediately.",
+        "This restaurant is terrible.",
+        "Nobody here can do their job properly.",
+        "Excuse me, I think there’s been a mistake with my order.",
+        "I’ll never speak politely again."
+      ],
+      "optionsHtml": [
+        "Take this away immediately.",
+        "This restaurant is terrible.",
+        "Nobody here can do their job properly.",
+        "Excuse me, I think there’s been a mistake with my order.",
+        "I’ll never speak politely again."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_66",
+      "number": 66,
+      "text": "Choose the correct sentence with the past perfect.",
+      "textHtml": "Choose the correct sentence with the past perfect.",
+      "images": [],
+      "options": [
+        "By the time we arrived, the film was already start.",
+        "By the time we arrived, the film already started.",
+        "By the time we arrived, the film has already started.",
+        "By the time we arrived, the film had start already.",
+        "By the time we arrived, the film had already started."
+      ],
+      "optionsHtml": [
+        "By the time we arrived, the film was already start.",
+        "By the time we arrived, the film already started.",
+        "By the time we arrived, the film has already started.",
+        "By the time we arrived, the film had start already.",
+        "By the time we arrived, the film had already started."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_67",
+      "number": 67,
+      "text": "A teenager spends too much money on unnecessary things and later cannot afford important items. What advice is the most reasonable?",
+      "textHtml": "A teenager spends too much money on unnecessary things and later cannot afford important items. What advice is the most reasonable?",
+      "images": [],
+      "options": [
+        "He should borrow money every week.",
+        "He should buy more expensive products immediately.",
+        "He should stop planning his finances.",
+        "He should avoid thinking about money completely.",
+        "He should learn to balance spending and saving money."
+      ],
+      "optionsHtml": [
+        "He should borrow money every week.",
+        "He should buy more expensive products immediately.",
+        "He should stop planning his finances.",
+        "He should avoid thinking about money completely.",
+        "He should learn to balance spending and saving money."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_68",
+      "number": 68,
+      "text": "A student writes a blog about achieving an important personal goal after many difficulties. What idea is mainly presented?",
+      "textHtml": "A student writes a blog about achieving an important personal goal after many difficulties. What idea is mainly presented?",
+      "images": [],
+      "options": [
+        "Challenges prevent personal growth completely.",
+        "Success always happens quickly.",
+        "Difficult goals should usually be avoided.",
+        "Persistence and effort can create positive change.",
+        "Effort rarely affects results."
+      ],
+      "optionsHtml": [
+        "Challenges prevent personal growth completely.",
+        "Success always happens quickly.",
+        "Difficult goals should usually be avoided.",
+        "Persistence and effort can create positive change.",
+        "Effort rarely affects results."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_69",
+      "number": 69,
+      "text": "Choose the correct sentence with a relative clause.",
+      "textHtml": "Choose the correct sentence with a relative clause.",
+      "images": [],
+      "options": [
+        "A smartphone is device which helping people.",
+        "A smartphone is a device who helps people communicate.",
+        "A smartphone is device that helping communicate.",
+        "A smartphone is a device where helps communication.",
+        "A smartphone is a device that helps people communicate."
+      ],
+      "optionsHtml": [
+        "A smartphone is device which helping people.",
+        "A smartphone is a device who helps people communicate.",
+        "A smartphone is device that helping communicate.",
+        "A smartphone is a device where helps communication.",
+        "A smartphone is a device that helps people communicate."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_70",
+      "number": 70,
+      "text": "A woman used to dislike public speaking, but after several presentations she became more confident. What does this show?",
+      "textHtml": "A woman used to dislike public speaking, but after several presentations she became more confident. What does this show?",
+      "images": [],
+      "options": [
+        "Fear never changes over time.",
+        "Confidence often develops through experience and practice.",
+        "Public speaking is impossible to improve.",
+        "Mistakes always destroy confidence.",
+        "Communication skills depend only on talent."
+      ],
+      "optionsHtml": [
+        "Fear never changes over time.",
+        "Confidence often develops through experience and practice.",
+        "Public speaking is impossible to improve.",
+        "Mistakes always destroy confidence.",
+        "Communication skills depend only on talent."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_71",
+      "number": 71,
+      "text": "A man gets lost inside a large office building while searching for a meeting room. Which sentence is the politest?",
+      "textHtml": "A man gets lost inside a large office building while searching for a meeting room. Which sentence is the politest?",
+      "images": [],
+      "options": [
+        "Why didn’t someone help me earlier?",
+        "This building makes no sense.",
+        "Could you tell me how to get to Room 214, please?",
+        "Take me there right now.",
+        "I’m tired of walking around here."
+      ],
+      "optionsHtml": [
+        "Why didn’t someone help me earlier?",
+        "This building makes no sense.",
+        "Could you tell me how to get to Room 214, please?",
+        "Take me there right now.",
+        "I’m tired of walking around here."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_72",
+      "number": 72,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "If seeing Sarah tomorrow, I’ll tell her.",
+        "If I will see Sarah tomorrow, I tell her the news.",
+        "If I saw Sarah tomorrow, I’ll tell her the news.",
+        "If I see Sarah tomorrow, I told her the news.",
+        "If I see Sarah tomorrow, I’ll tell her the news."
+      ],
+      "optionsHtml": [
+        "If seeing Sarah tomorrow, I’ll tell her.",
+        "If I will see Sarah tomorrow, I tell her the news.",
+        "If I saw Sarah tomorrow, I’ll tell her the news.",
+        "If I see Sarah tomorrow, I told her the news.",
+        "If I see Sarah tomorrow, I’ll tell her the news."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_73",
+      "number": 73,
+      "text": "A student is preparing a personal profile for an online course application. What information should be included?",
+      "textHtml": "A student is preparing a personal profile for an online course application. What information should be included?",
+      "images": [],
+      "options": [
+        "Shopping lists and prices",
+        "Interests, goals, and personal strengths",
+        "Long political arguments",
+        "Random unrelated jokes",
+        "Complaints about teachers only"
+      ],
+      "optionsHtml": [
+        "Shopping lists and prices",
+        "Interests, goals, and personal strengths",
+        "Long political arguments",
+        "Random unrelated jokes",
+        "Complaints about teachers only"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_74",
+      "number": 74,
+      "text": "Which adjective means “very surprising and impressive”?",
+      "textHtml": "Which adjective means “very surprising and impressive”?",
+      "images": [],
+      "options": [
+        "rude",
+        "awful",
+        "amazing",
+        "ugly",
+        "serious"
+      ],
+      "optionsHtml": [
+        "rude",
+        "awful",
+        "amazing",
+        "ugly",
+        "serious"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_75",
+      "number": 75,
+      "text": "A young employee feels stressed because he works every day without relaxing. What lesson can be learned?",
+      "textHtml": "A young employee feels stressed because he works every day without relaxing. What lesson can be learned?",
+      "images": [],
+      "options": [
+        "Free time prevents success completely.",
+        "A healthy work-life balance is important.",
+        "Rest makes people lazy only.",
+        "Stress always improves performance.",
+        "Work should continue without breaks."
+      ],
+      "optionsHtml": [
+        "Free time prevents success completely.",
+        "A healthy work-life balance is important.",
+        "Rest makes people lazy only.",
+        "Stress always improves performance.",
+        "Work should continue without breaks."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_76",
+      "number": 76,
+      "text": "Choose the correct sentence with reported speech.",
+      "textHtml": "Choose the correct sentence with reported speech.",
+      "images": [],
+      "options": [
+        "She told me that she was feeling nervous.",
+        "She told me that she is feeling nervous yesterday.",
+        "She said me that she nervous.",
+        "She told that she was nervous.",
+        "She says me she nervous yesterday."
+      ],
+      "optionsHtml": [
+        "She told me that she was feeling nervous.",
+        "She told me that she is feeling nervous yesterday.",
+        "She said me that she nervous.",
+        "She told that she was nervous.",
+        "She says me she nervous yesterday."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_77",
+      "number": 77,
+      "text": "A traveller writes online about difficult journeys, unusual experiences, and interesting people he met abroad. What type of writing is this?",
+      "textHtml": "A traveller writes online about difficult journeys, unusual experiences, and interesting people he met abroad. What type of writing is this?",
+      "images": [],
+      "options": [
+        "a business contract",
+        "a scientific report",
+        "a complaint form",
+        "a travel blog",
+        "a formal speech"
+      ],
+      "optionsHtml": [
+        "a business contract",
+        "a scientific report",
+        "a complaint form",
+        "a travel blog",
+        "a formal speech"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_78",
+      "number": 78,
+      "text": "A student wants to improve his pronunciation in English. What is the best method?",
+      "textHtml": "A student wants to improve his pronunciation in English. What is the best method?",
+      "images": [],
+      "options": [
+        "Listening carefully and practising regularly",
+        "Avoiding speaking activities completely",
+        "Memorizing grammar rules only",
+        "Speaking as quickly as possible",
+        "Ignoring sentence stress and sounds"
+      ],
+      "optionsHtml": [
+        "Listening carefully and practising regularly",
+        "Avoiding speaking activities completely",
+        "Memorizing grammar rules only",
+        "Speaking as quickly as possible",
+        "Ignoring sentence stress and sounds"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_79",
+      "number": 79,
+      "text": "Choose the correct sentence with “might”.",
+      "textHtml": "Choose the correct sentence with “might”.",
+      "images": [],
+      "options": [
+        "They might travelling abroad next summer.",
+        "They might travel abroad next summer.",
+        "They might travelled abroad next summer.",
+        "They might to travel abroad next summer.",
+        "They might travels abroad next summer."
+      ],
+      "optionsHtml": [
+        "They might travelling abroad next summer.",
+        "They might travel abroad next summer.",
+        "They might travelled abroad next summer.",
+        "They might to travel abroad next summer.",
+        "They might travels abroad next summer."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_80",
+      "number": 80,
+      "text": "A customer complains politely about poor service and receives help quickly. What does this situation demonstrate?",
+      "textHtml": "A customer complains politely about poor service and receives help quickly. What does this situation demonstrate?",
+      "images": [],
+      "options": [
+        "Respectful communication often leads to positive results.",
+        "Angry behavior is always more effective.",
+        "Complaints should become arguments immediately.",
+        "Employees dislike polite customers.",
+        "Calm discussions usually fail completely."
+      ],
+      "optionsHtml": [
+        "Respectful communication often leads to positive results.",
+        "Angry behavior is always more effective.",
+        "Complaints should become arguments immediately.",
+        "Employees dislike polite customers.",
+        "Calm discussions usually fail completely."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_81",
+      "number": 81,
+      "text": "Read the situation carefully.\nLara always checks her phone while her friends are speaking. One day, her friend stops talking and says, “You never really listen to me anymore.”\nWhat is the MAIN communication problem here?",
+      "textHtml": "Read the situation carefully.<br>Lara always checks her phone while her friends are speaking. One day, her friend stops talking and says, “You never really listen to me anymore.”<br>What is the MAIN communication problem here?",
+      "images": [],
+      "options": [
+        "Her friend dislikes social media completely.",
+        "Lara needs a more expensive phone.",
+        "Technology is affecting face-to-face interaction.",
+        "Mobile phones should be banned everywhere.",
+        "Friends should never discuss feelings."
+      ],
+      "optionsHtml": [
+        "Her friend dislikes social media completely.",
+        "Lara needs a more expensive phone.",
+        "Technology is affecting face-to-face interaction.",
+        "Mobile phones should be banned everywhere.",
+        "Friends should never discuss feelings."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_82",
+      "number": 82,
+      "text": "Choose the sentence with the correct grammar.",
+      "textHtml": "Choose the sentence with the correct grammar.",
+      "images": [],
+      "options": [
+        "She not replied to my email yet.",
+        "She haven’t replied to my email yet.",
+        "She didn’t replied to my email yet.",
+        "She hasn’t replied to my email yet.",
+        "She hasn’t reply to my email yet."
+      ],
+      "optionsHtml": [
+        "She not replied to my email yet.",
+        "She haven’t replied to my email yet.",
+        "She didn’t replied to my email yet.",
+        "She hasn’t replied to my email yet.",
+        "She hasn’t reply to my email yet."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_83",
+      "number": 83,
+      "text": "A man buys a very expensive watch even though he cannot pay his monthly bills afterward.\nWhat does this situation BEST illustrate?",
+      "textHtml": "A man buys a very expensive watch even though he cannot pay his monthly bills afterward.<br>What does this situation BEST illustrate?",
+      "images": [],
+      "options": [
+        "Expensive products always improve people’s lives.",
+        "Poor money management can create bigger problems later.",
+        "Watches are necessary for financial success.",
+        "Saving money is impossible today.",
+        "Bills are less important than appearance."
+      ],
+      "optionsHtml": [
+        "Expensive products always improve people’s lives.",
+        "Poor money management can create bigger problems later.",
+        "Watches are necessary for financial success.",
+        "Saving money is impossible today.",
+        "Bills are less important than appearance."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_84",
+      "number": 84,
+      "text": "Which response BEST shows sympathy?",
+      "textHtml": "Which response BEST shows sympathy?",
+      "images": [],
+      "options": [
+        "You shouldn’t talk about your feelings.",
+        "That’s your problem, not mine.",
+        "I’m sorry you’re having such a difficult time.",
+        "Everybody has worse problems than you.",
+        "Why are you always complaining?"
+      ],
+      "optionsHtml": [
+        "You shouldn’t talk about your feelings.",
+        "That’s your problem, not mine.",
+        "I’m sorry you’re having such a difficult time.",
+        "Everybody has worse problems than you.",
+        "Why are you always complaining?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_85",
+      "number": 85,
+      "text": "A student writes: “I want to apply for the summer job because I’m hardworking, responsible, and I enjoy working with people.”\nWhat type of writing is this from?",
+      "textHtml": "A student writes: “I want to apply for the summer job because I’m hardworking, responsible, and I enjoy working with people.”<br>What type of writing is this from?",
+      "images": [],
+      "options": [
+        "a job application",
+        "a travel diary",
+        "a complaint form",
+        "a story review",
+        "a scientific article"
+      ],
+      "optionsHtml": [
+        "a job application",
+        "a travel diary",
+        "a complaint form",
+        "a story review",
+        "a scientific article"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_86",
+      "number": 86,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "While travelling was home, I lost wallet.",
+        "While I travelling home, I lost my wallet.",
+        "While I was travel home, I lost my wallet.",
+        "While I travelled home, I was lose my wallet.",
+        "While I was travelling home, I lost my wallet."
+      ],
+      "optionsHtml": [
+        "While travelling was home, I lost wallet.",
+        "While I travelling home, I lost my wallet.",
+        "While I was travel home, I lost my wallet.",
+        "While I travelled home, I was lose my wallet.",
+        "While I was travelling home, I lost my wallet."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_87",
+      "number": 87,
+      "text": "A teacher asks students to discuss a problem in pairs before answering in front of the class.\nWhy is this useful?",
+      "textHtml": "A teacher asks students to discuss a problem in pairs before answering in front of the class.<br>Why is this useful?",
+      "images": [],
+      "options": [
+        "Pair work prevents language improvement.",
+        "Pair discussions help students become more confident speakers.",
+        "Students learn better without communication.",
+        "Speaking activities should always be avoided.",
+        "Confidence develops only through exams."
+      ],
+      "optionsHtml": [
+        "Pair work prevents language improvement.",
+        "Pair discussions help students become more confident speakers.",
+        "Students learn better without communication.",
+        "Speaking activities should always be avoided.",
+        "Confidence develops only through exams."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_88",
+      "number": 88,
+      "text": "Which sentence BEST expresses a future arrangement?",
+      "textHtml": "Which sentence BEST expresses a future arrangement?",
+      "images": [],
+      "options": [
+        "We’re meeting our friends after class tomorrow.",
+        "We meet our friends yesterday.",
+        "We’ve met our friends tomorrow.",
+        "We meeting our friends tomorrow.",
+        "We met our friends every tomorrow."
+      ],
+      "optionsHtml": [
+        "We’re meeting our friends after class tomorrow.",
+        "We meet our friends yesterday.",
+        "We’ve met our friends tomorrow.",
+        "We meeting our friends tomorrow.",
+        "We met our friends every tomorrow."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_89",
+      "number": 89,
+      "text": "A tourist visits another country and tries traditional food, learns local customs, and speaks to local people.\nWhat is the MOST positive result of this experience?",
+      "textHtml": "A tourist visits another country and tries traditional food, learns local customs, and speaks to local people.<br>What is the MOST positive result of this experience?",
+      "images": [],
+      "options": [
+        "Foreign cultures are too confusing to understand.",
+        "Travelling makes communication impossible.",
+        "Tourists should avoid local traditions.",
+        "Cultural experiences help people become more open-minded.",
+        "Speaking to local people is unnecessary."
+      ],
+      "optionsHtml": [
+        "Foreign cultures are too confusing to understand.",
+        "Travelling makes communication impossible.",
+        "Tourists should avoid local traditions.",
+        "Cultural experiences help people become more open-minded.",
+        "Speaking to local people is unnecessary."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_90",
+      "number": 90,
+      "text": "Which sentence sounds MOST polite in a shop?",
+      "textHtml": "Which sentence sounds MOST polite in a shop?",
+      "images": [],
+      "options": [
+        "Could I try this jacket on, please?",
+        "Give me that jacket now.",
+        "This shop is too slow.",
+        "Why are your clothes so expensive?",
+        "Bring me another size immediately."
+      ],
+      "optionsHtml": [
+        "Could I try this jacket on, please?",
+        "Give me that jacket now.",
+        "This shop is too slow.",
+        "Why are your clothes so expensive?",
+        "Bring me another size immediately."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_91",
+      "number": 91,
+      "text": "A student studies English vocabulary every day for six months and notices major improvement.\nWhich idea does this situation support?",
+      "textHtml": "A student studies English vocabulary every day for six months and notices major improvement.<br>Which idea does this situation support?",
+      "images": [],
+      "options": [
+        "Vocabulary learning is usually useless.",
+        "Small regular effort can create long-term progress.",
+        "Success depends only on natural talent.",
+        "Language learning should happen quickly only.",
+        "Daily practice causes confusion."
+      ],
+      "optionsHtml": [
+        "Vocabulary learning is usually useless.",
+        "Small regular effort can create long-term progress.",
+        "Success depends only on natural talent.",
+        "Language learning should happen quickly only.",
+        "Daily practice causes confusion."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_92",
+      "number": 92,
+      "text": "Choose the correct sentence with “used to”.",
+      "textHtml": "Choose the correct sentence with “used to”.",
+      "images": [],
+      "options": [
+        "My brother using to be shy.",
+        "My brother use to was very shy.",
+        "My brother used be very shy.",
+        "My brother was use to shy.",
+        "My brother used to be very shy."
+      ],
+      "optionsHtml": [
+        "My brother using to be shy.",
+        "My brother use to was very shy.",
+        "My brother used be very shy.",
+        "My brother was use to shy.",
+        "My brother used to be very shy."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_93",
+      "number": 93,
+      "text": "A customer complains aggressively in a restaurant, while another customer explains the problem calmly.\nWho is more likely to receive helpful service?",
+      "textHtml": "A customer complains aggressively in a restaurant, while another customer explains the problem calmly.<br>Who is more likely to receive helpful service?",
+      "images": [],
+      "options": [
+        "Neither customer",
+        "The angrier customer automatically",
+        "The customer who communicates respectfully",
+        "The quieter customer only",
+        "The customer who refuses to explain the issue"
+      ],
+      "optionsHtml": [
+        "Neither customer",
+        "The angrier customer automatically",
+        "The customer who communicates respectfully",
+        "The quieter customer only",
+        "The customer who refuses to explain the issue"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_94",
+      "number": 94,
+      "text": "A woman keeps postponing important tasks until the last minute and constantly feels stressed.\nWhat advice is BEST for her?",
+      "textHtml": "A woman keeps postponing important tasks until the last minute and constantly feels stressed.<br>What advice is BEST for her?",
+      "images": [],
+      "options": [
+        "She should ignore deadlines.",
+        "She should sleep less every night.",
+        "She should stop making plans completely.",
+        "She should avoid responsibility.",
+        "She should improve her time-management habits."
+      ],
+      "optionsHtml": [
+        "She should ignore deadlines.",
+        "She should sleep less every night.",
+        "She should stop making plans completely.",
+        "She should avoid responsibility.",
+        "She should improve her time-management habits."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_95",
+      "number": 95,
+      "text": "Choose the sentence with the correct reported speech.",
+      "textHtml": "Choose the sentence with the correct reported speech.",
+      "images": [],
+      "options": [
+        "He said that he had lost his keys.",
+        "He said that he has lost his keys yesterday.",
+        "He told that he lost his keys.",
+        "He said he had lose his keys.",
+        "He says that lost his keys."
+      ],
+      "optionsHtml": [
+        "He said that he had lost his keys.",
+        "He said that he has lost his keys yesterday.",
+        "He told that he lost his keys.",
+        "He said he had lose his keys.",
+        "He says that lost his keys."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_96",
+      "number": 96,
+      "text": "A student writes a review about a book and explains both positive and negative points.\nWhy is this a strong review?",
+      "textHtml": "A student writes a review about a book and explains both positive and negative points.<br>Why is this a strong review?",
+      "images": [],
+      "options": [
+        "Balanced opinions make writing more believable.",
+        "Reviews should only include praise.",
+        "Negative opinions are always wrong.",
+        "Book reviews should avoid personal ideas.",
+        "Readers dislike detailed explanations."
+      ],
+      "optionsHtml": [
+        "Balanced opinions make writing more believable.",
+        "Reviews should only include praise.",
+        "Negative opinions are always wrong.",
+        "Book reviews should avoid personal ideas.",
+        "Readers dislike detailed explanations."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_97",
+      "number": 97,
+      "text": "Which sentence BEST expresses advice?",
+      "textHtml": "Which sentence BEST expresses advice?",
+      "images": [],
+      "options": [
+        "You should speaking more confidently.",
+        "You should speak more confidently during presentations.",
+        "You should to speak confidently.",
+        "You speaking confidently during presentations.",
+        "You should spoke confidently yesterday."
+      ],
+      "optionsHtml": [
+        "You should speaking more confidently.",
+        "You should speak more confidently during presentations.",
+        "You should to speak confidently.",
+        "You speaking confidently during presentations.",
+        "You should spoke confidently yesterday."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_98",
+      "number": 98,
+      "text": "A student joins a gym because she wants to become healthier and more energetic.\nWhich topic does this situation relate to MOST?",
+      "textHtml": "A student joins a gym because she wants to become healthier and more energetic.<br>Which topic does this situation relate to MOST?",
+      "images": [],
+      "options": [
+        "travel and tourism",
+        "health and fitness",
+        "inventions and discoveries",
+        "complaints and services",
+        "shopping and money"
+      ],
+      "optionsHtml": [
+        "travel and tourism",
+        "health and fitness",
+        "inventions and discoveries",
+        "complaints and services",
+        "shopping and money"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_99",
+      "number": 99,
+      "text": "A teenager spends hours comparing himself to celebrities online and begins losing confidence.\nWhat lesson does this situation teach?",
+      "textHtml": "A teenager spends hours comparing himself to celebrities online and begins losing confidence.<br>What lesson does this situation teach?",
+      "images": [],
+      "options": [
+        "Constant comparison can negatively affect self-esteem.",
+        "Celebrities never experience difficulties.",
+        "Social media always improves confidence.",
+        "Online popularity is the most important goal.",
+        "Famous lifestyles are realistic for everyone."
+      ],
+      "optionsHtml": [
+        "Constant comparison can negatively affect self-esteem.",
+        "Celebrities never experience difficulties.",
+        "Social media always improves confidence.",
+        "Online popularity is the most important goal.",
+        "Famous lifestyles are realistic for everyone."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_100",
+      "number": 100,
+      "text": "Choose the correct second conditional sentence.",
+      "textHtml": "Choose the correct second conditional sentence.",
+      "images": [],
+      "options": [
+        "If having enough money, I would travel world.",
+        "If I have enough money, I would travel around the world.",
+        "If I had enough money, I will travel around the world.",
+        "If I would have enough money, I travelled around the world.",
+        "If I had enough money, I would travel around the world."
+      ],
+      "optionsHtml": [
+        "If having enough money, I would travel world.",
+        "If I have enough money, I would travel around the world.",
+        "If I had enough money, I will travel around the world.",
+        "If I would have enough money, I travelled around the world.",
+        "If I had enough money, I would travel around the world."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_101",
+      "number": 101,
+      "text": "A student is preparing for a speaking exam. Instead of memorizing every sentence, her teacher advises her to focus on communicating naturally.\nWhy is this good advice?",
+      "textHtml": "A student is preparing for a speaking exam. Instead of memorizing every sentence, her teacher advises her to focus on communicating naturally.<br>Why is this good advice?",
+      "images": [],
+      "options": [
+        "Memorization always improves fluency.",
+        "Grammar should never be studied.",
+        "Speaking exams only test pronunciation.",
+        "Students should avoid spontaneous answers.",
+        "Real communication is more important than perfect memorization."
+      ],
+      "optionsHtml": [
+        "Memorization always improves fluency.",
+        "Grammar should never be studied.",
+        "Speaking exams only test pronunciation.",
+        "Students should avoid spontaneous answers.",
+        "Real communication is more important than perfect memorization."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_102",
+      "number": 102,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "They’ve already booked their holiday tickets.",
+        "They already booked have their holiday tickets.",
+        "They’ve already book their holiday tickets.",
+        "They have already booking tickets.",
+        "They already have bookeded tickets."
+      ],
+      "optionsHtml": [
+        "They’ve already booked their holiday tickets.",
+        "They already booked have their holiday tickets.",
+        "They’ve already book their holiday tickets.",
+        "They have already booking tickets.",
+        "They already have bookeded tickets."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_103",
+      "number": 103,
+      "text": "A man constantly checks his phone while eating dinner with friends. Eventually, nobody wants to invite him anymore.\nWhat is the MAIN problem?",
+      "textHtml": "A man constantly checks his phone while eating dinner with friends. Eventually, nobody wants to invite him anymore.<br>What is the MAIN problem?",
+      "images": [],
+      "options": [
+        "Friends should ignore bad manners.",
+        "His phone is too old.",
+        "Dinner conversations are unnecessary.",
+        "His behavior damages social communication.",
+        "Technology always improves relationships."
+      ],
+      "optionsHtml": [
+        "Friends should ignore bad manners.",
+        "His phone is too old.",
+        "Dinner conversations are unnecessary.",
+        "His behavior damages social communication.",
+        "Technology always improves relationships."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_104",
+      "number": 104,
+      "text": "Which sentence is the MOST polite request?",
+      "textHtml": "Which sentence is the MOST polite request?",
+      "images": [],
+      "options": [
+        "Why is this form so confusing?",
+        "Fill this form for me now.",
+        "Could you help me with this form, please?",
+        "Do this immediately.",
+        "You should finish this for me."
+      ],
+      "optionsHtml": [
+        "Why is this form so confusing?",
+        "Fill this form for me now.",
+        "Could you help me with this form, please?",
+        "Do this immediately.",
+        "You should finish this for me."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_105",
+      "number": 105,
+      "text": "A traveler visits a foreign country and tries to speak the local language even when making mistakes.\nWhat positive quality does this show?",
+      "textHtml": "A traveler visits a foreign country and tries to speak the local language even when making mistakes.<br>What positive quality does this show?",
+      "images": [],
+      "options": [
+        "fear of learning",
+        "confidence and willingness to communicate",
+        "dislike of other cultures",
+        "refusal to improve",
+        "impatience with communication"
+      ],
+      "optionsHtml": [
+        "fear of learning",
+        "confidence and willingness to communicate",
+        "dislike of other cultures",
+        "refusal to improve",
+        "impatience with communication"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_106",
+      "number": 106,
+      "text": "Choose the correct sentence with the passive voice.",
+      "textHtml": "Choose the correct sentence with the passive voice.",
+      "images": [],
+      "options": [
+        "The email was send yesterday morning.",
+        "The email sent yesterday morning.",
+        "The email was sent yesterday morning.",
+        "The email is sent yesterday morning.",
+        "The email sending yesterday morning."
+      ],
+      "optionsHtml": [
+        "The email was send yesterday morning.",
+        "The email sent yesterday morning.",
+        "The email was sent yesterday morning.",
+        "The email is sent yesterday morning.",
+        "The email sending yesterday morning."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_107",
+      "number": 107,
+      "text": "A woman wants to change her unhealthy lifestyle after feeling tired every day.\nWhich action would help her MOST?",
+      "textHtml": "A woman wants to change her unhealthy lifestyle after feeling tired every day.<br>Which action would help her MOST?",
+      "images": [],
+      "options": [
+        "spending more time online habits.",
+        "sleeping less every night",
+        "avoiding physical activity completely",
+        "exercising regularly and improving eating.",
+        "eating fast food more frequently"
+      ],
+      "optionsHtml": [
+        "spending more time online habits.",
+        "sleeping less every night",
+        "avoiding physical activity completely",
+        "exercising regularly and improving eating.",
+        "eating fast food more frequently"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_108",
+      "number": 108,
+      "text": "A student receives constructive criticism from his teacher about his writing.\nWhat is the BEST response?",
+      "textHtml": "A student receives constructive criticism from his teacher about his writing.<br>What is the BEST response?",
+      "images": [],
+      "options": [
+        "Use the feedback to improve future writing.",
+        "Ignore all comments completely.",
+        "Stop writing permanently.",
+        "Argue with the teacher aggressively.",
+        "Avoid submitting assignments again."
+      ],
+      "optionsHtml": [
+        "Use the feedback to improve future writing.",
+        "Ignore all comments completely.",
+        "Stop writing permanently.",
+        "Argue with the teacher aggressively.",
+        "Avoid submitting assignments again."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_109",
+      "number": 109,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "While we were walking home, it started raining.",
+        "While we walking home, it started raining.",
+        "While we were walk home, it started raining.",
+        "While walking we home, it started raining.",
+        "While we walked home, it was start raining."
+      ],
+      "optionsHtml": [
+        "While we were walking home, it started raining.",
+        "While we walking home, it started raining.",
+        "While we were walk home, it started raining.",
+        "While walking we home, it started raining.",
+        "While we walked home, it was start raining."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_110",
+      "number": 110,
+      "text": "A customer receives terrible service at a hotel but stays calm while explaining the issue.\nWhy is this usually effective?",
+      "textHtml": "A customer receives terrible service at a hotel but stays calm while explaining the issue.<br>Why is this usually effective?",
+      "images": [],
+      "options": [
+        "Employees dislike polite behavior.",
+        "Angry customers are always respected more.",
+        "Calm communication increases the chance of solving problems.",
+        "Complaints should become arguments immediately.",
+        "Problems cannot be solved through discussion."
+      ],
+      "optionsHtml": [
+        "Employees dislike polite behavior.",
+        "Angry customers are always respected more.",
+        "Calm communication increases the chance of solving problems.",
+        "Complaints should become arguments immediately.",
+        "Problems cannot be solved through discussion."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_111",
+      "number": 111,
+      "text": "A teenager spends hours comparing himself to celebrities online and begins losing confidence.\nWhat lesson does this situation teach?",
+      "textHtml": "A teenager spends hours comparing himself to celebrities online and begins losing confidence.<br>What lesson does this situation teach?",
+      "images": [],
+      "options": [
+        "Online popularity is the most important goal.",
+        "Celebrities never experience difficulties.",
+        "Social media always improves confidence.",
+        "Constant comparison can negatively affect self-esteem.",
+        "Famous lifestyles are realistic for everyone."
+      ],
+      "optionsHtml": [
+        "Online popularity is the most important goal.",
+        "Celebrities never experience difficulties.",
+        "Social media always improves confidence.",
+        "Constant comparison can negatively affect self-esteem.",
+        "Famous lifestyles are realistic for everyone."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_112",
+      "number": 112,
+      "text": "Choose the correct sentence with “might”.",
+      "textHtml": "Choose the correct sentence with “might”.",
+      "images": [],
+      "options": [
+        "We might moves another city.",
+        "We might moving to another city next year.",
+        "We might moved to another city next year.",
+        "We might to move next year.",
+        "We might move to another city next year."
+      ],
+      "optionsHtml": [
+        "We might moves another city.",
+        "We might moving to another city next year.",
+        "We might moved to another city next year.",
+        "We might to move next year.",
+        "We might move to another city next year."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_113",
+      "number": 113,
+      "text": "A student writes a review of a book and explains both strengths and weaknesses.\nWhy does this improve the review?",
+      "textHtml": "A student writes a review of a book and explains both strengths and weaknesses.<br>Why does this improve the review?",
+      "images": [],
+      "options": [
+        "Balanced opinions make reviews more believable.",
+        "Reviews should contain only positive comments.",
+        "Readers dislike detailed explanations.",
+        "Negative opinions are always incorrect.",
+        "Reviews should avoid personal thoughts."
+      ],
+      "optionsHtml": [
+        "Balanced opinions make reviews more believable.",
+        "Reviews should contain only positive comments.",
+        "Readers dislike detailed explanations.",
+        "Negative opinions are always incorrect.",
+        "Reviews should avoid personal thoughts."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_114",
+      "number": 114,
+      "text": "A man used to avoid exercise completely, but now he runs every morning before work.\nWhat does this suggest?",
+      "textHtml": "A man used to avoid exercise completely, but now he runs every morning before work.<br>What does this suggest?",
+      "images": [],
+      "options": [
+        "Morning exercise is unhealthy.",
+        "Exercise creates more stress than benefits.",
+        "People never change routines successfully.",
+        "Positive habits can develop over time.",
+        "Healthy lifestyles are impossible to maintain."
+      ],
+      "optionsHtml": [
+        "Morning exercise is unhealthy.",
+        "Exercise creates more stress than benefits.",
+        "People never change routines successfully.",
+        "Positive habits can develop over time.",
+        "Healthy lifestyles are impossible to maintain."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_115",
+      "number": 115,
+      "text": "Choose the correct second conditional sentence.",
+      "textHtml": "Choose the correct second conditional sentence.",
+      "images": [],
+      "options": [
+        "If I were more confident, I would speak English more often.",
+        "If I am more confident, I would speak English more often.",
+        "If I were more confident, I will speak English more often.",
+        "If I would be more confident, I spoke English more often.",
+        "If being more confident, I would speak English."
+      ],
+      "optionsHtml": [
+        "If I were more confident, I would speak English more often.",
+        "If I am more confident, I would speak English more often.",
+        "If I were more confident, I will speak English more often.",
+        "If I would be more confident, I spoke English more often.",
+        "If being more confident, I would speak English."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_116",
+      "number": 116,
+      "text": "A tourist cannot understand directions inside a large museum.\nWhich question is MOST appropriate?",
+      "textHtml": "A tourist cannot understand directions inside a large museum.<br>Which question is MOST appropriate?",
+      "images": [],
+      "options": [
+        "I’m tired of walking around here.",
+        "Why is this museum so confusing?",
+        "Take me to the exit immediately.",
+        "Nobody explained this building properly.",
+        "Excuse me, could you show me where the exit is?"
+      ],
+      "optionsHtml": [
+        "I’m tired of walking around here.",
+        "Why is this museum so confusing?",
+        "Take me to the exit immediately.",
+        "Nobody explained this building properly.",
+        "Excuse me, could you show me where the exit is?"
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_117",
+      "number": 117,
+      "text": "A student keeps postponing important assignments until the final night and feels stressed every week.\nWhat is the main problem?",
+      "textHtml": "A student keeps postponing important assignments until the final night and feels stressed every week.<br>What is the main problem?",
+      "images": [],
+      "options": [
+        "poor time management",
+        "excessive exercise",
+        "too much travelling",
+        "strong communication skills",
+        "healthy study habits"
+      ],
+      "optionsHtml": [
+        "poor time management",
+        "excessive exercise",
+        "too much travelling",
+        "strong communication skills",
+        "healthy study habits"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_118",
+      "number": 118,
+      "text": "Choose the correct sentence in reported speech.",
+      "textHtml": "Choose the correct sentence in reported speech.",
+      "images": [],
+      "options": [
+        "She said that she has finished the project yesterday.",
+        "She said that she had finished the project.",
+        "She told that she had finished the project.",
+        "She said she had finish the project.",
+        "She says that finished project."
+      ],
+      "optionsHtml": [
+        "She said that she has finished the project yesterday.",
+        "She said that she had finished the project.",
+        "She told that she had finished the project.",
+        "She said she had finish the project.",
+        "She says that finished project."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_119",
+      "number": 119,
+      "text": "A traveler writes online about unusual journeys, cultural experiences, and problems during holidays.\nWhat kind of text is this?",
+      "textHtml": "A traveler writes online about unusual journeys, cultural experiences, and problems during holidays.<br>What kind of text is this?",
+      "images": [],
+      "options": [
+        "a travel blog",
+        "a scientific report",
+        "a complaint receipt",
+        "a business contract",
+        "a formal speech"
+      ],
+      "optionsHtml": [
+        "a travel blog",
+        "a scientific report",
+        "a complaint receipt",
+        "a business contract",
+        "a formal speech"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_120",
+      "number": 120,
+      "text": "A student practises pronunciation by listening carefully to stress and intonation patterns.\nWhy is this important?",
+      "textHtml": "A student practises pronunciation by listening carefully to stress and intonation patterns.<br>Why is this important?",
+      "images": [],
+      "options": [
+        "Intonation is unnecessary in spoken English.",
+        "Pronunciation has no effect on understanding.",
+        "Correct stress helps communication sound clearer and more natural.",
+        "Vocabulary is more important than communication.",
+        "Sentence stress changes grammar rules completely."
+      ],
+      "optionsHtml": [
+        "Intonation is unnecessary in spoken English.",
+        "Pronunciation has no effect on understanding.",
+        "Correct stress helps communication sound clearer and more natural.",
+        "Vocabulary is more important than communication.",
+        "Sentence stress changes grammar rules completely."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_121",
+      "number": 121,
+      "text": "A student is speaking English with a foreign visitor. She does not understand one sentence clearly.\nWhat is the BEST thing for her to say?",
+      "textHtml": "A student is speaking English with a foreign visitor. She does not understand one sentence clearly.<br>What is the BEST thing for her to say?",
+      "images": [],
+      "options": [
+        "Sorry, could you repeat that more slowly, please?",
+        "Your English is impossible to understand.",
+        "Never mind, I’ll ignore it.",
+        "Stop talking for a moment.",
+        "Why do you speak so strangely?"
+      ],
+      "optionsHtml": [
+        "Sorry, could you repeat that more slowly, please?",
+        "Your English is impossible to understand.",
+        "Never mind, I’ll ignore it.",
+        "Stop talking for a moment.",
+        "Why do you speak so strangely?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_122",
+      "number": 122,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "I knew my best friend since primary school.",
+        "I know my best friend since primary school.",
+        "I’ve know my best friend since primary school.",
+        "I’ve known my best friend since primary school.",
+        "I knowing my best friend since school."
+      ],
+      "optionsHtml": [
+        "I knew my best friend since primary school.",
+        "I know my best friend since primary school.",
+        "I’ve know my best friend since primary school.",
+        "I’ve known my best friend since primary school.",
+        "I knowing my best friend since school."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_123",
+      "number": 123,
+      "text": "A traveler visits another country and notices that people greet each other differently there.\nWhat does this experience mainly improve?",
+      "textHtml": "A traveler visits another country and notices that people greet each other differently there.<br>What does this experience mainly improve?",
+      "images": [],
+      "options": [
+        "cultural understanding",
+        "mathematical ability",
+        "driving skills",
+        "scientific knowledge",
+        "physical strength"
+      ],
+      "optionsHtml": [
+        "cultural understanding",
+        "mathematical ability",
+        "driving skills",
+        "scientific knowledge",
+        "physical strength"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_124",
+      "number": 124,
+      "text": "A student is writing a book review. Which detail would make the review more interesting?",
+      "textHtml": "A student is writing a book review. Which detail would make the review more interesting?",
+      "images": [],
+      "options": [
+        "discussing unrelated topics only",
+        "copying the entire story exactly",
+        "writing only one short sentence",
+        "avoiding personal opinions completely",
+        "explaining why certain characters felt realistic"
+      ],
+      "optionsHtml": [
+        "discussing unrelated topics only",
+        "copying the entire story exactly",
+        "writing only one short sentence",
+        "avoiding personal opinions completely",
+        "explaining why certain characters felt realistic"
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_125",
+      "number": 125,
+      "text": "Choose the correct sentence with “too” and “enough”.",
+      "textHtml": "Choose the correct sentence with “too” and “enough”.",
+      "images": [],
+      "options": [
+        "This bag is too heavy for me to carry.",
+        "This bag too heavy for me carry.",
+        "This bag is heavy enough too carry.",
+        "This bag too is heavy enough.",
+        "This bag is enough heavy carry."
+      ],
+      "optionsHtml": [
+        "This bag is too heavy for me to carry.",
+        "This bag too heavy for me carry.",
+        "This bag is heavy enough too carry.",
+        "This bag too is heavy enough.",
+        "This bag is enough heavy carry."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_126",
+      "number": 126,
+      "text": "A young employee arrives late to work almost every day.\nWhich advice is MOST suitable?",
+      "textHtml": "A young employee arrives late to work almost every day.<br>Which advice is MOST suitable?",
+      "images": [],
+      "options": [
+        "He should ignore workplace rules completely.",
+        "He should improve his daily routine and time management.",
+        "He should sleep during work hours.",
+        "He should stop communicating with colleagues.",
+        "He should avoid responsibility permanently."
+      ],
+      "optionsHtml": [
+        "He should ignore workplace rules completely.",
+        "He should improve his daily routine and time management.",
+        "He should sleep during work hours.",
+        "He should stop communicating with colleagues.",
+        "He should avoid responsibility permanently."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_127",
+      "number": 127,
+      "text": "A customer receives the wrong coffee order in a café.\nWhich sentence is the Politest complaint?",
+      "textHtml": "A customer receives the wrong coffee order in a café.<br>Which sentence is the Politest complaint?",
+      "images": [],
+      "options": [
+        "Excuse me, I think I ordered a latte, not a cappuccino.",
+        "This café never does anything correctly.",
+        "Take this away right now.",
+        "Your service is embarrassing.",
+        "Nobody here understands simple orders."
+      ],
+      "optionsHtml": [
+        "Excuse me, I think I ordered a latte, not a cappuccino.",
+        "This café never does anything correctly.",
+        "Take this away right now.",
+        "Your service is embarrassing.",
+        "Nobody here understands simple orders."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_128",
+      "number": 128,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "She watched TV when the lights were going out.",
+        "She watching TV when the lights went out.",
+        "She was watch TV when lights went out.",
+        "She was watching TV when the lights went out.",
+        "She was watching TV when lights gone out."
+      ],
+      "optionsHtml": [
+        "She watched TV when the lights were going out.",
+        "She watching TV when the lights went out.",
+        "She was watch TV when lights went out.",
+        "She was watching TV when the lights went out.",
+        "She was watching TV when lights gone out."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_129",
+      "number": 129,
+      "text": "A student practises pronunciation by repeating difficult words and sentence stress patterns.\nWhy is this useful?",
+      "textHtml": "A student practises pronunciation by repeating difficult words and sentence stress patterns.<br>Why is this useful?",
+      "images": [],
+      "options": [
+        "Grammar is the only important skill in communication.",
+        "Pronunciation has no effect on speaking ability.",
+        "Clear pronunciation improves communication and understanding.",
+        "Stress and intonation confuse listeners.",
+        "Vocabulary matters more than speaking clearly."
+      ],
+      "optionsHtml": [
+        "Grammar is the only important skill in communication.",
+        "Pronunciation has no effect on speaking ability.",
+        "Clear pronunciation improves communication and understanding.",
+        "Stress and intonation confuse listeners.",
+        "Vocabulary matters more than speaking clearly."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_130",
+      "number": 130,
+      "text": "A man spends all his time working and never relaxes with friends or family.\nWhat is the biggest risk of this lifestyle?",
+      "textHtml": "A man spends all his time working and never relaxes with friends or family.<br>What is the biggest risk of this lifestyle?",
+      "images": [],
+      "options": [
+        "too much free time balance",
+        "excessive travel opportunities",
+        "improved communication skills",
+        "stress and unhealthy work-life",
+        "stronger social relationships"
+      ],
+      "optionsHtml": [
+        "too much free time balance",
+        "excessive travel opportunities",
+        "improved communication skills",
+        "stress and unhealthy work-life ",
+        "stronger social relationships"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_131",
+      "number": 131,
+      "text": "Choose the correct sentence with a defining relative clause.",
+      "textHtml": "Choose the correct sentence with a defining relative clause.",
+      "images": [],
+      "options": [
+        "A mechanic is a person who repairs cars.",
+        "A mechanic is a person which repairs cars.",
+        "A mechanic is person who repairs cars.",
+        "A mechanic is a person where repairs cars.",
+        "A mechanic is person repairs cars."
+      ],
+      "optionsHtml": [
+        "A mechanic is a person who repairs cars.",
+        "A mechanic is a person which repairs cars.",
+        "A mechanic is person who repairs cars.",
+        "A mechanic is a person where repairs cars.",
+        "A mechanic is person repairs cars."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_132",
+      "number": 132,
+      "text": "A student is nervous before making a phone call in English.\nWhat strategy would help MOST?",
+      "textHtml": "A student is nervous before making a phone call in English.<br>What strategy would help MOST?",
+      "images": [],
+      "options": [
+        "preparing useful phrases before calling",
+        "avoiding phone conversations completely",
+        "speaking as fast as possible",
+        "memorizing unrelated vocabulary lists",
+        "refusing to answer questions naturally"
+      ],
+      "optionsHtml": [
+        "preparing useful phrases before calling",
+        "avoiding phone conversations completely",
+        "speaking as fast as possible",
+        "memorizing unrelated vocabulary lists",
+        "refusing to answer questions naturally"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_133",
+      "number": 133,
+      "text": "A traveler loses his passport during a holiday abroad.\nWhat is the FIRST sensible action?",
+      "textHtml": "A traveler loses his passport during a holiday abroad.<br>What is the FIRST sensible action?",
+      "images": [],
+      "options": [
+        "buy another flight immediately",
+        "contact local authorities or the embassy calmly",
+        "ignore the situation completely",
+        "continue sightseeing normally",
+        "avoid asking anyone for help"
+      ],
+      "optionsHtml": [
+        "buy another flight immediately",
+        "contact local authorities or the embassy calmly",
+        "ignore the situation completely",
+        "continue sightseeing normally",
+        "avoid asking anyone for help"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_134",
+      "number": 134,
+      "text": "Choose the correct passive sentence.",
+      "textHtml": "Choose the correct passive sentence.",
+      "images": [],
+      "options": [
+        "The invitations were sent yesterday evening.",
+        "The invitations sent yesterday evening.",
+        "The invitations were send yesterday evening.",
+        "The invitations are sent yesterday evening.",
+        "The invitations sending yesterday evening."
+      ],
+      "optionsHtml": [
+        "The invitations were sent yesterday evening.",
+        "The invitations sent yesterday evening.",
+        "The invitations were send yesterday evening.",
+        "The invitations are sent yesterday evening.",
+        "The invitations sending yesterday evening."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_135",
+      "number": 135,
+      "text": "A student joins a discussion group even though she feels shy speaking English.\nWhat positive result will she MOST likely gain?",
+      "textHtml": "A student joins a discussion group even though she feels shy speaking English.<br>What positive result will she MOST likely gain?",
+      "images": [],
+      "options": [
+        "greater confidence through real communication practice",
+        "worse listening skills",
+        "less interest in language learning",
+        "confusion about grammar rules",
+        "weaker speaking ability"
+      ],
+      "optionsHtml": [
+        "greater confidence through real communication practice",
+        "worse listening skills",
+        "less interest in language learning",
+        "confusion about grammar rules",
+        "weaker speaking ability"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_136",
+      "number": 136,
+      "text": "A woman wants to save money for future travel plans.\nWhich action would help her MOST?",
+      "textHtml": "A woman wants to save money for future travel plans.<br>Which action would help her MOST?",
+      "images": [],
+      "options": [
+        "ignoring monthly expenses",
+        "buying expensive items weekly",
+        "avoiding financial planning",
+        "borrowing money regularly",
+        "reducing unnecessary spending"
+      ],
+      "optionsHtml": [
+        "ignoring monthly expenses",
+        "buying expensive items weekly",
+        "avoiding financial planning",
+        "borrowing money regularly",
+        "reducing unnecessary spending"
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_137",
+      "number": 137,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "If the weather improves, we’ll go hiking tomorrow.",
+        "If the weather will improve, we’ll go hiking tomorrow.",
+        "If the weather improved, we’ll go hiking tomorrow.",
+        "If the weather improves, we went hiking tomorrow.",
+        "If improving weather, we’ll go hiking."
+      ],
+      "optionsHtml": [
+        "If the weather improves, we’ll go hiking tomorrow.",
+        "If the weather will improve, we’ll go hiking tomorrow.",
+        "If the weather improved, we’ll go hiking tomorrow.",
+        "If the weather improves, we went hiking tomorrow.",
+        "If improving weather, we’ll go hiking."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_138",
+      "number": 138,
+      "text": "A teacher asks students to compare life today with life in the past.\nWhich grammar structure is MOST connected to this topic?",
+      "textHtml": "A teacher asks students to compare life today with life in the past.<br>Which grammar structure is MOST connected to this topic?",
+      "images": [],
+      "options": [
+        "used to",
+        "future perfect",
+        "passive infinitive",
+        "reported commands",
+        "modal deduction"
+      ],
+      "optionsHtml": [
+        "used to",
+        "future perfect",
+        "passive infinitive",
+        "reported commands",
+        "modal deduction"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_139",
+      "number": 139,
+      "text": "A customer receives poor service but explains the problem respectfully instead of becoming angry.\nWhat communication skill is demonstrated?",
+      "textHtml": "A customer receives poor service but explains the problem respectfully instead of becoming angry.<br>What communication skill is demonstrated?",
+      "images": [],
+      "options": [
+        "dishonest communication",
+        "aggressive persuasion",
+        "emotional avoidance",
+        "polite problem-solving",
+        "passive listening only"
+      ],
+      "optionsHtml": [
+        "dishonest communication",
+        "aggressive persuasion",
+        "emotional avoidance",
+        "polite problem-solving",
+        "passive listening only"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_140",
+      "number": 140,
+      "text": "A student writes an online post explaining why smartphones are one of the most useful inventions ever created.\nWhat type of writing is this MOST likely?",
+      "textHtml": "A student writes an online post explaining why smartphones are one of the most useful inventions ever created.<br>What type of writing is this MOST likely?",
+      "images": [],
+      "options": [
+        "an opinion post",
+        "a travel diary",
+        "a complaint receipt",
+        "a formal invitation",
+        "a job contract"
+      ],
+      "optionsHtml": [
+        "an opinion post",
+        "a travel diary",
+        "a complaint receipt",
+        "a formal invitation",
+        "a job contract"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_141",
+      "number": 141,
+      "text": "Read the short dialogue.\n— I’m going to a friend’s wedding next week.\n— Really? What are you going to wear?\nWhat is the dialogue mainly about?",
+      "textHtml": "Read the short dialogue.<br>— I’m going to a friend’s wedding next week.<br>— Really? What are you going to wear?<br>What is the dialogue mainly about?",
+      "images": [],
+      "options": [
+        "preparations for a special occasion",
+        "returning goods to a shop",
+        "asking for directions indoors",
+        "describing an accident",
+        "writing a book review"
+      ],
+      "optionsHtml": [
+        "preparations for a special occasion",
+        "returning goods to a shop",
+        "asking for directions indoors",
+        "describing an accident",
+        "writing a book review"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_142",
+      "number": 142,
+      "text": "Choose the best completion.\nI can’t come tonight because I ______ my cousin at the airport.",
+      "textHtml": "Choose the best completion.<br>I can’t come tonight because I ______ my cousin at the airport.",
+      "images": [],
+      "options": [
+        "am meeting",
+        "meet yesterday",
+        "have met tomorrow",
+        "meeting",
+        "was meet"
+      ],
+      "optionsHtml": [
+        "am meeting",
+        "meet yesterday",
+        "have met tomorrow",
+        "meeting",
+        "was meet"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_143",
+      "number": 143,
+      "text": "Which sentence is most suitable in a formal job application?",
+      "textHtml": "Which sentence is most suitable in a formal job application?",
+      "images": [],
+      "options": [
+        "I want this job, OK?",
+        "Hi, give me that job because I need money.",
+        "I am writing to apply for the position of shop assistant.",
+        "This work sounds easy, so I’ll do it.",
+        "Call me if you like me."
+      ],
+      "optionsHtml": [
+        "I want this job, OK?",
+        "Hi, give me that job because I need money.",
+        "I am writing to apply for the position of shop assistant.",
+        "This work sounds easy, so I’ll do it.",
+        "Call me if you like me."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_144",
+      "number": 144,
+      "text": "A person says: “I’ve worked here since 2020.”\nWhat does this mean?",
+      "textHtml": "A person says: “I’ve worked here since 2020.”<br>What does this mean?",
+      "images": [],
+      "options": [
+        "The person never worked there.",
+        "The person stopped working there in 2020.",
+        "The person will start working there in 2020.",
+        "The person worked there only one day.",
+        "The person started working there in 2020 and still works there."
+      ],
+      "optionsHtml": [
+        "The person never worked there.",
+        "The person stopped working there in 2020.",
+        "The person will start working there in 2020.",
+        "The person worked there only one day.",
+        "The person started working there in 2020 and still works there."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_145",
+      "number": 145,
+      "text": "Which word group is connected with education?",
+      "textHtml": "Which word group is connected with education?",
+      "images": [],
+      "options": [
+        "invitation, guest, wedding",
+        "receipt, refund, complaint",
+        "platform, suitcase, passport",
+        "symptom, medicine, appointment",
+        "degree, course, subject"
+      ],
+      "optionsHtml": [
+        "invitation, guest, wedding",
+        "receipt, refund, complaint",
+        "platform, suitcase, passport",
+        "symptom, medicine, appointment",
+        "degree, course, subject"
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_146",
+      "number": 146,
+      "text": "Read the situation.\nTom borrowed his sister’s tablet without asking. Then he broke it and said nothing.\nWhat value is missing in Tom’s behaviour?",
+      "textHtml": "Read the situation.<br>Tom borrowed his sister’s tablet without asking. Then he broke it and said nothing.<br>What value is missing in Tom’s behaviour?",
+      "images": [],
+      "options": [
+        "fitness",
+        "confidence",
+        "creativity",
+        "honesty",
+        "punctuality"
+      ],
+      "optionsHtml": [
+        "fitness",
+        "confidence",
+        "creativity",
+        "honesty",
+        "punctuality"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_147",
+      "number": 147,
+      "text": "Choose the correct passive sentence.",
+      "textHtml": "Choose the correct passive sentence.",
+      "images": [],
+      "options": [
+        "The song was written by a famous musician.",
+        "The song wrote by a famous musician.",
+        "The song was write by a famous musician.",
+        "The song is wrote yesterday.",
+        "The song writing by musician."
+      ],
+      "optionsHtml": [
+        "The song was written by a famous musician.",
+        "The song wrote by a famous musician.",
+        "The song was write by a famous musician.",
+        "The song is wrote yesterday.",
+        "The song writing by musician."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_148",
+      "number": 148,
+      "text": "Which reply best accepts an apology?",
+      "textHtml": "Which reply best accepts an apology?",
+      "images": [],
+      "options": [
+        "That’s all right. Don’t worry about it.",
+        "You should feel terrible forever.",
+        "I refuse to speak to you again.",
+        "That is not my responsibility.",
+        "You always make everything worse."
+      ],
+      "optionsHtml": [
+        "That’s all right. Don’t worry about it.",
+        "You should feel terrible forever.",
+        "I refuse to speak to you again.",
+        "That is not my responsibility.",
+        "You always make everything worse."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_149",
+      "number": 149,
+      "text": "A learner writes: “Although the story is slow at first, the ending is powerful.”\nWhat is the writer doing?",
+      "textHtml": "A learner writes: “Although the story is slow at first, the ending is powerful.”<br>What is the writer doing?",
+      "images": [],
+      "options": [
+        "arranging a meeting time",
+        "asking for travel information",
+        "making a complaint in a shop",
+        "describing a health problem",
+        "giving a balanced opinion"
+      ],
+      "optionsHtml": [
+        "arranging a meeting time",
+        "asking for travel information",
+        "making a complaint in a shop",
+        "describing a health problem",
+        "giving a balanced opinion"
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_150",
+      "number": 150,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "I stopped bought a bottle of water.",
+        "I stopped buy a bottle of water.",
+        "I stopped to buy a bottle of water.",
+        "I stopped buying to water.",
+        "I stop to bought water."
+      ],
+      "optionsHtml": [
+        "I stopped bought a bottle of water.",
+        "I stopped buy a bottle of water.",
+        "I stopped to buy a bottle of water.",
+        "I stopped buying to water.",
+        "I stop to bought water."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_151",
+      "number": 151,
+      "text": "Which sentence is the best definition?",
+      "textHtml": "Which sentence is the best definition?",
+      "images": [],
+      "options": [
+        "A charger is something that you use to put power into a phone.",
+        "A charger is someone who writes novels.",
+        "A charger is a place where people buy tickets.",
+        "A charger is a feeling after exercise.",
+        "A charger is a type of complaint."
+      ],
+      "optionsHtml": [
+        "A charger is something that you use to put power into a phone.",
+        "A charger is someone who writes novels.",
+        "A charger is a place where people buy tickets.",
+        "A charger is a feeling after exercise.",
+        "A charger is a type of complaint."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_152",
+      "number": 152,
+      "text": "Read the note.\n“Don’t forget to bring your ticket. The concert starts at 7:30, and the doors close at 7:15.”\nWhat should the reader do?",
+      "textHtml": "Read the note.<br>“Don’t forget to bring your ticket. The concert starts at 7:30, and the doors close at 7:15.”<br>What should the reader do?",
+      "images": [],
+      "options": [
+        "call the doctor before going",
+        "arrive after the concert starts",
+        "leave the ticket at home",
+        "arrive before 7:15 with the ticket",
+        "return the ticket to the shop"
+      ],
+      "optionsHtml": [
+        "call the doctor before going",
+        "arrive after the concert starts",
+        "leave the ticket at home",
+        "arrive before 7:15 with the ticket",
+        "return the ticket to the shop"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_153",
+      "number": 153,
+      "text": "Which sentence reports the idea correctly?\nDirect speech: “I don’t like working alone,” Mark said.",
+      "textHtml": "Which sentence reports the idea correctly?<br>Direct speech: “I don’t like working alone,” Mark said.",
+      "images": [],
+      "options": [
+        "Mark says that he didn’t working alone.",
+        "Mark said that I don’t like working alone.",
+        "Mark told that he doesn’t liked working alone.",
+        "Mark said he didn’t liked working alone.",
+        "Mark said that he didn’t like working alone."
+      ],
+      "optionsHtml": [
+        "Mark says that he didn’t working alone.",
+        "Mark said that I don’t like working alone.",
+        "Mark told that he doesn’t liked working alone.",
+        "Mark said he didn’t liked working alone.",
+        "Mark said that he didn’t like working alone."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_154",
+      "number": 154,
+      "text": "A person says: “I’ve put on weight because I stopped doing sport.”\nWhich topic is this connected with?",
+      "textHtml": "A person says: “I’ve put on weight because I stopped doing sport.”<br>Which topic is this connected with?",
+      "images": [],
+      "options": [
+        "asking for information at a station",
+        "health and lifestyle changes",
+        "art and literature",
+        "illegal downloading",
+        "family relationships"
+      ],
+      "optionsHtml": [
+        "asking for information at a station",
+        "health and lifestyle changes",
+        "art and literature",
+        "illegal downloading",
+        "family relationships"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_155",
+      "number": 155,
+      "text": "Choose the best complaint.",
+      "textHtml": "Choose the best complaint.",
+      "images": [],
+      "options": [
+        "Your staff are useless.",
+        "I hate everything in this shop.",
+        "The headphones don’t work properly, so I’d like a replacement.",
+        "This is stupid and I’m angry.",
+        "Nobody should come here again."
+      ],
+      "optionsHtml": [
+        "Your staff are useless.",
+        "I hate everything in this shop.",
+        "The headphones don’t work properly, so I’d like a replacement.",
+        "This is stupid and I’m angry.",
+        "Nobody should come here again."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_156",
+      "number": 156,
+      "text": "Which sentence uses “for” correctly?",
+      "textHtml": "Which sentence uses “for” correctly?",
+      "images": [],
+      "options": [
+        "I’ve played tennis for three years.",
+        "I’ve played tennis since three years.",
+        "I play tennis since three years.",
+        "I played tennis for 2021.",
+        "I’ve playing tennis for 2021."
+      ],
+      "optionsHtml": [
+        "I’ve played tennis for three years.",
+        "I’ve played tennis since three years.",
+        "I play tennis since three years.",
+        "I played tennis for 2021.",
+        "I’ve playing tennis for 2021."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_157",
+      "number": 157,
+      "text": "A student is asked to “avoid repetition” in a personal profile.\nWhat should the student do?",
+      "textHtml": "A student is asked to “avoid repetition” in a personal profile.<br>What should the student do?",
+      "images": [],
+      "options": [
+        "use different words or pronouns instead of repeating the same noun",
+        "write the same sentence several times",
+        "remove all personal information",
+        "avoid using paragraphs",
+        "only write short answers"
+      ],
+      "optionsHtml": [
+        "use different words or pronouns instead of repeating the same noun",
+        "write the same sentence several times",
+        "remove all personal information",
+        "avoid using paragraphs",
+        "only write short answers"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_158",
+      "number": 158,
+      "text": "Which sentence is most suitable when you need advice?",
+      "textHtml": "Which sentence is most suitable when you need advice?",
+      "images": [],
+      "options": [
+        "Why are you always wrong?",
+        "What do you think I should do?",
+        "Give me your answer now.",
+        "I don’t care about your opinion.",
+        "Stop explaining the problem."
+      ],
+      "optionsHtml": [
+        "Why are you always wrong?",
+        "What do you think I should do?",
+        "Give me your answer now.",
+        "I don’t care about your opinion.",
+        "Stop explaining the problem."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_159",
+      "number": 159,
+      "text": "Read the situation.\nA man invented a machine, but at first nobody believed it could be useful. Later, many people used similar technology every day.\nWhat is the best conclusion?",
+      "textHtml": "Read the situation.<br>A man invented a machine, but at first nobody believed it could be useful. Later, many people used similar technology every day.<br>What is the best conclusion?",
+      "images": [],
+      "options": [
+        "Some inventions are not understood immediately.",
+        "New technology is never useful.",
+        "People always accept inventions quickly.",
+        "Machines cannot change daily life.",
+        "Useful ideas disappear quickly."
+      ],
+      "optionsHtml": [
+        "Some inventions are not understood immediately.",
+        "New technology is never useful.",
+        "People always accept inventions quickly.",
+        "Machines cannot change daily life.",
+        "Useful ideas disappear quickly."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_160",
+      "number": 160,
+      "text": "Choose the best ending.\nIf customers are unhappy with a service, companies should ______.",
+      "textHtml": "Choose the best ending.<br>If customers are unhappy with a service, companies should ______.",
+      "images": [],
+      "options": [
+        "stop answering emails",
+        "ignore every complaint",
+        "blame the customers immediately",
+        "listen carefully and try to solve the problem",
+        "refuse to explain anything"
+      ],
+      "optionsHtml": [
+        "stop answering emails",
+        "ignore every complaint",
+        "blame the customers immediately",
+        "listen carefully and try to solve the problem",
+        "refuse to explain anything"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_161",
+      "number": 161,
+      "text": "Complete the mini-dialogue.\n— I’ve got a terrible headache.\n— ______",
+      "textHtml": "Complete the mini-dialogue.<br>— I’ve got a terrible headache.<br>— ______",
+      "images": [],
+      "options": [
+        "You should take a break and drink some water.",
+        "You must buy a new suitcase.",
+        "You should apply for a job.",
+        "You need to return the jacket.",
+        "You’re going to visit a gallery."
+      ],
+      "optionsHtml": [
+        "You should take a break and drink some water.",
+        "You must buy a new suitcase.",
+        "You should apply for a job.",
+        "You need to return the jacket.",
+        "You’re going to visit a gallery."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_162",
+      "number": 162,
+      "text": "Which sentence has the correct word order?",
+      "textHtml": "Which sentence has the correct word order?",
+      "images": [],
+      "options": [
+        "How long have you lived in this city?",
+        "How long you have lived in this city?",
+        "Have how long you lived in this city?",
+        "How long lived you have in this city?",
+        "You have lived how long in this city?"
+      ],
+      "optionsHtml": [
+        "How long have you lived in this city?",
+        "How long you have lived in this city?",
+        "Have how long you lived in this city?",
+        "How long lived you have in this city?",
+        "You have lived how long in this city?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_163",
+      "number": 163,
+      "text": "Read the sentence.\n“Maria was so embarrassed that she couldn’t say anything.”\nWhich adjective best describes Maria’s feeling?",
+      "textHtml": "Read the sentence.<br>“Maria was so embarrassed that she couldn’t say anything.”<br>Which adjective best describes Maria’s feeling?",
+      "images": [],
+      "options": [
+        "proud and confident",
+        "bored and sleepy",
+        "uncomfortable and ashamed",
+        "relaxed and cheerful",
+        "angry and aggressive"
+      ],
+      "optionsHtml": [
+        "proud and confident",
+        "bored and sleepy",
+        "uncomfortable and ashamed",
+        "relaxed and cheerful",
+        "angry and aggressive"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_164",
+      "number": 164,
+      "text": "Which sentence is suitable for ending a conversation politely?",
+      "textHtml": "Which sentence is suitable for ending a conversation politely?",
+      "images": [],
+      "options": [
+        "Anyway, it was lovely talking to you.",
+        "Stop speaking now.",
+        "I don’t want to hear more.",
+        "Your story is too long.",
+        "This conversation is useless."
+      ],
+      "optionsHtml": [
+        "Anyway, it was lovely talking to you.",
+        "Stop speaking now.",
+        "I don’t want to hear more.",
+        "Your story is too long.",
+        "This conversation is useless."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_165",
+      "number": 165,
+      "text": "Choose the best sentence for a travel diary.",
+      "textHtml": "Choose the best sentence for a travel diary.",
+      "images": [],
+      "options": [
+        "We arrived late, but the view from the hotel was amazing.",
+        "Dear Sir, I am applying for the position.",
+        "This product is broken and I want a refund.",
+        "The book was written in 1998.",
+        "Could you tell me where the lift is?"
+      ],
+      "optionsHtml": [
+        "We arrived late, but the view from the hotel was amazing.",
+        "Dear Sir, I am applying for the position.",
+        "This product is broken and I want a refund.",
+        "The book was written in 1998.",
+        "Could you tell me where the lift is?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_166",
+      "number": 166,
+      "text": "Find the sentence with the correct grammar.",
+      "textHtml": "Find the sentence with the correct grammar.",
+      "images": [],
+      "options": [
+        "I decided joined the photography course.",
+        "I decided joining the photography course.",
+        "I decided join the photography course.",
+        "I decided to join the photography course.",
+        "I decided to joining the course."
+      ],
+      "optionsHtml": [
+        "I decided joined the photography course.",
+        "I decided joining the photography course.",
+        "I decided join the photography course.",
+        "I decided to join the photography course.",
+        "I decided to joining the course."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_167",
+      "number": 167,
+      "text": "A friend says: “I’m worried about my interview tomorrow.”\nWhich answer gives reassurance?",
+      "textHtml": "A friend says: “I’m worried about my interview tomorrow.”<br>Which answer gives reassurance?",
+      "images": [],
+      "options": [
+        "Don’t worry. I’m sure you’ll do well.",
+        "You should cancel it immediately.",
+        "Interviews are always terrible.",
+        "Nobody gets good jobs now.",
+        "You probably won’t manage it."
+      ],
+      "optionsHtml": [
+        "Don’t worry. I’m sure you’ll do well.",
+        "You should cancel it immediately.",
+        "Interviews are always terrible.",
+        "Nobody gets good jobs now.",
+        "You probably won’t manage it."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_168",
+      "number": 168,
+      "text": "Which sentence describes a moral dilemma?",
+      "textHtml": "Which sentence describes a moral dilemma?",
+      "images": [],
+      "options": [
+        "You visit your cousin on Sunday.",
+        "You buy bread from a supermarket.",
+        "You watch a film at home.",
+        "You learn five new words.",
+        "You find a wallet in the street and must decide whether to return it."
+      ],
+      "optionsHtml": [
+        "You visit your cousin on Sunday.",
+        "You buy bread from a supermarket.",
+        "You watch a film at home.",
+        "You learn five new words.",
+        "You find a wallet in the street and must decide whether to return it."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_169",
+      "number": 169,
+      "text": "Choose the correct article use.",
+      "textHtml": "Choose the correct article use.",
+      "images": [],
+      "options": [
+        "I saw a documentary about the invention of the telephone.",
+        "I saw documentary about invention of telephone.",
+        "I saw an documentary about a invention.",
+        "I saw the documentary about an telephone.",
+        "I saw a documentary about an telephone."
+      ],
+      "optionsHtml": [
+        "I saw a documentary about the invention of the telephone.",
+        "I saw documentary about invention of telephone.",
+        "I saw an documentary about a invention.",
+        "I saw the documentary about an telephone.",
+        "I saw a documentary about an telephone."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_170",
+      "number": 170,
+      "text": "Which sentence is a good invitation?",
+      "textHtml": "Which sentence is a good invitation?",
+      "images": [],
+      "options": [
+        "You must come to dinner.",
+        "Would you like to come to dinner on Friday?",
+        "Why didn’t you invite me first?",
+        "Dinner is not important.",
+        "Come or don’t come, I don’t care."
+      ],
+      "optionsHtml": [
+        "You must come to dinner.",
+        "Would you like to come to dinner on Friday?",
+        "Why didn’t you invite me first?",
+        "Dinner is not important.",
+        "Come or don’t come, I don’t care."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_171",
+      "number": 171,
+      "text": "Read the situation.\nA student says, “I can understand texts, but I can’t organize my ideas when I write.”\nWhich skill does the student need to improve?",
+      "textHtml": "Read the situation.<br>A student says, “I can understand texts, but I can’t organize my ideas when I write.”<br>Which skill does the student need to improve?",
+      "images": [],
+      "options": [
+        "paying at the till",
+        "ticket booking",
+        "pronunciation only",
+        "paragraphing and linking ideas",
+        "giving directions"
+      ],
+      "optionsHtml": [
+        "paying at the till",
+        "ticket booking",
+        "pronunciation only",
+        "paragraphing and linking ideas",
+        "giving directions"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_172",
+      "number": 172,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "This painting creating by artist.",
+        "This painting created by a young artist.",
+        "This painting was create by a young artist.",
+        "This painting is created yesterday.",
+        "This painting was created by a young artist."
+      ],
+      "optionsHtml": [
+        "This painting creating by artist.",
+        "This painting created by a young artist.",
+        "This painting was create by a young artist.",
+        "This painting is created yesterday.",
+        "This painting was created by a young artist."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_173",
+      "number": 173,
+      "text": "Which phrase is used to make time to think?",
+      "textHtml": "Which phrase is used to make time to think?",
+      "images": [],
+      "options": [
+        "Let me see…",
+        "Stop asking me.",
+        "I don’t listen.",
+        "Give me silence.",
+        "That is your mistake."
+      ],
+      "optionsHtml": [
+        "Let me see…",
+        "Stop asking me.",
+        "I don’t listen.",
+        "Give me silence.",
+        "That is your mistake."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_174",
+      "number": 174,
+      "text": "A student writes: “First, I felt nervous. Then I practised every day. Finally, I gave a successful presentation.”\nWhat do “First, Then, Finally” show?",
+      "textHtml": "A student writes: “First, I felt nervous. Then I practised every day. Finally, I gave a successful presentation.”<br>What do “First, Then, Finally” show?",
+      "images": [],
+      "options": [
+        "a passive structure",
+        "a complaint",
+        "a price comparison",
+        "a medical symptom",
+        "the order of events"
+      ],
+      "optionsHtml": [
+        "a passive structure",
+        "a complaint",
+        "a price comparison",
+        "a medical symptom",
+        "the order of events"
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_175",
+      "number": 175,
+      "text": "Choose the correct sentence with “although”.",
+      "textHtml": "Choose the correct sentence with “although”.",
+      "images": [],
+      "options": [
+        "Although tiring journey, we enjoyed.",
+        "Although the journey was tiring, but we enjoyed the holiday.",
+        "Although the journey was tiring, we enjoyed the holiday.",
+        "Although we enjoyed, but the journey tiring.",
+        "Although the journey tiring was enjoyed."
+      ],
+      "optionsHtml": [
+        "Although tiring journey, we enjoyed.",
+        "Although the journey was tiring, but we enjoyed the holiday.",
+        "Although the journey was tiring, we enjoyed the holiday.",
+        "Although we enjoyed, but the journey tiring.",
+        "Although the journey tiring was enjoyed."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_176",
+      "number": 176,
+      "text": "Which question is suitable at the doctor’s?",
+      "textHtml": "Which question is suitable at the doctor’s?",
+      "images": [],
+      "options": [
+        "Can I try this shirt on?",
+        "How much rent do you pay?",
+        "What kind of music do you like?",
+        "How long have you had this pain?",
+        "Are you free on Saturday?"
+      ],
+      "optionsHtml": [
+        "Can I try this shirt on?",
+        "How much rent do you pay?",
+        "What kind of music do you like?",
+        "How long have you had this pain?",
+        "Are you free on Saturday?"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_177",
+      "number": 177,
+      "text": "Read the sentence.\n“Sam gave up eating fast food and took up swimming.”\nWhat happened?",
+      "textHtml": "Read the sentence.<br>“Sam gave up eating fast food and took up swimming.”<br>What happened?",
+      "images": [],
+      "options": [
+        "He stopped one habit and started a healthier activity.",
+        "He bought fast food for swimmers.",
+        "He complained about a restaurant.",
+        "He invited friends to dinner.",
+        "He wrote a book review."
+      ],
+      "optionsHtml": [
+        "He stopped one habit and started a healthier activity.",
+        "He bought fast food for swimmers.",
+        "He complained about a restaurant.",
+        "He invited friends to dinner.",
+        "He wrote a book review."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_178",
+      "number": 178,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "The person which called you didn’t leave a message.",
+        "The person who called you didn’t leave a message.",
+        "The person where called you didn’t leave message.",
+        "The person called who didn’t leave.",
+        "The person who call you didn’t left message."
+      ],
+      "optionsHtml": [
+        "The person which called you didn’t leave a message.",
+        "The person who called you didn’t leave a message.",
+        "The person where called you didn’t leave message.",
+        "The person called who didn’t leave.",
+        "The person who call you didn’t left message."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_179",
+      "number": 179,
+      "text": "Which sentence is best for accepting an invitation?",
+      "textHtml": "Which sentence is best for accepting an invitation?",
+      "images": [],
+      "options": [
+        "Your invitation is unnecessary.",
+        "I don’t care about your plan.",
+        "Thanks, I’d love to come.",
+        "Why are you inviting me?",
+        "I never answer invitations."
+      ],
+      "optionsHtml": [
+        "Your invitation is unnecessary.",
+        "I don’t care about your plan.",
+        "Thanks, I’d love to come.",
+        "Why are you inviting me?",
+        "I never answer invitations."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_180",
+      "number": 180,
+      "text": "A learner says: “I know the grammar rule, but I still make mistakes when speaking.”\nWhat is the most logical explanation?",
+      "textHtml": "A learner says: “I know the grammar rule, but I still make mistakes when speaking.”<br>What is the most logical explanation?",
+      "images": [],
+      "options": [
+        "Speaking needs automatic practice, not only rule knowledge.",
+        "Grammar rules are useless in every situation.",
+        "The learner should stop speaking.",
+        "Mistakes mean the learner cannot improve.",
+        "Writing is the only real language skill."
+      ],
+      "optionsHtml": [
+        "Speaking needs automatic practice, not only rule knowledge.",
+        "Grammar rules are useless in every situation.",
+        "The learner should stop speaking.",
+        "Mistakes mean the learner cannot improve.",
+        "Writing is the only real language skill."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_181",
+      "number": 181,
+      "text": "Read the dialogue.\n— I didn’t pass my driving test.\n— ______",
+      "textHtml": "Read the dialogue.<br>— I didn’t pass my driving test.<br>— ______",
+      "images": [],
+      "options": [
+        "Everyone fails because they are careless.",
+        "You should never drive again.",
+        "Driving tests are pointless.",
+        "I don’t want to hear about it.",
+        "That’s a shame. You can try again soon."
+      ],
+      "optionsHtml": [
+        "Everyone fails because they are careless.",
+        "You should never drive again.",
+        "Driving tests are pointless.",
+        "I don’t want to hear about it.",
+        "That’s a shame. You can try again soon."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_182",
+      "number": 182,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "I’m looking for book that explain pronunciation.",
+        "I’m looking for a book who explains English pronunciation.",
+        "I’m looking for a book where explains pronunciation.",
+        "I’m looking for a book that explains English pronunciation.",
+        "I’m looking for a book explains English pronunciation."
+      ],
+      "optionsHtml": [
+        "I’m looking for book that explain pronunciation.",
+        "I’m looking for a book who explains English pronunciation.",
+        "I’m looking for a book where explains pronunciation.",
+        "I’m looking for a book that explains English pronunciation.",
+        "I’m looking for a book explains English pronunciation."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_183",
+      "number": 183,
+      "text": "A student always translates every word while reading and becomes very slow.\nWhat should the student improve?",
+      "textHtml": "A student always translates every word while reading and becomes very slow.<br>What should the student improve?",
+      "images": [],
+      "options": [
+        "reading for general meaning",
+        "shopping vocabulary",
+        "complaint writing",
+        "invitation replies",
+        "sports collocations"
+      ],
+      "optionsHtml": [
+        "reading for general meaning",
+        "shopping vocabulary",
+        "complaint writing",
+        "invitation replies",
+        "sports collocations"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_184",
+      "number": 184,
+      "text": "Which sentence is most appropriate in a discussion?",
+      "textHtml": "Which sentence is most appropriate in a discussion?",
+      "images": [],
+      "options": [
+        "I understand your opinion, but I see it differently.",
+        "Your idea is ridiculous.",
+        "Stop talking immediately.",
+        "You are completely wrong.",
+        "Nobody cares about your opinion."
+      ],
+      "optionsHtml": [
+        "I understand your opinion, but I see it differently.",
+        "Your idea is ridiculous.",
+        "Stop talking immediately.",
+        "You are completely wrong.",
+        "Nobody cares about your opinion."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_185",
+      "number": 185,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "She already left when I arrived.",
+        "She had already left when I arrived.",
+        "She had already leave when I arrived.",
+        "She has already left when I arrived.",
+        "She already had leaving when arrived."
+      ],
+      "optionsHtml": [
+        "She already left when I arrived.",
+        "She had already left when I arrived.",
+        "She had already leave when I arrived.",
+        "She has already left when I arrived.",
+        "She already had leaving when arrived."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_186",
+      "number": 186,
+      "text": "Read the situation.\nA famous athlete became successful after many years of failure and difficult training.\nWhat is the main message?",
+      "textHtml": "Read the situation.<br>A famous athlete became successful after many years of failure and difficult training.<br>What is the main message?",
+      "images": [],
+      "options": [
+        "Talent guarantees success immediately.",
+        "Success often requires patience and persistence.",
+        "Failure always prevents achievement.",
+        "Training is unnecessary for athletes.",
+        "Difficult experiences should be avoided."
+      ],
+      "optionsHtml": [
+        "Talent guarantees success immediately.",
+        "Success often requires patience and persistence.",
+        "Failure always prevents achievement.",
+        "Training is unnecessary for athletes.",
+        "Difficult experiences should be avoided."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_187",
+      "number": 187,
+      "text": "Which sentence sounds most natural when asking for clarification?",
+      "textHtml": "Which sentence sounds most natural when asking for clarification?",
+      "images": [],
+      "options": [
+        "Stop speaking unclearly.",
+        "Your explanation is terrible.",
+        "Explain properly this time.",
+        "Nobody understands you.",
+        "What exactly do you mean by that?"
+      ],
+      "optionsHtml": [
+        "Stop speaking unclearly.",
+        "Your explanation is terrible.",
+        "Explain properly this time.",
+        "Nobody understands you.",
+        "What exactly do you mean by that?"
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_188",
+      "number": 188,
+      "text": "Choose the correct sentence with “too”.",
+      "textHtml": "Choose the correct sentence with “too”.",
+      "images": [],
+      "options": [
+        "The soup too is hot to eat.",
+        "The soup too hot eat now.",
+        "The soup is hot too eat.",
+        "The soup is too hot to eat right now.",
+        "The soup is too hot for eating now."
+      ],
+      "optionsHtml": [
+        "The soup too is hot to eat.",
+        "The soup too hot eat now.",
+        "The soup is hot too eat.",
+        "The soup is too hot to eat right now.",
+        "The soup is too hot for eating now."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_189",
+      "number": 189,
+      "text": "A student posts an opinion online about why books are still important in modern society.\nWhat type of writing is this?",
+      "textHtml": "A student posts an opinion online about why books are still important in modern society.<br>What type of writing is this?",
+      "images": [],
+      "options": [
+        "a job contract",
+        "a travel announcement",
+        "an opinion post",
+        "a medical report",
+        "a shopping receipt"
+      ],
+      "optionsHtml": [
+        "a job contract",
+        "a travel announcement",
+        "an opinion post",
+        "a medical report",
+        "a shopping receipt"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_190",
+      "number": 190,
+      "text": "Which sentence is best for showing interest in conversation?",
+      "textHtml": "Which sentence is best for showing interest in conversation?",
+      "images": [],
+      "options": [
+        "Let’s change the topic now.",
+        "That sounds boring.",
+        "I don’t want details.",
+        "Finish your story quickly.",
+        "Really? What happened next?"
+      ],
+      "optionsHtml": [
+        "Let’s change the topic now.",
+        "That sounds boring.",
+        "I don’t want details.",
+        "Finish your story quickly.",
+        "Really? What happened next?"
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_191",
+      "number": 191,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "If I hadn’t missed the bus, I wouldn’t have been late.",
+        "If I didn’t miss the bus, I wouldn’t have been late.",
+        "If I hadn’t missed the bus, I won’t be late.",
+        "If I missed not the bus, I wouldn’t late.",
+        "If missing the bus, I wouldn’t have late."
+      ],
+      "optionsHtml": [
+        "If I hadn’t missed the bus, I wouldn’t have been late.",
+        "If I didn’t miss the bus, I wouldn’t have been late.",
+        "If I hadn’t missed the bus, I won’t be late.",
+        "If I missed not the bus, I wouldn’t late.",
+        "If missing the bus, I wouldn’t have late."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_192",
+      "number": 192,
+      "text": "A traveler writes: “The streets were crowded, but the atmosphere was fantastic.”\nWhat kind of language is this?",
+      "textHtml": "A traveler writes: “The streets were crowded, but the atmosphere was fantastic.”<br>What kind of language is this?",
+      "images": [],
+      "options": [
+        "scientific explanation",
+        "formal complaint language",
+        "descriptive language",
+        "advertising slogan only",
+        "medical instruction"
+      ],
+      "optionsHtml": [
+        "scientific explanation",
+        "formal complaint language",
+        "descriptive language",
+        "advertising slogan only",
+        "medical instruction"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q_193",
+      "number": 193,
+      "text": "Which sentence is the best response in a shop?\nAssistant: “Would you like a receipt?”",
+      "textHtml": "Which sentence is the best response in a shop?<br>Assistant: “Would you like a receipt?”",
+      "images": [],
+      "options": [
+        "Your shop asks strange questions.",
+        "Why are receipts so expensive?",
+        "I never use paper.",
+        "Yes, please.",
+        "That is not important for anyone."
+      ],
+      "optionsHtml": [
+        "Your shop asks strange questions.",
+        "Why are receipts so expensive?",
+        "I never use paper.",
+        "Yes, please.",
+        "That is not important for anyone."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_194",
+      "number": 194,
+      "text": "Choose the correct sentence with “since”.",
+      "textHtml": "Choose the correct sentence with “since”.",
+      "images": [],
+      "options": [
+        "We are friends since childhood.",
+        "We’ve been friends since childhood.",
+        "We’ve been friends for childhood.",
+        "We friends since childhood.",
+        "We’ve friendship since childhood."
+      ],
+      "optionsHtml": [
+        "We are friends since childhood.",
+        "We’ve been friends since childhood.",
+        "We’ve been friends for childhood.",
+        "We friends since childhood.",
+        "We’ve friendship since childhood."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_195",
+      "number": 195,
+      "text": "A student always avoids speaking activities because she fears making mistakes.\nWhat is the biggest disadvantage?",
+      "textHtml": "A student always avoids speaking activities because she fears making mistakes.<br>What is the biggest disadvantage?",
+      "images": [],
+      "options": [
+        "She becomes too confident.",
+        "She loses opportunities to improve fluency.",
+        "Her vocabulary grows too quickly.",
+        "She improves pronunciation automatically.",
+        "She develops stronger communication skills."
+      ],
+      "optionsHtml": [
+        "She becomes too confident.",
+        "She loses opportunities to improve fluency.",
+        "Her vocabulary grows too quickly.",
+        "She improves pronunciation automatically.",
+        "She develops stronger communication skills."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q_196",
+      "number": 196,
+      "text": "Which sentence is most suitable for giving directions?",
+      "textHtml": "Which sentence is most suitable for giving directions?",
+      "images": [],
+      "options": [
+        "Why are streets so long?",
+        "The traffic lights are expensive.",
+        "I usually travel by train.",
+        "This city has many restaurants.",
+        "Go past the bank and turn left at the traffic lights."
+      ],
+      "optionsHtml": [
+        "Why are streets so long?",
+        "The traffic lights are expensive.",
+        "I usually travel by train.",
+        "This city has many restaurants.",
+        "Go past the bank and turn left at the traffic lights."
+      ],
+      "correctIndex": 4
+    },
+    {
+      "id": "q_197",
+      "number": 197,
+      "text": "Choose the correct sentence.",
+      "textHtml": "Choose the correct sentence.",
+      "images": [],
+      "options": [
+        "The film was boring enough I slept.",
+        "The film was too boring that I fell asleep.",
+        "The film boring so I fell asleep.",
+        "The film was so boring that I fell asleep.",
+        "The film was so boring for sleeping."
+      ],
+      "optionsHtml": [
+        "The film was boring enough I slept.",
+        "The film was too boring that I fell asleep.",
+        "The film boring so I fell asleep.",
+        "The film was so boring that I fell asleep.",
+        "The film was so boring for sleeping."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q_198",
+      "number": 198,
+      "text": "Read the situation.\nA customer politely explained a problem with a product and the manager immediately offered help.\nWhat probably influenced the positive result?",
+      "textHtml": "Read the situation.<br>A customer politely explained a problem with a product and the manager immediately offered help.<br>What probably influenced the positive result?",
+      "images": [],
+      "options": [
+        "calm and respectful communication",
+        "aggressive shouting",
+        "refusing to explain the problem",
+        "threatening the manager",
+        "ignoring the situation"
+      ],
+      "optionsHtml": [
+        "calm and respectful communication",
+        "aggressive shouting",
+        "refusing to explain the problem",
+        "threatening the manager",
+        "ignoring the situation"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_199",
+      "number": 199,
+      "text": "Which sentence best describes a sibling rivalry?",
+      "textHtml": "Which sentence best describes a sibling rivalry?",
+      "images": [],
+      "options": [
+        "Two brothers compete and argue with each other often.",
+        "Two friends travel abroad together.",
+        "A teacher explains grammar rules.",
+        "A customer returns a jacket.",
+        "A scientist invents a machine."
+      ],
+      "optionsHtml": [
+        "Two brothers compete and argue with each other often.",
+        "Two friends travel abroad together.",
+        "A teacher explains grammar rules.",
+        "A customer returns a jacket.",
+        "A scientist invents a machine."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q_200",
+      "number": 200,
+      "text": "A student says: “I understand grammar exercises, but real conversations are difficult.”\nWhat does the student need MOST?",
+      "textHtml": "A student says: “I understand grammar exercises, but real conversations are difficult.”<br>What does the student need MOST?",
+      "images": [],
+      "options": [
+        "less communication with others",
+        "fewer listening activities",
+        "less vocabulary learning",
+        "more difficult spelling tests",
+        "more real-life speaking practice"
+      ],
+      "optionsHtml": [
+        "less communication with others",
+        "fewer listening activities",
+        "less vocabulary learning",
+        "more difficult spelling tests",
+        "more real-life speaking practice"
+      ],
+      "correctIndex": 4
+    }
+  ],
+  "createdAt": "2026-12-20T15:05:28.529Z",
+  "updatedAt": "2026-12-20T15:05:28.529Z"
+}
