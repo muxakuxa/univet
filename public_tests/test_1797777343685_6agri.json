@@ -1151,26 +1151,30 @@
     {
       "id": "q_53",
       "number": 53,
-      "text": "Hərçəndi sənətin çox rütbəsi var, Həyatda faydalı bir elmi axtar.\nVerilmiş sətirlər hansı ədibə aiddir?\nƏhməd Cavad\nMəhəmməd Hüseyn Şəhriyar",
-      "textHtml": "Hərçəndi sənətin çox rütbəsi var, Həyatda faydalı bir elmi axtar.<br>Verilmiş sətirlər hansı ədibə aiddir?<br>Əhməd Cavad<br>Məhəmməd Hüseyn Şəhriyar",
+      "text": "Hərçəndi sənətin çox rütbəsi var, Həyatda faydalı bir elmi axtar.\nVerilmiş sətirlər hansı ədibə aiddir?",
+      "textHtml": "Hərçəndi sənətin çox rütbəsi var, Həyatda faydalı bir elmi axtar.<br>Verilmiş sətirlər hansı ədibə aiddir?<br>",
       "images": [],
       "options": [
         "Nizami Gəncəvi",
         "Məmməd Araz",
-        "Nəsrəddin Tusi"
+        "Nəsrəddin Tusi",
+        "Əhməd Cavad",
+        "Məhəmməd Hüseyn Şəhriyar"
       ],
       "optionsHtml": [
         "Nizami Gəncəvi",
         "Məmməd Araz",
-        "Nəsrəddin Tusi"
+        "Nəsrəddin Tusi",
+        "Əhməd Cavad",
+        "Məhəmməd Hüseyn Şəhriyar"
       ],
       "correctIndex": 0
     },
     {
       "id": "q_54",
       "number": 54,
-      "text": "",
-      "textHtml": "",
+      "text": "“Kərpickəsən kişinin dastanı„ aşağıdakı\npoemalardan hansına aiddir?",
+      "textHtml": "“Kərpickəsən kişinin dastanı„ aşağıdakı\npoemalardan hansına aiddir?",
       "images": [],
       "options": [
         "“Sirlər xəzinəsi „",
@@ -1350,45 +1354,47 @@
       "images": [],
       "options": [
         "“ İqbalnamə „",
-        "“ Şərəfnamə „ C.“Növmnamə „",
+        "“ Şərəfnamə „",
         "“ Cavidannamə „",
         "“ Ərşnamə „",
-        "Ürəyi oxşayan bir dəstə çiçək,"
+        "“Növmnamə „"
       ],
       "optionsHtml": [
         "“ İqbalnamə „",
-        "“ Şərəfnamə „ C.“Növmnamə „",
+        "“ Şərəfnamə „",
         "“ Cavidannamə „",
         "“ Ərşnamə „",
-        "Ürəyi oxşayan bir dəstə çiçək,"
+        "“Növmnamə „"
       ],
       "correctIndex": 0
     },
     {
       "id": "q_63",
       "number": 63,
-      "text": "Yüz xırman otundan yaxşıdır, gerçək! misraları kimə aiddir?\nŞah İsmayıl Xətai\nMəhəmməd Füzuli",
-      "textHtml": "Yüz xırman otundan yaxşıdır, gerçək! misraları kimə aiddir?<br>Şah İsmayıl Xətai<br>Məhəmməd Füzuli",
+      "text": "Ürəyi oxşayan bir dəstə çiçək, Yüz xırman otundan yaxşıdır, gerçək! misraları kimə aiddir?",
+      "textHtml": "Ürəyi oxşayan bir dəstə çiçək, <div>Yüz xırman otundan yaxşıdır, gerçək! misraları kimə aiddir?<br></div>",
       "images": [],
       "options": [
         "Nizami Gəncəvi",
         "Məmməd Araz",
         "Nəsrəddin Tusi",
-        "Aşağıda verilmiş ədiblərdən kim Aleksandr"
+        "Şah İsmayıl Xətai",
+        "Məhəmməd Füzuli"
       ],
       "optionsHtml": [
         "Nizami Gəncəvi",
         "Məmməd Araz",
         "Nəsrəddin Tusi",
-        "Aşağıda verilmiş ədiblərdən kim Aleksandr"
+        "Şah İsmayıl Xətai<br>",
+        "Məhəmməd Füzuli"
       ],
       "correctIndex": 0
     },
     {
       "id": "q_64",
       "number": 64,
-      "text": "",
-      "textHtml": "",
+      "text": "Aşağıda verilmiş ədiblərdən kim Aleksandr Puşkinin “ Yevgeni Onegin „ , Maksim Qorkinin“ Qız\nvə ölüm „ ,Şota Rustavelinin“ Pələng dərisi geymiş\npəhləvan „ , Nizami Gəncəvinin“ Leyli və Məcnun „\nəsərlərini Azərbaycan dilinə tərcümə etmişdir?",
+      "textHtml": "Aşağıda verilmiş ədiblərdən kim Aleksandr Puşkinin “ Yevgeni Onegin „ , Maksim Qorkinin“ Qız\nvə ölüm „ ,Şota Rustavelinin“ Pələng dərisi geymiş\npəhləvan „ , Nizami Gəncəvinin“ Leyli və Məcnun „\nəsərlərini Azərbaycan dilinə tərcümə etmişdir?",
       "images": [],
       "options": [
         "Səməd Vurğun",
@@ -1453,30 +1459,30 @@
     {
       "id": "q_67",
       "number": 67,
-      "text": "Çox keçmişəm bu dağlardan, Durna gözlü bulaqlardan!\nEşitmişəm uzaqlardan Sakit axan arazları,\nSınamışam dostu, yarı… Misraları hansı şeirə aiddir?\nBayrağım",
-      "textHtml": "Çox keçmişəm bu dağlardan, Durna gözlü bulaqlardan!<br>Eşitmişəm uzaqlardan Sakit axan arazları,<br>Sınamışam dostu, yarı… Misraları hansı şeirə aiddir?<br>Bayrağım",
+      "text": "Çox keçmişəm bu dağlardan, Durna gözlü bulaqlardan!\nEşitmişəm uzaqlardan Sakit axan arazları,\nSınamışam dostu, yarı… Misraları hansı şeirə aiddir?",
+      "textHtml": "Çox keçmişəm bu dağlardan, Durna gözlü bulaqlardan!<br>Eşitmişəm uzaqlardan Sakit axan arazları,<br>Sınamışam dostu, yarı… Misraları hansı şeirə aiddir?<br>",
       "images": [],
       "options": [
         "Azərbaycan",
         "Heydərbabaya salam",
         "Ana dilim",
         "Vətən",
-        "Azərbaycan ədəbiyyatı tarixində ilk dəfə “"
+        "Bayrağım"
       ],
       "optionsHtml": [
         "Azərbaycan",
         "Heydərbabaya salam",
         "Ana dilim",
         "Vətən",
-        "Azərbaycan ədəbiyyatı tarixində ilk dəfə “"
+        "Bayrağım<br>"
       ],
       "correctIndex": 0
     },
     {
       "id": "q_68",
       "number": 68,
-      "text": "Azərbaycan xalq şairi „ adına kim layiq olmuşdur?",
-      "textHtml": "Azərbaycan xalq şairi „ adına kim layiq olmuşdur?",
+      "text": "Azərbaycan ədəbiyyatı tarixində ilk dəfə “Azərbaycan xalq şairi „ adına kim layiq olmuşdur?",
+      "textHtml": "Azərbaycan ədəbiyyatı tarixində ilk dəfə “Azərbaycan xalq şairi „ adına kim layiq olmuşdur?",
       "images": [],
       "options": [
         "Səməd Vurğun",
@@ -1497,8 +1503,8 @@
     {
       "id": "q_69",
       "number": 69,
-      "text": "cu ildə şairin ilk şeir kitabı olan “ Şairin andı „ işıq üzü görür…..misralarında söhbət hansı ədibdən gedir?",
-      "textHtml": "cu ildə şairin ilk şeir kitabı olan “ Şairin andı „ işıq üzü görür…..misralarında söhbət hansı ədibdən gedir?",
+      "text": "1930-cu ildə şairin ilk şeir kitabı olan “ Şairin andı „ işıq üzü görür…..misralarında söhbət hansı ədibdən gedir?",
+      "textHtml": "1930-cu ildə şairin ilk şeir kitabı olan “ Şairin andı „ işıq üzü görür…..misralarında söhbət hansı ədibdən gedir?",
       "images": [],
       "options": [
         "Səməd Vurğun",
@@ -1563,24 +1569,30 @@
     {
       "id": "q_72",
       "number": 72,
-      "text": "Mən bir uşaq, sən bir ana, Odur ki bağlıyam sana, Hanki səmtə, hanki yana\nHey uçsam da yuvam sənsən,\nElim, günüm, obam sənsən!\nŞeir parçasından verilmiş sətirlər kimə məxsusdur?\nMikayıl Müşfiq\nNəbi Xəzri\nHüseyn Cavid\nƏhməd Cavad",
-      "textHtml": "Mən bir uşaq, sən bir ana, Odur ki bağlıyam sana, Hanki səmtə, hanki yana<br>Hey uçsam da yuvam sənsən,<br>Elim, günüm, obam sənsən!<br>Şeir parçasından verilmiş sətirlər kimə məxsusdur?<br>Mikayıl Müşfiq<br>Nəbi Xəzri<br>Hüseyn Cavid<br>Əhməd Cavad",
+      "text": "Mən bir uşaq, sən bir ana, Odur ki bağlıyam sana, Hanki səmtə, hanki yana\nHey uçsam da yuvam sənsən,\nElim, günüm, obam sənsən!\nŞeir parçasından verilmiş sətirlər kimə məxsusdur?",
+      "textHtml": "Mən bir uşaq, sən bir ana, Odur ki bağlıyam sana, Hanki səmtə, hanki yana<br>Hey uçsam da yuvam sənsən,<br>Elim, günüm, obam sənsən!<br>Şeir parçasından verilmiş sətirlər kimə məxsusdur?<br>",
       "images": [],
       "options": [
         "Səməd Vurğun",
-        "..... dramanın əsas qəhrəmanı xalqdır. Eldarın dəstəsindəki igidlərdir. Həmin igidlərin cəsurluğu xanı qorxudur. Çünki onu torpaq yox, taxt-tac maraqlandırır."
+        "Mikayıl Müşfiq",
+        "Nəbi Xəzri",
+        "Hüseyn Cavid",
+        "Əhməd Cavad"
       ],
       "optionsHtml": [
         "Səməd Vurğun",
-        "..... dramanın əsas qəhrəmanı xalqdır. Eldarın dəstəsindəki igidlərdir. Həmin igidlərin cəsurluğu xanı qorxudur. Çünki onu torpaq yox, taxt-tac maraqlandırır."
+        "Mikayıl Müşfiq<br>",
+        "Nəbi Xəzri",
+        "Hüseyn Cavid",
+        "Əhməd Cavad"
       ],
       "correctIndex": 0
     },
     {
       "id": "q_73",
       "number": 73,
-      "text": "",
-      "textHtml": "",
+      "text": "..... dramanın əsas qəhrəmanı xalqdır. Eldarın dəstəsindəki igidlərdir. Həmin igidlərin cəsurluğu xanı qorxudur. Çünki onu torpaq yox, taxt-tac maraqlandırır.",
+      "textHtml": "..... dramanın əsas qəhrəmanı xalqdır. Eldarın dəstəsindəki igidlərdir. Həmin igidlərin cəsurluğu xanı qorxudur. Çünki onu torpaq yox, taxt-tac maraqlandırır.",
       "images": [],
       "options": [
         "“Vaqif „",
@@ -1887,26 +1899,30 @@
     {
       "id": "q_87",
       "number": 87,
-      "text": "İncitək sözlər seç, az danış, az din, Qoy az sözlərinlə dünya bəzənsin.\nAz sözün incitək mənası solmaz,\n. tamamlayın?\nGünəşdir nur verən aləmə yalnız.\nGöydə parlasa da nə qədər ulduz.",
-      "textHtml": "İncitək sözlər seç, az danış, az din, Qoy az sözlərinlə dünya bəzənsin.<br>Az sözün incitək mənası solmaz,<br>. tamamlayın?<br>Günəşdir nur verən aləmə yalnız.<br>Göydə parlasa da nə qədər ulduz.",
+      "text": "İncitək sözlər seç, az danış, az din, Qoy az sözlərinlə dünya bəzənsin.\nAz sözün incitək mənası solmaz, ................. tamamlayın?",
+      "textHtml": "İncitək sözlər seç, az danış, az din, Qoy az sözlərinlə dünya bəzənsin.<br>Az sözün incitək mənası solmaz, ................. tamamlayın?<br><br><br>",
       "images": [],
       "options": [
         "Çox sözün kərpictək qiyməti olmaz.",
         "Suya və torpağa min bəzək vurar.",
-        "Yüz xırman otundan yaxşıdır, gerçək!"
+        "Yüz xırman otundan yaxşıdır, gerçək!",
+        "Günəşdir nur verən aləmə yalnız.",
+        "Göydə parlasa da nə qədər ulduz."
       ],
       "optionsHtml": [
         "Çox sözün kərpictək qiyməti olmaz.",
         "Suya və torpağa min bəzək vurar.",
-        "Yüz xırman otundan yaxşıdır, gerçək!"
+        "Yüz xırman otundan yaxşıdır, gerçək!",
+        "Günəşdir nur verən aləmə yalnız.",
+        "Göydə parlasa da nə qədər ulduz."
       ],
       "correctIndex": 0
     },
     {
       "id": "q_88",
       "number": 88,
-      "text": "",
-      "textHtml": "",
+      "text": "Nitqdə jarqon, tüfeyli sözlərin və ifadələrin\nişlədilməsi hansı keyfiyyətin pozulmasıdır?",
+      "textHtml": "Nitqdə jarqon, tüfeyli sözlərin və ifadələrin\nişlədilməsi hansı keyfiyyətin pozulmasıdır?",
       "images": [],
       "options": [
         "Nitqin təmizliyi",
@@ -1993,21 +2009,21 @@
     {
       "id": "q_92",
       "number": 92,
-      "text": "Dil haqqında verilən fikirlərdən biri yalnışdır:\nDil ictimai hadisədir.",
-      "textHtml": "Dil haqqında verilən fikirlərdən biri yalnışdır:<br>Dil ictimai hadisədir.",
+      "text": "Dil haqqında verilən fikirlərdən biri yalnışdır:",
+      "textHtml": "Dil haqqında verilən fikirlərdən biri yalnışdır:<br>",
       "images": [],
       "options": [
         "Dil irqi və irsi cəhətlərlə bağlıdır.",
         "Dil ünsiyyət vasitəsidir.",
-        "İnsanın dik yeriməyə başlaması səsli",
-        "ünsiyyətin yaranmasında mühüm amil olmuşdur.",
+        "İnsanın dik yeriməyə başlaması səsli ünsiyyətin yaranmasında mühüm amil olmuşdur.",
+        "Dil ictimai hadisədir.",
         "Dil insana məxsusdur."
       ],
       "optionsHtml": [
         "Dil irqi və irsi cəhətlərlə bağlıdır.",
         "Dil ünsiyyət vasitəsidir.",
-        "İnsanın dik yeriməyə başlaması səsli",
-        "ünsiyyətin yaranmasında mühüm amil olmuşdur.",
+        "İnsanın dik yeriməyə başlaması səsli ünsiyyətin yaranmasında mühüm amil olmuşdur.",
+        "Dil ictimai hadisədir.<br>",
         "Dil insana məxsusdur."
       ],
       "correctIndex": 0
@@ -2059,26 +2075,30 @@
     {
       "id": "q_95",
       "number": 95,
-      "text": "“Ürəyi oxşayan bir dəstə çiçək,\nYüz xırman otundan yaxşıdır, gerçək” misraları kimə aiddir?\nŞah İsmayıl Xətai\nMəhəmməd Füzuli",
-      "textHtml": "“Ürəyi oxşayan bir dəstə çiçək,<br>Yüz xırman otundan yaxşıdır, gerçək” misraları kimə aiddir?<br>Şah İsmayıl Xətai<br>Məhəmməd Füzuli",
+      "text": "“Ürəyi oxşayan bir dəstə çiçək,\nYüz xırman otundan yaxşıdır, gerçək” misraları kimə aiddir?",
+      "textHtml": "“Ürəyi oxşayan bir dəstə çiçək,<br>Yüz xırman otundan yaxşıdır, gerçək” misraları kimə aiddir?<br>",
       "images": [],
       "options": [
         "Nizami Gəncəvi",
         "Məmməd Araz",
-        "Nəsrəddin Tusi"
+        "Nəsrəddin Tusi",
+        "Şah İsmayıl Xətai",
+        "Məhəmməd Füzuli"
       ],
       "optionsHtml": [
         "Nizami Gəncəvi",
         "Məmməd Araz",
-        "Nəsrəddin Tusi"
+        "Nəsrəddin Tusi",
+        "Şah İsmayıl Xətai",
+        "Məhəmməd Füzuli"
       ],
       "correctIndex": 0
     },
     {
       "id": "q_96",
       "number": 96,
-      "text": "",
-      "textHtml": "",
+      "text": "Sözlərin böyük və kiçik hərflərlə yazılması hansı\nnorma ilə tənzimlənir?",
+      "textHtml": "Sözlərin böyük və kiçik hərflərlə yazılması hansı\nnorma ilə tənzimlənir?",
       "images": [],
       "options": [
         "Orfoqrafik",
@@ -2407,28 +2427,30 @@
     {
       "id": "q_111",
       "number": 111,
-      "text": "Xəlqə ağızın sirrini hərdəm qılır izhar söz,\nBu nə sirdir kim, olur hər ləhzə yoxdan var söz.\nVerilmiş sətirlər bəndlərdən hansına aiddir?\n“Məni candan usandırdı” qəzəli",
-      "textHtml": "Xəlqə ağızın sirrini hərdəm qılır izhar söz,<br>Bu nə sirdir kim, olur hər ləhzə yoxdan var söz.<br>Verilmiş sətirlər bəndlərdən hansına aiddir?<br>“Məni candan usandırdı” qəzəli",
+      "text": "Xəlqə ağızın sirrini hərdəm qılır izhar söz,\nBu nə sirdir kim, olur hər ləhzə yoxdan var söz.\nVerilmiş sətirlər bəndlərdən hansına aiddir?",
+      "textHtml": "Xəlqə ağızın sirrini hərdəm qılır izhar söz,<br>Bu nə sirdir kim, olur hər ləhzə yoxdan var söz.<br>Verilmiş sətirlər bəndlərdən hansına aiddir?<br>",
       "images": [],
       "options": [
         "“Söz”qəzəli",
         "“Ağrımaz” qəzəli",
         "“Sığmazam” qəzəli",
-        "“Sevgili canan” qəzəli"
+        "“Sevgili canan” qəzəli",
+        "“Məni candan usandırdı” qəzəli"
       ],
       "optionsHtml": [
         "“Söz”qəzəli",
         "“Ağrımaz” qəzəli",
         "“Sığmazam” qəzəli",
-        "“Sevgili canan” qəzəli"
+        "“Sevgili canan” qəzəli",
+        "“Məni candan usandırdı” qəzəli"
       ],
       "correctIndex": 0
     },
     {
       "id": "q_112",
       "number": 112,
-      "text": "",
-      "textHtml": "",
+      "text": "M.Füzuli “Leyli və Məcnun” poemasını neçənci\nildə yazmışdır?",
+      "textHtml": "M.Füzuli “Leyli və Məcnun” poemasını neçənci\nildə yazmışdır?",
       "images": [],
       "options": [
         "1537",
@@ -2691,18 +2713,22 @@
     {
       "id": "q_124",
       "number": 124,
-      "text": "-Akademik kommunikasiya prosesində köməkçi nitq hissələrinin rolunun nədən ibarət olduğunu mənimsəmək;\n-Şifahi və yazılı kommunikasiyalar, habelə nitqə verilən tələblər: nitqin dügünlüyü, dəqiqliyi, aydınlığı, səlisliyi, təmizliyi, yığcamlığı, sadəliyi, zənginliyi, rabitəliliyi və digər önəmli məsələlərin rolunu müasir tələblər səviyyəsində öyrənmək;\n- Ədəbi dil və kommunikativlik, kommunikativliyin növləri, kommunikativlikdə rabitə və kommunikativ strategiya və yaradıcılıq texnologiyalarını mənimsəmək;\n-Dinləmə mədəniyyəti və dinləmənin\nkommunikasiya növü kimi mahiyyətini öyrənmək; Sadalanan keyfiyyətlər hansı bəndə uyğundur?\nFənnin öyrənilməsi nəticəsində tələbələr mənimsəməlidirlər\nFənnin öyrənilməsi nəticəsində tələbələr bacarmalıdırlar",
-      "textHtml": "-Akademik kommunikasiya prosesində köməkçi nitq hissələrinin rolunun nədən ibarət olduğunu mənimsəmək;<br>-Şifahi və yazılı kommunikasiyalar, habelə nitqə verilən tələblər: nitqin dügünlüyü, dəqiqliyi, aydınlığı, səlisliyi, təmizliyi, yığcamlığı, sadəliyi, zənginliyi, rabitəliliyi və digər önəmli məsələlərin rolunu müasir tələblər səviyyəsində öyrənmək;<br>- Ədəbi dil və kommunikativlik, kommunikativliyin növləri, kommunikativlikdə rabitə və kommunikativ strategiya və yaradıcılıq texnologiyalarını mənimsəmək;<br>-Dinləmə mədəniyyəti və dinləmənin<br>kommunikasiya növü kimi mahiyyətini öyrənmək; Sadalanan keyfiyyətlər hansı bəndə uyğundur?<br>Fənnin öyrənilməsi nəticəsində tələbələr mənimsəməlidirlər<br>Fənnin öyrənilməsi nəticəsində tələbələr bacarmalıdırlar",
+      "text": "-Akademik kommunikasiya prosesində köməkçi nitq hissələrinin rolunun nədən ibarət olduğunu mənimsəmək;\n-Şifahi və yazılı kommunikasiyalar, habelə nitqə verilən tələblər: nitqin dügünlüyü, dəqiqliyi, aydınlığı, səlisliyi, təmizliyi, yığcamlığı, sadəliyi, zənginliyi, rabitəliliyi və digər önəmli məsələlərin rolunu müasir tələblər səviyyəsində öyrənmək;\n- Ədəbi dil və kommunikativlik, kommunikativliyin növləri, kommunikativlikdə rabitə və kommunikativ strategiya və yaradıcılıq texnologiyalarını mənimsəmək;\n-Dinləmə mədəniyyəti və dinləmənin\nkommunikasiya növü kimi mahiyyətini öyrənmək; Sadalanan keyfiyyətlər hansı bəndə uyğundur?",
+      "textHtml": "-Akademik kommunikasiya prosesində köməkçi nitq hissələrinin rolunun nədən ibarət olduğunu mənimsəmək;<br>-Şifahi və yazılı kommunikasiyalar, habelə nitqə verilən tələblər: nitqin dügünlüyü, dəqiqliyi, aydınlığı, səlisliyi, təmizliyi, yığcamlığı, sadəliyi, zənginliyi, rabitəliliyi və digər önəmli məsələlərin rolunu müasir tələblər səviyyəsində öyrənmək;<br>- Ədəbi dil və kommunikativlik, kommunikativliyin növləri, kommunikativlikdə rabitə və kommunikativ strategiya və yaradıcılıq texnologiyalarını mənimsəmək;<br>-Dinləmə mədəniyyəti və dinləmənin<br>kommunikasiya növü kimi mahiyyətini öyrənmək; Sadalanan keyfiyyətlər hansı bəndə uyğundur?<br>",
       "images": [],
       "options": [
         "Fənnin öyrənilməsi nəticəsində tələbələr bilməlidirlər",
         "Fənnin öyrənilməsi nəticəsində tələbələr öyrənməlidirlər",
-        "Heç biri"
+        "Heç biri",
+        "Fənnin öyrənilməsi nəticəsində tələbələr mənimsəməlidirlər",
+        "Fənnin öyrənilməsi nəticəsində tələbələr bacarmalıdırlar"
       ],
       "optionsHtml": [
         "Fənnin öyrənilməsi nəticəsində tələbələr bilməlidirlər",
         "Fənnin öyrənilməsi nəticəsində tələbələr öyrənməlidirlər",
-        "Heç biri"
+        "Heç biri",
+        "Fənnin öyrənilməsi nəticəsində tələbələr mənimsəməlidirlər",
+        "Fənnin öyrənilməsi nəticəsində tələbələr bacarmalıdırlar"
       ],
       "correctIndex": 0
     },
@@ -4379,6 +4405,6 @@
       "correctIndex": 0
     }
   ],
-  "createdAt": "2026-12-20T14:35:43.685Z",
-  "updatedAt": "2026-12-20T14:35:43.685Z"
+  "createdAt": "2026-12-20T14:47:20.249Z",
+  "updatedAt": "2026-12-20T14:47:20.249Z"
 }
