@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:07:34.599Z",
+  "updatedAt": "2026-12-20T12:41:01.992Z",
   "tests": [
     {
       "id": "test_1797764480081_v6s4n",
@@ -17,8 +17,8 @@
     },
     {
       "id": "test_1797764850884_yxa7l",
-      "subject": "История_Азербайджана_250_с_ответами",
-      "title": "История_Азербайджана_250_с_ответами",
+      "subject": "История Азербайджана",
+      "title": "История Азербайджана",
       "type": "closed",
       "closedVariant": "mixed",
       "openVariant": null,
@@ -26,8 +26,8 @@
       "questionsPerTicket": 5,
       "questionCount": 250,
       "ticketCount": 0,
-      "createdAt": "2026-12-20T11:07:30.884Z",
-      "updatedAt": "2026-12-20T11:07:30.884Z"
+      "createdAt": "2026-12-20T12:40:45.721Z",
+      "updatedAt": "2026-12-20T12:40:45.721Z"
     }
   ]
 }
