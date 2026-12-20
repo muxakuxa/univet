@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-20T11:02:11.145Z",
+  "updatedAt": "2026-12-20T11:03:49.906Z",
   "tests": [
     {
       "id": "test_1797764480081_v6s4n",
-      "subject": "ана",
-      "title": "ана",
+      "subject": "Анатомия",
+      "title": "Анатомия",
       "type": "open",
       "closedVariant": null,
       "openVariant": "questions",
@@ -12,8 +12,8 @@
       "questionsPerTicket": 5,
       "questionCount": 65,
       "ticketCount": 0,
-      "createdAt": "2026-12-20T11:01:20.081Z",
-      "updatedAt": "2026-12-20T11:01:20.081Z"
+      "createdAt": "2026-12-20T11:03:44.765Z",
+      "updatedAt": "2026-12-20T11:03:44.765Z"
     }
   ]
 }
