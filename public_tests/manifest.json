@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:06:11.390Z",
+  "updatedAt": "2026-12-24T17:45:26.560Z",
   "tests": [
     {
       "id": "test_1797777343685_6agri",
@@ -56,6 +56,20 @@
       "ticketCount": 0,
       "createdAt": "2026-12-20T16:06:02.243Z",
       "updatedAt": "2026-12-20T16:06:02.243Z"
+    },
+    {
+      "id": "test_1798134316745_cbtdz",
+      "subject": "ВетЗакон",
+      "title": "ВетЗакон",
+      "type": "closed",
+      "closedVariant": "A",
+      "openVariant": null,
+      "pointsPerQuestion": 1,
+      "questionsPerTicket": 5,
+      "questionCount": 100,
+      "ticketCount": 0,
+      "createdAt": "2026-12-24T17:45:16.745Z",
+      "updatedAt": "2026-12-24T17:45:16.745Z"
     },
     {
       "id": "test_1797764850884_yxa7l",
